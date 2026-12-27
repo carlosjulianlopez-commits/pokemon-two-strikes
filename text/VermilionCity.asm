@@ -1,29 +1,37 @@
 _VermilionCityBeautyText::
-	text "¡Nos preocupa la"
-	line "contaminación!"
+	text "Tres noches a"
+	line "oscuras y el"
+	cont "ALCALDE pone"
+	cont "farolillos."
 
-	para "¡Dicen que GRIMER"
-	line "se multiplica en"
-	cont "residuos tóxicos!"
+	para "Para que el"
+	line "S.S.ANNE nos vea"
+	cont "guapas."
 	done
 
 _VermilionCityGambler1DidYouSeeText::
-	text "¿Viste al S.S."
-	line "ANNE anclado en"
-	cont "el puerto?"
+	text "¿Has visto el"
+	line "S.S.ANNE?"
+
+	para "Toca la sirena dos"
+	line "veces al atracar."
+
+	para "Antes tocaba una."
 	done
 
 _VermilionCityGambler1SSAnneDepartedText::
-	text "¡El S.S.ANNE"
-	line "ha zarpado!"
-
-	para "Volverá en"
-	line "un año."
+	text "El barco se fue y"
+	line "la luz no volvió a"
+	cont "ser la misma."
 	done
 
 _VermilionCitySailor1WelcomeToSSAnneText::
-	text "¡Bienvenido al"
-	line "S.S. ANNE!"
+	text "No embarca nadie"
+	line "hasta la fiesta."
+
+	para "El CAPITÁN está"
+	line "mareado. O eso"
+	cont "dice."
 	done
 
 _VermilionCitySailor1DoYouHaveATicketText::
@@ -60,14 +68,15 @@ _VermilionCitySailor1ShipSetSailText::
 	done
 
 _VermilionCityGambler2Text::
-	text "Voy a construir"
-	line "un edificio en"
-	cont "este trozo de"
-	cont "tierra."
+	text "Voy a levantar una"
+	line "casa aquí."
 
-	para "Mi #MON"
-	line "está apisonando"
-	cont "la tierra."
+	para "Antes de la guerra"
+	line "había otra."
+
+	para "MACHOP pisa y"
+	line "pisa. A veces algo"
+	cont "cruje."
 	done
 
 _VermilionCityMachopText::
@@ -78,31 +87,30 @@ _VermilionCityMachopText::
 _VermilionCityMachopStompingTheLandFlatText::
 	text_start
 
-	para "¡Un MACHOP está"
-	line "apisonando la"
-	cont "tierra!"
+	para "MACHOP se para."
+	line "Pega la oreja al"
+	cont "suelo. Dos veces."
 	done
 
 _VermilionCitySailor2Text::
-	text "El S.S.ANNE es un"
-	line "famoso y lujoso"
-	cont "crucero."
+	text "He visto luces"
+	line "bajo el agua."
 
-	para "Visitamos la"
-	line "CIUDAD CARMÍN"
-	cont "una vez al año."
+	para "No eran del"
+	line "S.S.ANNE."
+
+	para "Eran dos."
 	done
 
 _OfficerJennyText1::
-	text "Acabo de atrapar"
-	line "un SQUIRTLE que"
-	cont "siempre hacía"
-	cont "trastadas."
+	text "AGENTE MARA: Tengo"
+	line "un SQUIRTLE"
+	cont "requisado y cero"
+	cont "preguntas"
+	cont "contestadas."
 
-	para "Creo que necesita"
-	line "un buen"
-	cont "entrenador que lo"
-	cont "enderece."
+	para "¿Tú eres de los"
+	line "que preguntan?"
 	done
 
 _OfficerJennyText2::
@@ -137,43 +145,44 @@ _OfficerJennyText5::
 
 _VermilionCitySignText::
 	text "CIUDAD CARMÍN"
-	line "El puerto de"
-	cont "los ocasos"
-	cont "exquisitos."
+	line "El puerto de los"
+	cont "ocasos exquisitos."
+
+	para "Debajo, con tiza:"
+	line "“y de las noches"
+	cont "largas”."
 	done
 
 _VermilionCityNoticeSignText::
-	text "¡AVISO!"
+	text "BANDO MUNICIPAL"
 
-	para "La RUTA 12 podría"
-	line "estar bloqueada"
-	cont "por un #MON"
-	cont "dormido."
-
-	para "Desvíate a través"
-	line "del TÚNEL ROCA al"
-	cont "PUEBLO LAVANDA."
+	para "Quien oiga golpes"
+	line "en su ventana no"
+	cont "debe contestar."
 
 	para "POLICÍA de CARMÍN"
 	done
 
 _VermilionCityPokemonFanClubSignText::
-	text "CLUB de FANS"
-	line "de #MON"
-	cont "¡Bienvenidos"
-	cont "todos!"
+	text "CLUB de FANS de"
+	line "#MON"
+	cont "Se habla de ellos"
+	cont "como si siguieran"
+	cont "todos."
 	done
 
 _VermilionCityGymSignText::
-	text "LÍDER del GIMNASIO"
-	line "#MON de la"
-	cont "CIUDAD CARMÍN:"
-	cont "LT. SURGE"
+	text "GIMNASIO de CIUDAD"
+	line "CARMÍN"
+	cont "LÍDER: LT.SURGE"
 
-	para "¡El Rayo"
-	line "Americano!"
+	para "“Aquí no se apaga"
+	line "nada.”"
 	done
 
 _VermilionCityHarborSignText::
 	text "PUERTO CARMÍN"
+	line "Trenes y barcos de"
+	cont "evacuación:"
+	cont "CERRADO."
 	done

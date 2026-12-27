@@ -25,6 +25,7 @@ WarpTileIDPointers:
 	dw .FacilityWarpTileIDs
 	dw .PlateauWarpTileIDs
 	dw .BeachHouseWarpTileIDs
+	dw .OverworldWarpTileIDs ; JUNGLE
 	assert_table_length NUM_TILESETS
 
 MACRO warp_tiles

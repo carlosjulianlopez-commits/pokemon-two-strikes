@@ -72,78 +72,17 @@ OakSpeech:
 	ld a, [wStatusFlags6]
 	bit BIT_DEBUG_MODE, a
 	jp nz, .skipSpeech
-	ld de, ProfOakPic
-	lb bc, BANK(ProfOakPic), $00
-	call IntroDisplayPicCenteredOrUpperRight
-	call FadeInIntroPic
-	ld hl, OakSpeechText1
-	call PrintText
-	call GBFadeOutToWhite
-	call ClearScreen
-	ld a, STARTER
-	ld [wCurSpecies], a
-	ld [wCurPartySpecies], a
-	call GetMonHeader
-	hlcoord 6, 4
-	call LoadFlippedFrontSpriteByMonIndex
-	call MovePicLeft
-	ld hl, OakSpeechText2
-	call PrintText
-	call GBFadeOutToWhite
-	call ClearScreen
 	ld de, RedPicFront
 	lb bc, BANK(RedPicFront), $00
 	call IntroDisplayPicCenteredOrUpperRight
-	call MovePicLeft
-	ld hl, IntroducePlayerText
+	call FadeInIntroPic
+	ld hl, TwoStrikesIntroText
 	call PrintText
 	call ChoosePlayerName
-	call GBFadeOutToWhite
-	call ClearScreen
-	ld de, Rival1Pic
-	lb bc, BANK(Rival1Pic), $00
-	call IntroDisplayPicCenteredOrUpperRight
-	call FadeInIntroPic
-	ld hl, IntroduceRivalText
-	call PrintText
-	call ChooseRivalName
 .skipSpeech
+	farcall TwoStrikesStartingKit
 	call GBFadeOutToWhite
 	call ClearScreen
-	ld de, RedPicFront
-	lb bc, BANK(RedPicFront), $00
-	call IntroDisplayPicCenteredOrUpperRight
-	call GBFadeInFromWhite
-	ld a, [wStatusFlags3]
-	and a ; ???
-	jr nz, .next
-	ld hl, OakSpeechText3
-	call PrintText
-.next
-	ldh a, [hLoadedROMBank]
-	push af
-	ld a, SFX_SHRINK
-	call PlaySound
-	pop af
-; bug: switching ROM Bank should not happen outside of Home Bank
-; This code does nothing, as PlaySound does all necessary Bank switch
-; It looks like a leftover from an early development stage
-	call BankswitchCommon
-	ld c, 4
-	call DelayFrames
-	ld hl, vSprites
-	ld de, RedSprite
-	ld b, BANK(RedSprite)
-	ld c, $0C
-	call CopyVideoData
-	ld de, ShrinkPic1
-	lb bc, BANK(ShrinkPic1), $00
-	call IntroDisplayPicCenteredOrUpperRight
-	ld c, 4
-	call DelayFrames
-	ld de, ShrinkPic2
-	lb bc, BANK(ShrinkPic2), $00
-	call IntroDisplayPicCenteredOrUpperRight
 	call ResetPlayerSpriteData
 	ldh a, [hLoadedROMBank]
 	push af
@@ -158,38 +97,12 @@ OakSpeech:
 	call BankswitchCommon
 	ld c, 20
 	call DelayFrames
-	hlcoord 6, 5
-	lb bc, 7, 7
-	call ClearScreenArea
-	call LoadTextBoxTilePatterns
-	ld a, 1
-	ld [wUpdateSpritesEnabled], a
-	ld c, 50
-	call DelayFrames
 	call GBFadeOutToWhite
 	call ClearScreen
 	ret
 
-OakSpeechText1:
-	text_far _OakSpeechText1
-	text_end
-
-OakSpeechText2:
-	text_far _OakSpeechText2A
-	sound_cry_pikachu
-	text_far _OakSpeechText2B
-	text_end
-
-IntroducePlayerText:
-	text_far _IntroducePlayerText
-	text_end
-
-IntroduceRivalText:
-	text_far _IntroduceRivalText
-	text_end
-
-OakSpeechText3:
-	text_far _OakSpeechText3
+TwoStrikesIntroText:
+	text_far _TSIntroText
 	text_end
 
 FadeInIntroPic:

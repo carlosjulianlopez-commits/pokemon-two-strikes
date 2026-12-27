@@ -1,3 +1,6 @@
+	object_const_def
+	const_export DIGLETTSCAVE_GUY
+
 DiglettsCave_Object:
 	db $19 ; border block
 
@@ -8,5 +11,6 @@ DiglettsCave_Object:
 	def_bg_events
 
 	def_object_events
+	object_event  5,  9, SPRITE_HIKER, STAY, DOWN, TEXT_DIGLETTSCAVE_GUY
 
 	def_warps_to DIGLETTS_CAVE

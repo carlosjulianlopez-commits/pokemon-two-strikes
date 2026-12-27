@@ -1,55 +1,41 @@
 _VermilionOldRodHouseFishingGuruDoYouLikeToFishText::
-	text "¡Yo soy el GURÚ"
-	line "PESCADOR!"
+	text "Yo pesco de noche."
+	line "Ahora todas lo"
+	cont "son."
 
-	para "¡Me encanta"
-	line "pescar!"
-
-	para "¿Y a ti, te gusta"
-	line "pescar?"
+	para "¿Te gusta pescar?"
 	done
 
 _VermilionOldRodHouseFishingGuruTakeThisText::
-	text "¡Fenomenal! ¡Me"
-	line "gusta tu estilo!"
+	text "Toma mi vieja"
+	line "caña."
 
-	para "¡Toma esto y"
-	line "pesca, jovencito!"
-
-	para "¡<PLAYER> recibió"
-	line "@"
-	text_ram wStringBuffer
-	text "!@"
+	para "<PLAYER> recibe la"
+	line "CAÑA VIEJA.@"
 	text_end
 
 _VermilionOldRodHouseFishingGuruFishingIsAWayOfLifeText::
 	text_start
 
-	para "¡Pescar es una"
-	line "forma de vivir!"
 
-	para "¡Del mar a los"
-	line "ríos, zarpa y"
-	cont "pesca el más"
-	cont "grande, chaval!"
+	para "Si algo tira dos"
+	line "veces del sedal,"
+	cont "suéltalo."
 	done
 
 _VermilionOldRodHouseFishingGuruThatsSoDisappointingText::
-	text "¡Oh!...bueno..."
-	line "¡Qué pena!..."
+	text "Haces bien. Abajo"
+	line "hay cosas que no"
+	cont "han subido."
 	done
 
 _VermilionOldRodHouseFishingGuruHowAreTheFishBitingText::
-	text "¡Hola"
-	line "<PLAYER>!"
-
-	para "¿Qué, pican"
-	line "los peces?"
+	text "¿Pican? A mí me"
+	line "devuelven el"
+	cont "anzuelo recto."
 	done
 
 _VermilionOldRodHouseFishingGuruNoRoomText::
-	text "¡Oh no!"
-
-	para "¡No tienes sitio"
-	line "para mi regalo!"
+	text "No te cabe nada"
+	line "más. Ni recuerdos."
 	done

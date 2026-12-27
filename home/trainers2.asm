@@ -41,9 +41,7 @@ IsFightingJessieJames::
 	ret c
 	ld de, JessieJamesPic
 	cp $2e
-	jr c, .dummy
-	ld de, JessieJamesPic ; possibly meant to add another pic
-.dummy
+	ret nc ; los equipos nuevos del TEAM ROCKET van detrás
 	ld hl, wTrainerPicPointer
 	ld a, e
 	ld [hli], a

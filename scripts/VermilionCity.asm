@@ -54,6 +54,8 @@ VermilionCity_ScriptPointers:
 	dw_const VermilionCityPlayerAllowedToPassScript, SCRIPT_VERMILIONCITY_PLAYER_ALLOWED_TO_PASS
 
 VermilionCityDefaultScript:
+	ret ; Two Strikes: nadie pide ticket en el muelle
+
 	ld a, [wSpritePlayerStateData1FacingDirection]
 	and a ; cp SPRITE_FACING_DOWN
 	jr nz, .return
@@ -154,86 +156,11 @@ VermilionCityBeautyText:
 	text_end
 
 VermilionCityGambler1Text:
-	text_asm
-	CheckEvent EVENT_SS_ANNE_LEFT
-	jr nz, .ship_departed
-	ld hl, .DidYouSeeText
-	call PrintText
-	jr .text_script_end
-.ship_departed
-	ld hl, .SSAnneDepartedText
-	call PrintText
-.text_script_end
-	jp TextScriptEnd
-
-.DidYouSeeText:
 	text_far _VermilionCityGambler1DidYouSeeText
 	text_end
 
-.SSAnneDepartedText:
-	text_far _VermilionCityGambler1SSAnneDepartedText
-	text_end
-
 VermilionCitySailor1Text:
-	text_asm
-	CheckEvent EVENT_SS_ANNE_LEFT
-	jr nz, .ship_departed
-	ld a, [wSpritePlayerStateData1FacingDirection]
-	cp SPRITE_FACING_RIGHT
-	jr z, .greet_player
-	ld hl, .inFrontOfOrBehindGuardCoords
-	call ArePlayerCoordsInArray
-	jr nc, .greet_player_and_check_ticket
-.greet_player
-	ld hl, .WelcomeToSSAnneText
-	call PrintText
-	jr .end
-.greet_player_and_check_ticket
-	ld hl, .DoYouHaveATicketText
-	call PrintText
-	ld b, S_S_TICKET
-	predef GetQuantityOfItemInBag
-	ld a, b
-	and a
-	jr nz, .player_has_ticket
-	ld hl, .YouNeedATicketText
-	call PrintText
-	jr .end
-.player_has_ticket
-	ld hl, .FlashedTicketText
-	call PrintText
-	ld a, SCRIPT_VERMILIONCITY_PLAYER_ALLOWED_TO_PASS
-	ld [wVermilionCityCurScript], a
-	jr .end
-.ship_departed
-	ld hl, .ShipSetSailText
-	call PrintText
-.end
-	jp TextScriptEnd
-
-.inFrontOfOrBehindGuardCoords
-	dbmapcoord 19, 29 ; in front of guard
-	dbmapcoord 19, 31 ; behind guard
-	db -1 ; end
-
-.WelcomeToSSAnneText:
 	text_far _VermilionCitySailor1WelcomeToSSAnneText
-	text_end
-
-.DoYouHaveATicketText:
-	text_far _VermilionCitySailor1DoYouHaveATicketText
-	text_end
-
-.FlashedTicketText:
-	text_far _VermilionCitySailor1FlashedTicketText
-	text_end
-
-.YouNeedATicketText:
-	text_far _VermilionCitySailor1YouNeedATicketText
-	text_end
-
-.ShipSetSailText:
-	text_far _VermilionCitySailor1ShipSetSailText
 	text_end
 
 VermilionCityGambler2Text:
@@ -283,6 +210,6 @@ VermilionCityHarborSignText:
 	jp TextScriptEnd
 
 VermilionCityOfficerJennyText:
-	text_asm
-	farcall VermilionCityPrintOfficerJennyText
-	jp TextScriptEnd
+	text_far _OfficerJennyText1
+	text_end
+

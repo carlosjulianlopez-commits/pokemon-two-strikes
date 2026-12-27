@@ -3,6 +3,12 @@ PrintBookshelfText::
 	ld a, [wSpritePlayerStateData1FacingDirection]
 	cp SPRITE_FACING_UP
 	jr nz, .noMatch
+; Two Strikes: estas estanterías tienen sus propios textos
+	ld a, [wCurMap]
+	cp GUYANA_CABIN
+	jr z, .noMatch
+	cp VERMILION_PIDGEY_HOUSE
+	jr z, .noMatch
 ; facing up
 	ld a, [wCurMapTileset]
 	ld b, a

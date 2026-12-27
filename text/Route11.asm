@@ -1,51 +1,54 @@
 _Route11Gambler1BattleText::
-	text "¡Gana, pierde o"
-	line "empata!"
+	text "Nadie entra en la"
+	line "cueva sin apostar"
+	cont "algo."
 	done
 
 _Route11Gambler1EndBattleText::
-	text "¡Vale!"
-	line "¡Has ganado!"
+	text "Cobra y calla."
 	prompt
 
 _Route11Gambler1AfterBattleText::
-	text "¡Los #MON son"
-	line "vida! ¡Y vivir"
-	cont "es jugar!"
+	text "Ahí dentro hay un"
+	line "tipo que dice"
+	cont "dónde acaba todo."
 	done
 
 _Route11Gambler2BattleText::
-	text "¡Competición!"
-	line "¡No me canso de"
-	cont "competir!"
+	text "Te he visto antes."
+	line "En una foto con un"
+	cont "hombre de traje."
 	done
 
 _Route11Gambler2EndBattleText::
-	text "¡Tuve"
-	line "una oportunidad!"
+	text "Me habré"
+	line "confundido."
 	prompt
 
 _Route11Gambler2AfterBattleText::
-	text "¡No puedes ser un"
-	line "cobarde en el"
-	cont "mundo de los"
-	cont "#MON!"
+	text "La foto estaba en"
+	line "el periódico."
+	cont "Página de"
+	cont "desaparecidos."
 	done
 
 _Route11Youngster1BattleText::
-	text "¡Vamos allá, pero"
-	line "no hagas trampas!"
+	text "¡Mis padres no me"
+	line "dejan salir sin"
+	cont "luz! Por eso"
+	cont "salgo."
 	done
 
 _Route11Youngster1EndBattleText::
-	text "¿Qué?"
-	line "¡No puede ser!"
+	text "¡Jo! Ya lo sé..."
 	prompt
 
 _Route11Youngster1AfterBattleText::
-	text "¡Hice todo lo que"
-	line "pude! ¡Y no me"
-	cont "arrepiento!"
+	text "Un chico de PUEBLO"
+	line "PALETA va a llegar"
+	cont "lejos."
+
+	para "Lo dice mi radio."
 	done
 
 _Route11SuperNerd1BattleText::

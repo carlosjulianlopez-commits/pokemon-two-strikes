@@ -69,3 +69,9 @@ SECTION "Tilesets 4", ROMX
 BeachHouse_GFX::    INCBIN "gfx/tilesets/beach_house.2bpp"
 	ds 384
 BeachHouse_Block::  INCBIN "gfx/blocksets/beach_house.bst"
+
+
+SECTION "Tileset Jungle", ROMX
+
+Jungle_GFX::        INCBIN "gfx/tilesets/jungle.2bpp"
+Jungle_Block::      INCBIN "gfx/blocksets/jungle.bst"

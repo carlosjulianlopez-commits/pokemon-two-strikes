@@ -1,33 +1,44 @@
 _Route6CooltrainerM1BattleText::
-	text "Hago esto por"
-	line "amor. ¡Déjame en"
-	cont "paz!"
+	text "Dicen que los de"
+	line "bata ya no"
+	cont "combaten."
+
+	para "Demuéstrame que"
+	line "mienten."
 	done
 
 _Route6CooltrainerM1EndBattleText::
-	text "No puede ser..."
+	text "No mentían sobre"
+	line "lo demás."
 	prompt
 
 _Route6CooltrainerM1AfterBattleText::
-	text "Mi amor me dejará"
-	line "muy a disgusto."
+	text "AZAFRÁN ha cerrado"
+	line "las garitas."
+
+	para "Las ciudades"
+	line "cierran cuando"
+	cont "saben algo."
 	done
 
 _Route6CooltrainerF1BattleText::
-	text "Entreno por mi"
-	line "amor. ¡No"
-	cont "molestes!"
+	text "Mi hermano subió a"
+	line "uno de los trenes."
+
+	para "Practico para ir a"
+	line "buscarlo."
 	done
 
 _Route6CooltrainerF1EndBattleText::
-	text "En mi libro"
-	line "nunca..."
+	text "Aún no estoy"
+	line "lista."
 	prompt
 
 _Route6CooltrainerF1AfterBattleText::
-	text "Ya entiendo, los"
-	line "#MON no son"
-	cont "solo números."
+	text "En el tren había"
+	line "dos listas. Nadie"
+	cont "me enseña la"
+	cont "segunda."
 	done
 
 _Route6Youngster1BattleText::

@@ -81,6 +81,9 @@ YoungsterData:
 	db 17, SPEAROW, RATTATA, RATTATA, SPEAROW, 0
 ; Route 9
 	db 24, SANDSHREW, 0
+; Two Strikes
+	db $FF, 25, MAGNEMITE, 25, SANDSLASH, 0
+	db $FF, 26, DROWZEE, 26, SNEASEL, 0
 
 BugCatcherData:
 ; Viridian Forest
@@ -171,6 +174,8 @@ JrTrainerMData:
 	db 29, NIDORAN_M, NIDORINO, 0
 ; Route 6
 	db 16, WEEPINBELL, 0
+; Two Strikes
+	db $FF, 24, MARILL, 25, PHANPY, 0
 
 JrTrainerFData:
 ; Cerulean Gym
@@ -212,6 +217,8 @@ JrTrainerFData:
 	db 30, TENTACOOL, HORSEA, SEEL, 0
 ; Route 6
 	db 20, CUBONE, 0
+; Two Strikes
+	db $FF, 24, GLOOM, 25, AIPOM, 0
 
 PokemaniacData:
 ; Route 10
@@ -382,6 +389,8 @@ GamblerData:
 	db 22, ONIX, GEODUDE, GRAVELER, 0
 ; Route 8
 	db 24, GROWLITHE, VULPIX, 0
+; Two Strikes
+	db $FF, 25, GROWLITHE, 26, HOUNDOUR, 0
 
 BeautyData:
 ; Celadon Gym
@@ -614,6 +623,9 @@ RocketData:
 	db 27, KOFFING, 0
 	db 29, WEEZING, 0
 	db 33, WEEZING, 0
+; Two Strikes
+	db $FF, 16, ZUBAT, 16, RATTATA, 0
+	db $FF, 16, EKANS, 18, HOUNDOUR, 0
 
 CooltrainerMData:
 ; Viridian Gym

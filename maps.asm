@@ -91,7 +91,6 @@ MrFujisHouse_Blocks:
 Route16FlyHouse_Blocks:
 Route2TradeHouse_Blocks:
 SaffronPidgeyHouse_Blocks:
-VermilionPidgeyHouse_Blocks:
 LavenderCuboneHouse_Blocks:
 CeruleanMelaniesHouse_Blocks:
 PewterNidoranHouse_Blocks:
@@ -167,6 +166,7 @@ INCLUDE "data/maps/objects/NameRatersHouse.asm"
 INCLUDE "data/maps/headers/VermilionPidgeyHouse.asm"
 INCLUDE "scripts/VermilionPidgeyHouse.asm"
 INCLUDE "data/maps/objects/VermilionPidgeyHouse.asm"
+VermilionPidgeyHouse_Blocks: INCBIN "maps/VermilionPidgeyHouse.blk" ; el DEPÓSITO
 
 INCLUDE "data/maps/headers/VermilionDock.asm"
 INCLUDE "scripts/VermilionDock.asm"
@@ -1255,3 +1255,16 @@ INCLUDE "scripts/BillsHouse_2.asm"
 INCLUDE "scripts/ViridianForest_2.asm"
 INCLUDE "scripts/SSAnne2FRooms_2.asm"
 INCLUDE "scripts/SilphCo11F_2.asm"
+
+
+SECTION "Two Strikes Maps", ROMX
+
+INCLUDE "data/maps/headers/GuyanaRiver.asm"
+INCLUDE "scripts/GuyanaRiver.asm"
+INCLUDE "data/maps/objects/GuyanaRiver.asm"
+GuyanaRiver_Blocks: INCBIN "maps/GuyanaRiver.blk"
+
+INCLUDE "data/maps/headers/GuyanaCabin.asm"
+INCLUDE "scripts/GuyanaCabin.asm"
+INCLUDE "data/maps/objects/GuyanaCabin.asm"
+GuyanaCabin_Blocks: INCBIN "maps/GuyanaCabin.blk"

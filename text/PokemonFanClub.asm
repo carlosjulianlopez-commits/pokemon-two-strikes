@@ -11,14 +11,12 @@ _PokemonFanClubClefairyFanBetterText::
 	done
 
 _PokemonFanClubClefairyFanText::
-	text "A nuestro"
-	line "PRESIDENTE le ha"
-	cont "dado por hacer"
-	cont "fotos de #MON."
+	text "Mi CLEFAIRY"
+	line "bailaba cuando se"
+	cont "iba la luz."
 
-	para "Me ha imprimido"
-	line "una muy bonita de"
-	cont "mi CLEFAIRY."
+	para "Este apagón no"
+	line "bailó."
 	done
 
 _PokemonFanClubSeelFanNormalText::
@@ -37,36 +35,31 @@ _PokemonFanClubSeelFanBetterText::
 	done
 
 _PokemonFanClubSeelFanText::
-	text "¡Voy a conectar el"
-	line "cable para"
-	cont "imprimir una foto"
-	cont "de mi SEEL!"
+	text "SEEL ladra hacia"
+	line "el muelle a las"
+	cont "tres."
+
+	para "Siempre a las"
+	line "tres."
 	done
 
 _PokemonFanClubClefairyText::
-	text "CLEFAIRY: ¡Pippii!"
-	done
+	text "CLEFAIRY: ¡Pippi!@"
+	text_end
 
 _PokemonFanClubSeelText::
-	text "SEEL: ¡Eeel!"
-	done
+	text "SEEL: ¡Kyuoo!@"
+	text_end
 
 _PokemonFanClubChairmanIntroText::
-	text "¡Presido el Club"
-	line "de Fans #MON!"
+	text "PRESIDENTE: Yo"
+	line "coleccionaba fotos"
+	cont "de #MON"
+	cont "felices."
 
-	para "Tengo más de 100"
-	line "#MON. ¡Los"
-	cont "quiero a todos!"
-
-	para "¡Soy muy exigente"
-	line "con los #MON!"
-
-	para "Así que..."
-
-	para "¿Vienes a oírme"
-	line "presumir de"
-	cont "ellos?"
+	para "En la guerra"
+	line "descubrí cuántas"
+	cont "eran las últimas."
 	done
 
 _PokemonFanClubChairmanStoryText::
@@ -178,7 +171,10 @@ FanClubChairPrintText4::
 	done
 
 _PokemonFanClubReceptionistText::
-	text "Nuestro PRESIDENTE"
-	line "habla mucho de"
-	cont "#MON."
+	text "El PRESIDENTE"
+	line "habla mucho desde"
+	cont "el apagón."
+
+	para "Creo que no quiere"
+	line "irse a casa."
 	done

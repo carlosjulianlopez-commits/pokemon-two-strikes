@@ -157,4 +157,43 @@ SpecialTrainerMoves:
 	db 6, 3, QUICK_ATTACK
 	db 0
 
+; Two Strikes
+	db ROCKET, 51
+	db 1, 3, HEADBUTT
+	db 2, 1, EMBER
+	db 2, 2, BITE
+	db 2, 3, LEER
+	db 2, 4, TACKLE ; sin POLUCIÓN: el veneno mataba de camino
+	db 0
+
+	db JR_TRAINER_M, 11
+	db 1, 1, BUBBLEBEAM
+	db 2, 1, ROCK_THROW
+	db 0
+
+	db JR_TRAINER_F, 26
+	db 1, 3, SLEEP_POWDER
+	db 1, 4, ABSORB
+	db 2, 4, SWIFT
+	db 0
+
+	db GAMBLER, 8
+	db 1, 4, BODY_SLAM
+	db 2, 1, FLAMETHROWER
+	db 2, 2, BITE
+	db 0
+
+	db YOUNGSTER, 15
+	db 1, 3, THUNDERSHOCK
+	db 1, 4, THUNDER_WAVE
+	db 2, 4, ROCK_SLIDE
+	db 0
+
+	db YOUNGSTER, 16
+	db 1, 1, HYPNOSIS
+	db 1, 2, CONFUSION
+	db 2, 1, SLASH
+	db 2, 2, BITE
+	db 0
+
 	db -1 ; end

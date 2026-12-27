@@ -1,9 +1,9 @@
 _DiglettsCaveRoute11GamblerText::
-	text "¡Vaya sorpresa!"
-	line "¡Los DIGLETT"
-	cont "cavaron este"
-	cont "largo túnel!"
+	text "Los DIGLETT"
+	line "cavaban hacia"
+	cont "CARMÍN."
 
-	para "¡Va a la"
-	line "CIUDAD VERDE!"
+	para "Desde el apagón"
+	line "cavan en dirección"
+	cont "contraria."
 	done

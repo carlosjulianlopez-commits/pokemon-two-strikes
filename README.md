@@ -6,27 +6,31 @@ Eres el científico que ayudó a Giovanni a crear a Mewtwo, y recorres Kanto
 para arreglarlo mientras Rojo vive su propia aventura. La trama completa está
 en [two-strikes/trama.md](two-strikes/trama.md) (contiene destripes).
 
-## Estado
+## Estado: v0.2, primera demo jugable
 
-Hecho:
+- Arranque propio en **Guyana**: cabaña, selva con palmeras y barca a Carmín.
+- **Ciudad Carmín** reescrita entera, muelle con la camioneta, el depósito y
+  combate contra dos reclutas del Team Rocket.
+- **Ruta 6** y **Ruta 11** con sus entrenadores, y la **Cueva Diglett**, donde
+  acaba la demo.
+- Protagonista con sprites propios. Empiezas con Psyduck; Scyther te espera.
+- Sin cambio gratuito de Pokémon entre rival y rival.
+- Juego en castellano, con los 27 Pokémon de Johto.
 
-- Juego traducido al castellano.
-- 27 Pokémon de Johto, con sprites de Oro (frente y espalda) en los 178.
-- Tipos Siniestro y Acero.
-- Encuentros de prueba en orden en la Ruta 1.
-
-Pendiente: la historia nueva (todavía no está en el juego).
+Hay secretos. No están apuntados en ningún sitio.
 
 ## Jugar
 
 Este repositorio no incluye ninguna ROM. Necesitas tu propia copia de
 Pokémon Amarillo (USA), SHA-1 `cc7d03262ebfaf2f06772c1a480c7d9d5f4a38e1`.
 
-1. Aplica `two-strikes/parches/amarillo-johto.bps` sobre esa ROM.
-2. Para la partida de pruebas, copia `two-strikes/guardado/amarillo-johto.sav`
-   junto a la ROM, con el mismo nombre.
+1. Aplica `two-strikes/parches/two-strikes-v0.2.bps` sobre esa ROM.
+2. Empieza una **partida nueva**. Los guardados de versiones anteriores no
+   sirven.
 
-`amarillo-es.bps` es la versión anterior, solo traducida.
+Los parches `amarillo-es.bps` (solo traducción) y `amarillo-johto.bps`, con su
+partida de pruebas en `two-strikes/guardado/`, se conservan como versiones
+anteriores.
 
 ## Compilar
 

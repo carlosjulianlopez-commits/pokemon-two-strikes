@@ -28,7 +28,7 @@ ChoosePlayerName:
 	jp PrintText
 
 YourNameIsText:
-	text_far _YourNameIsText
+	text_far _TSIntroEndText
 	text_end
 
 ChooseRivalName:

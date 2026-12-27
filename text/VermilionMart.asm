@@ -1,26 +1,20 @@
 _VermilionMartCooltrainerMText::
-	text "Hay gente mala"
-	line "que utiliza a"
-	cont "los #MON"
-	cont "para cometer sus"
-	cont "actos criminales."
+	text "Se han agotado las"
+	line "velas."
 
-	para "El TEAM ROCKET"
-	line "trafica con raros"
-	cont "#MON."
-
-	para "Y prescinde de"
-	line "aquellos #MON"
-	cont "que no sean muy"
-	cont "populares o"
-	cont "útiles."
+	para "Y las"
+	line "SUPERPOCIONES."
+	cont "Alguien compra"
+	cont "como si fuera a"
+	cont "haber guerra."
+	cont "Otra."
 	done
 
 _VermilionMartCooltrainerFText::
-	text "Creo que los"
-	line "#MON pueden"
-	cont "ser buenos o"
-	cont "malos. Todo"
-	cont "depende del"
-	cont "entrenador."
+	text "Los de la R pagan"
+	line "en efectivo y no"
+	cont "piden bolsa."
+
+	para "Son muy educados."
+	line "Eso asusta."
 	done

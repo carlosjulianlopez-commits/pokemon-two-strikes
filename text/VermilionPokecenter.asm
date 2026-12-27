@@ -1,19 +1,17 @@
 _VermilionPokecenterFishingGuruText::
-	text "Aunque sean del"
-	line "mismo nivel, los"
-	cont "#MON pueden"
-	cont "tener diferentes"
-	cont "habilidades."
+	text "Los #MON no"
+	line "querían dormir"
+	cont "esas tres noches."
 
-	para "Un #MON"
-	line "entrenado es más"
-	cont "fuerte que uno"
-	cont "salvaje."
+	para "Miraban todos a la"
+	line "misma pared."
 	done
 
 _VermilionPokecenterSailorText::
-	text "¡Mi #MON"
-	line "fue envenenado"
-	cont "mientras"
-	cont "caminábamos!"
+	text "El TENIENTE SURGE"
+	line "puso un generador"
+	cont "en el GIMNASIO."
+
+	para "Fue lo primero que"
+	line "se apagó."
 	done

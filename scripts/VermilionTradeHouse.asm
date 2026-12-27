@@ -6,5 +6,5 @@ VermilionTradeHouse_TextPointers:
 	dw_const VermilionTradeHouseGentlemanText, TEXT_VERMILIONTRADEHOUSE_GENTLEMAN
 
 VermilionTradeHouseGentlemanText:
-	text_far TeachingHMsText
+	text_far _TSTradeHouseText
 	text_end

@@ -428,3 +428,8 @@ INCLUDE "engine/battle/johto_test.asm"
 SECTION "Base Stats", ROMX
 
 INCLUDE "data/pokemon/base_stats.asm"
+
+
+SECTION "Two Strikes", ROMX
+
+INCLUDE "engine/two_strikes.asm"

@@ -270,3 +270,8 @@ SECTION "Move Names", ROMX
 INCLUDE "data/moves/names.asm"
 
 INCLUDE "data/pokemon/dex_text_johto.asm"
+
+
+SECTION "Two Strikes Text", ROMX
+
+INCLUDE "text/TwoStrikes.asm"

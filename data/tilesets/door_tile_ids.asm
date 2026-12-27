@@ -13,6 +13,7 @@ DoorTileIDPointers:
 	dbw FACILITY,    .FacilityDoorTileIDs
 	dbw PLATEAU,     .PlateauDoorTileIDs
 	dbw INTERIOR,    .InteriorDoorTileIDs
+	dbw JUNGLE,      .OverworldDoorTileIDs
 	db -1 ; end
 
 MACRO door_tiles
