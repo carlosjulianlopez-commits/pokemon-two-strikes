@@ -1,27 +1,31 @@
 _PewterPokecenterGentlemanText::
-	text "What!?"
+	text "¿¡Qué!?"
 
-	para "TEAM ROCKET is"
-	line "at MT.MOON? Huh?"
-	cont "I'm on the phone!"
+	para "¿Que el TEAM"
+	line "ROCKET está en el"
+	cont "MT. MOON?"
+	cont "¡Estoy hablando"
+	cont "por teléfono!"
 
-	para "Scram!"
+	para "¡Maldita sea!"
 	done
 
 _PewterPokecenterText3::
-	text "#MON CENTERS"
-	line "are wonderful!"
+	text "¡Los CENTROS"
+	line "#MON son"
+	cont "geniales!"
 
-	para "They heal #MON"
-	line "completely."
+	para "Curan a los"
+	line "#MON por"
+	cont "completo."
 
-	para "Even conditions"
-	line "like sleep, burn,"
-	cont "poison and others"
-	cont "are cured."
+	para "Hasta quitan el"
+	line "sueño, las"
+	cont "quemaduras o el"
+	cont "veneno."
 	done
 
 _PewterPokecenterJigglypuffText::
-	text "JIGGLYPUFF: Puu"
-	line "pupuu!"
+	text "JIGGLYPUFF: ¡Puf!"
+	line "¡Puuuff!"
 	done

@@ -289,9 +289,9 @@ ShowTheEndGFX:
 	jp FadeInCredits
 
 TheEndTextString:
-; "T H E  E N D"
-	db $60, " ", $62, " ", $64, "  ", $64, " ", $66, " ", $68, "@"
-	db $61, " ", $63, " ", $65, "  ", $65, " ", $67, " ", $69, "@"
+; "F I N" (tiles $60-$63 hold F and I, $66-$67 hold N)
+	db "   ", $60, " ", $62, " ", $66, "@"
+	db "   ", $61, " ", $63, " ", $67, "@"
 
 PlaceCreditsText:
 	push hl

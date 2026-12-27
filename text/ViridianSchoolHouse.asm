@@ -1,20 +1,20 @@
 _ViridianSchoolHouseBrunetteGirlText::
-	text "Whew! I'm trying"
-	line "to memorize all"
-	cont "my notes."
+	text "Estoy intentando"
+	line "memorizar todas"
+	cont "mis notas."
 	done
 
 _ViridianSchoolHouseLittleGirlText::
-	text "Sis says #MON"
-	line "will become tame"
-	cont "if you treat them"
-	cont "nicely."
+	text "Mi hermana dice"
+	line "que los #MON"
+	cont "se amansan si los"
+	cont "tratas bien."
 	done
 
 _ViridianSchoolHouseCooltrainerFText::
-	text "Okay!"
+	text "¡Muy bien!"
 
-	para "Be sure to read"
-	line "the blackboard"
-	cont "carefully!"
+	para "¡No olvides leer"
+	line "la pizarra con"
+	cont "mucha atención!"
 	done

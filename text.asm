@@ -27,9 +27,6 @@ INCLUDE "text/SilphCo4F.asm"
 INCLUDE "text/SilphCo5F.asm"
 INCLUDE "text/SilphCo6F.asm"
 INCLUDE "text/SilphCo7F.asm"
-INCLUDE "text/SilphCo8F.asm"
-INCLUDE "text/SilphCo9F.asm"
-INCLUDE "text/SilphCo10F.asm"
 
 
 SECTION "Text 2", ROMX
@@ -51,12 +48,6 @@ INCLUDE "text/CeruleanCaveB1F.asm"
 INCLUDE "text/VictoryRoad1F.asm"
 INCLUDE "text/LancesRoom.asm"
 INCLUDE "text/HallOfFame.asm"
-INCLUDE "text/ChampionsRoom.asm"
-INCLUDE "text/LoreleisRoom.asm"
-INCLUDE "text/BrunosRoom.asm"
-INCLUDE "text/AgathasRoom.asm"
-INCLUDE "text/RockTunnelB1F.asm"
-INCLUDE "text/SeafoamIslandsB4F.asm"
 
 INCLUDE "data/text/text_2.asm"
 
@@ -254,6 +245,19 @@ INCLUDE "text/CinnabarIsland.asm"
 INCLUDE "text/SaffronCity.asm"
 
 INCLUDE "data/text/text_9.asm"
+
+
+SECTION "Text 10", ROMX
+
+INCLUDE "text/SilphCo8F.asm"
+INCLUDE "text/SilphCo9F.asm"
+INCLUDE "text/SilphCo10F.asm"
+INCLUDE "text/RockTunnelB1F.asm"
+INCLUDE "text/SeafoamIslandsB4F.asm"
+INCLUDE "text/AgathasRoom.asm"
+INCLUDE "text/BrunosRoom.asm"
+INCLUDE "text/LoreleisRoom.asm"
+INCLUDE "text/ChampionsRoom.asm"
 
 
 SECTION "Pokédex Text", ROMX

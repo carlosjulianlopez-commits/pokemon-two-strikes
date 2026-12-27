@@ -1,56 +1,60 @@
 _FileDataDestroyedText::
-	text "The file data is"
-	line "destroyed!"
+	text "¡Destruidos datos"
+	line "del archivo!"
 	prompt
 
 _WouldYouLikeToSaveText::
-	text "Would you like to"
-	line "SAVE the game?"
+	text "¿Quieres GUARDAR"
+	line "el juego?"
 	done
 
 _SavingText::
-	text "Saving..."
+	text "Guardando..."
 	done
 
 _GameSavedText::
-	text "<PLAYER> saved"
-	line "the game!"
+	text "¡<PLAYER>"
+	line "guardó el juego!"
 	done
 
 _OlderFileWillBeErasedText::
-	text "The older file"
-	line "will be erased to"
-	cont "save. Okay?"
+	text "Será borrado el"
+	line "archivo anterior."
+	cont "¿De acuerdo?"
 	done
 
 _WhenYouChangeBoxText::
-	text "When you change a"
-	line "#MON BOX, data"
-	cont "will be saved."
+	text "Si cambias una"
+	line "CAJA de <PKMN>,"
+	cont "sus datos serán"
+	cont "guardados."
 
-	para "Is that okay?"
+	para "¿Estás de"
+	line "acuerdo?"
 	done
 
 _ChooseABoxText::
-	text "Choose a"
-	line "<PKMN> BOX.@"
+	text "Elige una CAJA"
+	line "de <PKMN>.@"
 	text_end
 
 _EvolvedText::
+	text "¡@"
 	text_ram wStringBuffer
-	text " evolved"
+	text " evol."
 	done
 
 _IntoText::
 	text_start
-	line "into @"
+	line "en @"
 	text_ram wNameBuffer
 	text "!"
 	done
 
 _StoppedEvolvingText::
-	text "Huh? @"
+	text "¿Eh? ¡@"
 	text_ram wStringBuffer
 	text_start
-	line "stopped evolving!"
+	line "dejó de"
+	cont "evolucionar!"
 	prompt

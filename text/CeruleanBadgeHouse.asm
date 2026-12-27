@@ -1,68 +1,74 @@
 _CeruleanBadgeHouseMiddleAgedManText::
-	text "#MON BADGEs"
-	line "are owned only by"
-	cont "skilled trainers."
+	text "Sólo tienen"
+	line "MEDALLAS los"
+	cont "entrenadores"
+	cont "más hábiles."
 
-	para "I see you have"
-	line "at least one."
+	para "Ya veo que tienes"
+	line "una por lo menos."
 
-	para "Those BADGEs have"
-	line "amazing secrets!"
+	para "¡Esas MEDALLAS"
+	line "guardan secretos"
+	cont "increíbles!"
 	prompt
 
 _CeruleanBadgeHouseMiddleAgedManWhichBadgeText::
-	text "Now then..."
+	text "Dime..."
 
-	para "Which of the 8"
-	line "BADGEs should I"
-	cont "describe?"
+	para "¿Cuál de las 8"
+	line "MEDALLAS debería"
+	cont "describirte?"
 	done
 
 _CeruleanBadgeHouseMiddleAgedManVisitAnyTimeText::
-	text "Come visit me any-"
-	line "time you wish."
+	text "¡Ven a verme"
+	line "cuando quieras!"
 	done
 
 _CeruleanBadgeHouseBoulderBadgeText::
-	text "The ATTACK of all"
-	line "#MON increases"
-	cont "a little bit."
+	text "Aumenta un poco el"
+	line "ATAQUE de todos"
+	cont "tus #MON."
 
-	para "It also lets you"
-	line "use FLASH any-"
-	cont "time you desire."
+	para "Además, podrás"
+	line "usar DESTELLO"
+	cont "cuando quieras."
 	prompt
 
 _CeruleanBadgeHouseCascadeBadgeText::
-	text "#MON up to L30"
-	line "will obey you."
+	text "Los #MON de"
+	line "nivel inferior a"
+	cont "30 te obedecerán."
 
-	para "Any higher, they"
-	line "become unruly!"
+	para "¡Los de nivel"
+	line "superior, serán"
+	cont "incontrolables!"
 
-	para "It also lets you"
-	line "use CUT outside"
-	cont "of battle."
+	para "Y podrás usar"
+	line "CORTAR fuera del"
+	cont "combate."
 	prompt
 
 _CeruleanBadgeHouseThunderBadgeText::
-	text "The SPEED of all"
-	line "#MON increases"
-	cont "a little bit."
+	text "La VELOCIDAD de"
+	line "todos los #MON"
+	cont "aumenta un poco."
 
-	para "It also lets you"
-	line "use FLY outside"
-	cont "of battle."
+	para "Y podrás utilizar"
+	line "VOLAR fuera del"
+	cont "combate."
 	prompt
 
 _CeruleanBadgeHouseRainbowBadgeText::
-	text "#MON up to L50"
-	line "will obey you."
+	text "Los #MON de"
+	line "nivel inferior a"
+	cont "50 te obedecerán."
 
-	para "Any higher, they"
-	line "become unruly!"
+	para "¡Los de nivel"
+	line "superior serán"
+	cont "incontrolables!"
 
-	para "It also lets you"
-	line "use STRENGTH out-"
-	cont "side of battle."
+	para "Y podrás usar la"
+	line "FUERZA fuera del"
+	cont "combate."
 	prompt

@@ -1,51 +1,52 @@
 _PokemonTowerJessieJamesText1::
-	text "Stop right there!@"
+	text "¡Alto ahí!@"
 	text_end
 
 _PokemonTowerJessieJamesText2::
-	text "Grampa here wanted"
-	line "to complain, so"
-	cont "we're setting him"
-	cont "straight."
+	text "El abuelo quería"
+	line "quejarse y lo"
+	cont "estamos poniendo"
+	cont "en su sitio."
 
-	para "So render yourself"
-	line "invisible, or"
-	cont "prepare to fight!"
+	para "¡Así que esfúmate"
+	line "o prepárate para"
+	cont "luchar!"
 	done
 
 _PokemonTowerJessieJamesText3::
-	text "You"
-	line "will regret this!"
+	text "¡Te vas a"
+	line "arrepentir!"
 	prompt
 
 _PokemonTowerJessieJamesText4::
-	text "Looks like TEAM"
-	line "ROCKET's blasting"
-	cont "off again!@"
+	text "¡El TEAM ROCKET"
+	line "despega otra vez!@"
 	text_end
 
 _PokemonTower7FMrFujiRescueText::
-	text "MR.FUJI: Heh? You"
-	line "came to save me?"
+	text "SR. FUJI: ¿Qué?"
+	line "¿Has venido a"
+	cont "salvarme?"
 
-	para "Thank you. But, I"
-	line "came here of my"
-	cont "own free will."
+	para "¡Gracias! Pero"
+	line "estoy aquí por mi"
+	cont "propia voluntad."
 
-	para "I came to calm"
-	line "the soul of"
-	cont "CUBONE's mother."
+	para "Vine a calmar el"
+	line "espíritu de la"
+	cont "madre de CUBONE."
 
-	para "I think MAROWAK's"
-	line "spirit has gone"
-	cont "to the afterlife."
+	para "Creo que el"
+	line "espíritu de"
+	cont "MAROWAK partió"
+	cont "al más allá."
 
-	para "I must thank you"
-	line "for your kind"
-	cont "concern!"
+	para "¡Agradezco tu"
+	line "noble interés!"
 
-	para "Follow me to my"
-	line "home, #MON"
-	cont "HOUSE at the foot"
-	cont "of this tower."
+	para "Acompáñame a mi"
+	line "casa, a la CASA"
+	cont "#MON que"
+	cont "hay al pie de"
+	cont "esta torre."
 	done

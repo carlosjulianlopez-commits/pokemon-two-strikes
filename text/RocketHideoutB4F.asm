@@ -1,67 +1,71 @@
 _RocketHideoutJessieJamesText1::
-	text "Not another step,"
-	line "brat!@"
+	text "¡Ni un paso más,"
+	line "mocoso!@"
 	text_end
 
 _RocketHideoutJessieJamesText2::
-	text "How dare you"
-	line "humiliate us at"
+	text "¡Cómo te atreves a"
+	line "humillarnos en"
 	cont "MT.MOON!"
 
-	para "It's payback time,"
-	line "you brat!"
+	para "¡Ahora vas a"
+	line "pagarlo, mocoso!"
 	done
 
 _RocketHideoutJessieJamesText3::
-	text "Such"
-	line "a dreadful twerp!"
+	text "¡Qué crío más"
+	line "odioso!"
 	prompt
 
 _RocketHideoutJessieJamesText4::
-	text "Looks like TEAM"
-	line "ROCKET's blasting"
-	cont "off again!@"
+	text "¡El TEAM ROCKET"
+	line "despega otra vez!@"
 	text_end
 
 _RocketHideoutB4FGiovanniImpressedYouGotHereText::
-	text "So! I must say, I"
-	line "am impressed you"
-	cont "got here!"
+	text "¡Mmm! ¡Estoy muy"
+	line "impresionado de"
+	cont "que hayas llegado"
+	cont "hasta aquí!"
 	done
 
 _RocketHideoutB4FGiovanniWhatCannotBeText::
-	text "WHAT!"
-	line "This cannot be!"
+	text "¿QUÉ?"
+	line "¡Esto es"
+	cont "imposible!"
 	prompt
 
 _RocketHideoutB4FGiovanniHopeWeMeetAgainText::
-	text "I see that you"
-	line "raise #MON"
-	cont "with utmost care."
+	text "Ya veo que has"
+	line "entrenado a tus"
+	cont "#MON con"
+	cont "mucho cuidado."
 
-	para "A child like you"
-	line "would never"
-	cont "understand what I"
-	cont "hope to achieve."
+	para "¡Un niño como tú"
+	line "jamás entendería"
+	cont "cuáles son mis"
+	cont "planes!"
 
-	para "I shall step"
-	line "aside this time!"
+	para "¡En esta ocasión"
+	line "te dejaré pasar!"
 
-	para "I hope we meet"
-	line "again..."
+	para "Espero que nos"
+	line "volvamos a ver."
 	done
 
 _RocketHideoutB4FRocketBattleText::
-	text "The elevator"
-	line "doesn't work? Who"
-	cont "has the LIFT KEY?"
+	text "¿No funciona el"
+	line "ascensor? ¿Quién"
+	cont "tiene la LLAVE"
+	cont "del ASCENSOR?"
 	done
 
 _RocketHideoutB4FRocketEndBattleText::
-	text "No!"
+	text "¡No!"
 	prompt
 
 _RocketHideoutB4FRocketAfterBattleText::
-	text "Oh no! I dropped"
-	line "the LIFT KEY!"
+	text "¡Oh no! ¡He"
+	line "perdido la LLAVE"
+	cont "del ASCENSOR!"
 	done

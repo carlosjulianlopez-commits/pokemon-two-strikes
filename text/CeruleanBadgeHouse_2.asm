@@ -1,28 +1,32 @@
 _CeruleanBadgeHouseSoulBadgeText::
-	text "The DEFENSE of all"
-	line "#MON increases"
-	cont "a little bit."
+	text "La DEFENSA de"
+	line "todos los #MON"
+	cont "aumenta un poco."
 
-	para "It also lets you"
-	line "use SURF outside"
-	cont "of battle."
+	para "Y podrás usar el"
+	line "SURF fuera del"
+	cont "combate."
 	prompt
 
 _CeruleanBadgeHouseMarshBadgeText::
-	text "#MON up to L70"
-	line "will obey you."
+	text "Los #MON de"
+	line "nivel inferior a"
+	cont "70 te obedecerán."
 
-	para "Any higher, they"
-	line "become unruly!"
+	para "¡Los de nivel"
+	line "superior serán"
+	cont "incontrolables!"
 	prompt
 
 _CeruleanBadgeHouseVolcanoBadgeText::
-	text "Your #MON's"
-	line "SPECIAL abilities"
-	cont "increase a bit."
+	text "Las habilidades"
+	line "ESPECIALES de"
+	cont "tus #MON"
+	cont "aumentan un poco."
 	prompt
 
 _CeruleanBadgeHouseEarthBadgeText::
-	text "All #MON will"
-	line "obey you!"
+	text "¡Todos los"
+	line "#MON"
+	cont "te obedecerán!"
 	prompt

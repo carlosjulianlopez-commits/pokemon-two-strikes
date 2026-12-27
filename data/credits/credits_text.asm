@@ -90,8 +90,8 @@ CreditsTextPointers:
 	assert_table_length NUM_CRED_STRINGS
 
 CreditsText_Version:
-	db -6, "YELLOW VERSION"
-	next   "    STAFF@"
+	db -8, "EDICIÓN AMARILLA"
+	next   "    EQUIPO@"
 CreditsText_Tajiri:
 	db -6, "SATOSHI TAJIRI@"
 CreditsText_Oota:
@@ -149,35 +149,35 @@ CreditsText_Yuda:
 CreditsText_Pokemon:
 	db -3, "#MON@"
 CreditsText_Director:
-	db -3, "DIRECTOR@"
+	db -4, "DIRECTOR@"
 CreditsText_Programmers:
-	db -5, "PROGRAMMERS@"
+	db -6, "PROGRAMADORES@"
 CreditsText_CharacterDesign:
-	db -7, "CHARACTER DESIGN@"
+	db -8, "DISEÑO PERSONAJES@"
 CreditsText_Music:
-	db -2, "MUSIC@"
+	db -3, "MÚSICA@"
 CreditsText_SoundEffects:
-	db -6, "SOUND EFFECTS@"
+	db -8, "EFECTOS DE SONIDO@"
 CreditsText_GameDesign:
-	db -5, "GAME DESIGN@"
+	db -8, "DISEÑO DEL JUEGO@"
 CreditsText_MonsterDesign:
-	db -6, "MONSTER DESIGN@"
+	db -8, "DISEÑO CRIATURAS@"
 CreditsText_GameScenario:
-	db -6, "GAME SCENARIO@"
+	db -7, "GUION DEL JUEGO@"
 CreditsText_ParametricDesign:
-	db -7, "PARAMETRIC DESIGN@"
+	db -9, "DISEÑO PARAMÉTRICO@"
 CreditsText_MapDesign:
-	db -4, "MAP DESIGN@"
+	db -7, "DISEÑO DE MAPAS@"
 CreditsText_Testing:
-	db -6, "PRODUCT TESTING@"
+	db -3, "PRUEBAS@"
 CreditsText_SpecialThanks:
-	db -6, "SPECIAL THANKS@"
+	db -7, "AGRADECIMIENTOS@"
 CreditsText_Producers:
-	db -4, "PRODUCERS@"
+	db -5, "PRODUCTORES@"
 CreditsText_Producer:
-	db -3, "PRODUCER@"
+	db -4, "PRODUCTOR@"
 CreditsText_ExecutiveProducer:
-	db -8, "EXECUTIVE PRODUCER@"
+	db -7, "PROD. EJECUTIVO@"
 CreditsText_Tamada:
 	db -6, "SOUSUKE TAMADA@"
 CreditsText_Oota2:
@@ -216,17 +216,17 @@ CreditsText_Fuzii:
 	db -5, "TAKAYA FUZII@"
 CreditsText_Shogakukan:
 	db -4, "SHOGAKUKAN"
-	next   "PRODUCTION@"
+	next   "PRODUCCIÓN@"
 CreditsText_Ootani:
 	db -5, "IKUE OOTANI@"
 CreditsText_PikachuVoice:
-	db -6, "PIKACHU VOICE@"
+	db -7, "VOZ DE PIKACHU@"
 
 	db -3, "××××××××@"
 CreditsText_USStaff:
-	db -7, "US VERSION STAFF@"
+	db -8, "EQUIPO DE EE.UU.@"
 CreditsText_USCoord:
-	db -7, "US COORDINATION@"
+	db -9, "COORDINACIÓN EE.UU.@"
 CreditsText_Tilden:
 	db -5, "GAIL TILDEN@"
 CreditsText_Kawakami:
@@ -238,7 +238,7 @@ CreditsText_Shoemake:
 CreditsText_Osborne:
 	db -5, "SARA OSBORNE@"
 CreditsText_Translation:
-	db -7, "TEXT TRANSLATION@"
+	db -5, "TRADUCCIÓN@"
 CreditsText_Ogasawara:
 	db -6, "NOB OGASAWARA@"
 CreditsText_Iwata:
@@ -254,7 +254,7 @@ CreditsText_Fukui:
 CreditsText_SuperMarioClub2:
 	db -9, "NCL SUPER MARIO CLUB@"
 CreditsText_Paad:
-	db -5, "PAAD TESTING@"
+	db -6, "PRUEBAS PAAD@"
 CreditsText_Hosokawa:
 	db -8, "TAKEHIKO HOSOKAWA@"
 CreditsText_Okubo:

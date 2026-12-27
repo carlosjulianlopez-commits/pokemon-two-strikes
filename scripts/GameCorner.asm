@@ -520,10 +520,10 @@ GameCornerDrawCoinBox:
 	ret
 
 GameCornerMoneyText:
-	db "MONEY@"
+	db "DIN.@"
 
 GameCornerCoinText:
-	db "COIN@"
+	db "FICHAS@"
 
 GameCornerBlankText1:
 	db "       @"

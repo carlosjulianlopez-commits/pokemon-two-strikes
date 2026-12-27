@@ -1,16 +1,17 @@
 _ViridianForestSouthGateGirlText::
-	text "Are you going to"
-	line "VIRIDIAN FOREST?"
-	cont "Be careful, it's"
-	cont "a natural maze!"
+	text "¿Piensas ir al"
+	line "BOSQUE VERDE?"
+	cont "¡Ten cuidado!"
+	cont "¡Es un auténtico"
+	cont "laberinto!"
 	done
 
 _ViridianForestSouthGateLittleGirlText::
-	text "You have to roam"
-	line "far to get new"
-	cont "kinds of #MON."
+	text "Hay que ir lejos"
+	line "para hallar otros"
+	cont "#MON."
 
-	para "Look for other"
-	line "types outside of"
-	cont "VIRIDIAN FOREST."
+	para "Busca otras"
+	line "especies fuera"
+	cont "del BOSQUE VERDE."
 	done

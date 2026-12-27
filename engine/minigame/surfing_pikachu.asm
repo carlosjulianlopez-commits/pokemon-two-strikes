@@ -1529,7 +1529,7 @@ SurfingMinigame_PrintTextHiScore:
 	ret
 
 .Hi_Score:
-	db $20, $2e, $2f, $30, $31, $2c, $32, $23, $33 ; Hi-Score!!
+	db $2a, $27, $22, $31, $2c, $32, $29, $33, $ff ; ¡Record!!
 .Hi_ScoreEnd:
 
 SurfingMinigame_WriteHPLeft:
@@ -1541,7 +1541,7 @@ SurfingMinigame_WriteHPLeft:
 	ret
 
 .HP_Left:
-	db $20, $21, $ff, $22, $23, $24, $25 ; HP Left
+	db $21, $30, $ff, $32, $23, $26, $25 ; PS rest
 .HP_LeftEnd:
 
 SurfingMinigame_AddRemainingHPToTotal:
@@ -1595,7 +1595,7 @@ SurfingMinigame_WriteRadness:
 	ret
 
 .Radness:
-	db $27, $28, $29, $2a, $23, $26, $26 ; Radness
+	db $20, $26, $25, $2e, $2d, $2c, $ff ; Estilo
 .RadnessEnd:
 
 SurfingMinigame_AddRadnessToTotal:

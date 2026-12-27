@@ -1,107 +1,118 @@
 _SilphCo5FSilphWorkerMThatsYouRightText::
-	text "TEAM ROCKET is"
-	line "in an uproar over"
-	cont "some intruder."
-	cont "That's you right?"
+	text "El TEAM ROCKET"
+	line "está buscando a"
+	cont "un intruso. Te"
+	cont "buscan a ti ¿no?"
 	done
 
 _SilphCo5FSilphWorkerMYoureOurHeroText::
-	text "TEAM ROCKET took"
-	line "off! You're our"
-	cont "hero! Thank you!"
+	text "¡El TEAM ROCKET"
+	line "se fue! ¡Gracias!"
+	cont "¡Eres un héroe!"
 	done
 
 _SilphCo5FRocket1BattleText::
-	text "I heard a kid was"
-	line "wandering around."
+	text "Dicen que había"
+	line "un niño por"
+	cont "aquí."
 	done
 
 _SilphCo5FRocket1EndBattleText::
-	text "Boom!"
+	text "¡Boooom!"
 	prompt
 
 _SilphCo5FRocket1AfterBattleText::
-	text "It's not smart"
-	line "to pick a fight"
-	cont "with TEAM ROCKET!"
+	text "¡No es que sea"
+	line "muy inteligente"
+	cont "provocar al"
+	cont "TEAM ROCKET!"
 	done
 
 _SilphCo5FScientistBattleText::
-	text "We study #"
-	line "BALL technology"
-	cont "on this floor!"
+	text "¡En este piso"
+	line "estudiamos la"
+	cont "tecnología de"
+	cont "las # BALL!"
 	done
 
 _SilphCo5FScientistEndBattleText::
-	text "Dang!"
-	line "Blast it!"
+	text "¡Uff!"
+	line "¡Maldición!"
 	prompt
 
 _SilphCo5FScientistAfterBattleText::
-	text "We worked on the"
-	line "ultimate #"
-	cont "BALL which would"
-	cont "catch anything!"
+	text "¡Trabajamos en"
+	line "una nueva"
+	cont "# BALL capaz"
+	cont "de atraparlo"
+	cont "todo!"
 	done
 
 _SilphCo5FRockerBattleText::
-	text "Whaaat? There"
-	line "shouldn't be any"
-	cont "children here!"
+	text "¿Quééé? ¡Aquí no"
+	line "debería haber"
+	cont "críos!"
 	done
 
 _SilphCo5FRockerEndBattleText::
-	text "Oh"
-	line "goodness!"
+	text_start
+	line "¡Oh no!"
+	cont "¡Dios mío!"
 	prompt
 
 _SilphCo5FRockerAfterBattleText::
-	text "You're only on 5F."
-	line "It's a long way"
-	cont "to my BOSS!"
+	text "¡Sólo has llegado"
+	line "al 4P! ¡Mi JEFE"
+	cont "aún está muy"
+	cont "lejos!"
 	done
 
 _SilphCo5FRocket2BattleText::
-	text "Show TEAM ROCKET"
-	line "a little respect!"
+	text "¡Respeta un poco"
+	line "al TEAM ROCKET!"
 	done
 
 _SilphCo5FRocket2EndBattleText::
-	text "Cough..."
-	line "Cough..."
+	text_start
+	line "(Tos)... (Tos)..."
 	prompt
 
 _SilphCo5FRocket2AfterBattleText::
-	text "Which reminds me."
+	text "Eso me recuerda"
+	line "que..."
 
-	para "KOFFING evolves"
-	line "into WEEZING!"
+	para "¡KOFFING se"
+	line "transforma en"
+	cont "WEEZING!"
 	done
 
 _SilphCo5FPokemonReport1Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "¡Un INFORME sobre"
+	line "los #MON!"
 
-	para "#MON LAB"
-	line "created PORYGON,"
-	cont "the first virtual"
-	cont "reality #MON."
+	para "PORYGON, el "
+	line "primer #MON"
+	cont "virtual, se creó"
+	cont "en el LABORATORIO"
+	cont "#MON."
 	done
 
 _SilphCo5FPokemonReport2Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "¡Un INFORME sobre"
+	line "los #MON!"
 
-	para "Over 160 #MON"
-	line "techniques have"
-	cont "been confirmed."
+	para "¡Confirmados más"
+	line "de 160 ataques"
+	cont "de #MON!"
 	done
 
 _SilphCo5FPokemonReport3Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "¡Un INFORME sobre"
+	line "los #MON!"
 
-	para "4 #MON evolve"
-	line "only when traded"
-	cont "by link-cable."
+	para "¡Hay 4 #MON"
+	line "que sólo se"
+	cont "desarrollan si"
+	cont "se intercambian"
+	cont "vía cable-link!"
 	done

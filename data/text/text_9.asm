@@ -1,248 +1,262 @@
 _ItemUseBallText00::
-	text "It dodged the"
-	line "thrown BALL!"
+	text "¡Esquivó la bola"
+	line "que le tiraron!"
 
-	para "This #MON"
-	line "can't be caught!"
+	para "¡Este #MON"
+	line "no puede ser"
+	cont "atrapado!"
 	prompt
 
 _ItemUseBallText01::
-	text "You missed the"
-	line "#MON!"
+	text "¡¡No acertaste al"
+	line "#MON!!"
 	prompt
 
 _ItemUseBallText02::
-	text "Darn! The #MON"
-	line "broke free!"
+	text "¡Maldición!"
+	line "¡El #MON"
+	cont "se escapó!"
 	prompt
 
 _ItemUseBallText03::
-	text "Aww! It appeared"
-	line "to be caught! "
+	text "¡Auu! ¡Creía"
+	line "haberlo atrapado!"
 	prompt
 
 _ItemUseBallText04::
-	text "Shoot! It was so"
-	line "close too!"
+	text "¡Cáspita! ¡Estaba"
+	line "tan cerca!"
 	prompt
 
 _ItemUseBallText05::
-	text "All right!"
-	line "@"
+	text "¡Muy bien!"
+	line "¡@"
 	text_ram wEnemyMonNick
-	text " was"
-	cont "caught!@"
+	text_start
+	cont "fue atrapado!@"
 	text_end
 
 _ItemUseBallText07::
+	text "¡@"
 	text_ram wBoxMonNicks
-	text " was"
-	line "transferred to"
-	cont "BILL's PC!"
+	text_start
+	line "fue transferido"
+	cont "al PC de BILL!"
 	prompt
 
 _ItemUseBallText08::
+	text "¡@"
 	text_ram wBoxMonNicks
-	text " was"
-	line "transferred to"
-	cont "someone's PC!"
+	text_start
+	line "fue transferido"
+	cont "al PC de Alguien!"
 	prompt
 
 _ItemUseBallText06::
-	text "New #DEX data"
-	line "will be added for"
+	text "¡Serán añadidos"
+	line "nuevos datos"
+	cont "#DEX sobre"
 	cont "@"
 	text_ram wEnemyMonNick
 	text "!@"
 	text_end
 
 _SurfingGotOnText::
-	text "<PLAYER> got on"
-	line "@"
+	text "¡<PLAYER> se monta"
+	line "en @"
 	text_ram wNameBuffer
 	text "!"
 	prompt
 
 _SurfingNoPlaceToGetOffText::
-	text "There's no place"
-	line "to get off!"
+	text "¡No hay sitio"
+	line "por donde salir!"
 	prompt
 
 _RefusingText::
 	text_ram wNameBuffer
 	text_start
-	line "is refusing!"
+	line "se niega!"
 	prompt
 
 _VitaminStatRoseText::
-	text_ram wNameBuffer
-	text "'s"
-	line "@"
 	text_ram wStringBuffer
-	text " rose."
+	text " de"
+	line "@"
+	text_ram wNameBuffer
+	text " creció."
 	prompt
 
 _VitaminNoEffectText::
-	text "It won't have any"
-	line "effect."
+	text "No surtirá ningún"
+	line "efecto."
 	prompt
 
 _ThrewBaitText::
-	text "<PLAYER> threw"
-	line "some BAIT."
+	text "<PLAYER> lanzó"
+	line "algo de CEBO."
 	done
 
 _ThrewRockText::
-	text "<PLAYER> threw a"
-	line "ROCK."
+	text "<PLAYER> lanzó"
+	line "una ROCA."
 	done
 
 _PlayedFluteNoEffectText::
-	text "Played the #"
-	line "FLUTE."
+	text "Tocada la #"
+	line "FLAUTA."
 
-	para "Now, that's a"
-	line "catchy tune!"
+	para "¡Es una melodía"
+	line "muy pegadiza!"
 	prompt
 
 _FluteWokeUpText::
-	text "All sleeping"
-	line "#MON woke up."
+	text "Todos los"
+	line "#MON dormidos"
+	cont "se despertaron."
 	prompt
 
 _PlayedFluteHadEffectText::
-	text "<PLAYER> played the"
-	line "# FLUTE.@"
+	text "<PLAYER> tocó la"
+	line "# FLAUTA.@"
 	text_end
 
 _CoinCaseNumCoinsText::
-	text "Coins"
-	line "@"
 	text_bcd wPlayerCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text " "
+	text_start
+	line "fichas."
 	prompt
 
 _ItemfinderFoundItemText::
-	text "Yes! ITEMFINDER"
-	line "indicates there's"
-	cont "an item nearby."
+	text "¡Bien!"
+	line "¡El BUSCAOBJETOS"
+	cont "indica que hay"
+	cont "un objeto cerca!"
 	prompt
 
 _ItemfinderFoundNothingText::
-	text "Nope! ITEMFINDER"
-	line "isn't responding."
+	text "¡No!"
+	line "El BUSCAOBJETOS"
+	cont "no responde."
 	prompt
 
 _RaisePPWhichTechniqueText::
-	text "Raise PP of which"
-	line "technique?"
+	text "¿Aumentar PP de"
+	line "qué ataque?"
 	done
 
 _RestorePPWhichTechniqueText::
-	text "Restore PP of"
-	line "which technique?"
+	text "¿Restaurar PP de"
+	line "qué ataque?"
 	done
 
 _PPMaxedOutText::
+	text "Los PP de"
+	line "@"
 	text_ram wStringBuffer
-	text "'s PP"
-	line "is maxed out."
+	text_start
+	cont "están al máximo."
 	prompt
 
 _PPIncreasedText::
+	text "PP de @"
 	text_ram wStringBuffer
-	text "'s PP"
-	line "increased."
+	text_start
+	line "aumentados."
 	prompt
 
 _PPRestoredText::
-	text "PP was restored."
+	text "PP restaurados."
 	prompt
 
 _BootedUpTMText::
-	text "Booted up a TM!"
+	text "¡MT escogida!"
 	prompt
 
 _BootedUpHMText::
-	text "Booted up an HM!"
+	text "¡Escogida una MO!"
 	prompt
 
 _TeachMachineMoveText::
-	text "It contained"
+	text "¡Ésta contiene"
 	line "@"
 	text_ram wStringBuffer
 	text "!"
 
-	para "Teach @"
+	para "¿Enseñar"
+	line "@"
 	text_ram wStringBuffer
 	text_start
-	line "to a #MON?"
+	cont "a un #MON?"
 	done
 
 _MonCannotLearnMachineMoveText::
 	text_ram wNameBuffer
-	text " is not"
-	line "compatible with"
+	text " no es"
+	line "compatible con"
 	cont "@"
 	text_ram wStringBuffer
 	text "."
 
-	para "It can't learn"
+	para "No puede aprender"
 	line "@"
 	text_ram wStringBuffer
 	text "."
 	prompt
 
 _ItemUseNotTimeText::
-	text "OAK: <PLAYER>!"
-	line "This isn't the"
-	cont "time to use that! "
+	text "OAK: ¡<PLAYER>!"
+	line "¡Éste no es"
+	cont "momento de"
+	cont "usarlo!"
 	prompt
 
 _ItemUseNotYoursToUseText::
-	text "This isn't yours"
-	line "to use!"
+	text "No puedes usarlo"
+	line "porque no es tuyo"
 	prompt
 
 _ItemUseNoEffectText::
-	text "It won't have any"
-	line "effect."
+	text "No surtirá ningún"
+	line "efecto."
 	prompt
 
 _ThrowBallAtTrainerMonText1::
-	text "The trainer"
-	line "blocked the BALL!"
+	text "¡El entrenador"
+	line "bloqueó la bola!"
 	prompt
 
 _ThrowBallAtTrainerMonText2::
-	text "Don't be a thief!"
+	text "¡No robes nada!"
 	prompt
 
 _NoCyclingAllowedHereText::
-	text "No cycling"
-	next "allowed here."
+	text "Está prohibido"
+	next "pedalear aquí."
 	prompt
 
 _NoSurfingHereText::
-	text "No SURFing on"
-	line "@"
+	text "¡Aquí está"
+	line "prohibido SURFEAR"
+	cont "en @"
 	text_ram wNameBuffer
-	text " here!"
+	text "!"
 	prompt
 
 _BoxFullCannotThrowBallText::
-	text "The #MON BOX"
-	line "is full! Can't"
-	cont "use that item!"
+	text "¡La CAJA #MON"
+	line "está llena! ¡No"
+	cont "puedes usar"
+	cont "ese objeto!"
 	prompt
 
 _DontHavePokemonText::
-	text "You don't have a "
+	text "¡No tienes ningún"
 	line "#MON!"
 	prompt
 
 _ItemUseText001::
-	text "<PLAYER> used@"
+	text "¡<PLAYER> utilizó@"
 	text_end
 
 _ItemUseText002::
@@ -251,192 +265,195 @@ _ItemUseText002::
 	done
 
 _GotOnBicycleText1::
-	text "<PLAYER> got on the@"
+	text "¡<PLAYER> subió en@"
 	text_end
 
 _GotOnBicycleText2::
+	text "la @"
 	text_ram wStringBuffer
 	text "!"
 	prompt
 
 _GotOffBicycleText1::
-	text "<PLAYER> got off@"
+	text "<PLAYER> bajó de@"
 	text_end
 
 _GotOffBicycleText2::
-	text "the @"
+	text "la @"
 	text_ram wStringBuffer
 	text "."
 	prompt
 
 _ThrewAwayItemText::
-	text "Threw away"
-	line "@"
 	text_ram wNameBuffer
-	text "."
+	text_start
+	line "arrojado."
 	prompt
 
 _IsItOKToTossItemText::
-	text "Is it OK to toss"
+	text "¿Puedo tirar"
 	line "@"
 	text_ram wStringBuffer
 	text "?"
 	prompt
 
 _TooImportantToTossText::
-	text "That's too impor-"
-	line "tant to toss!"
+	text "¡Eso es demasiado"
+	line "importante para"
+	cont "ser tirado!"
 	prompt
 
 _AlreadyKnowsText::
+	text "¡@"
 	text_ram wNameBuffer
-	text " knows"
+	text " sabe"
 	line "@"
 	text_ram wStringBuffer
 	text "!"
 	prompt
 
 _ConnectCableText::
-	text "Okay, connect the"
-	line "cable like so!"
+	text "¡Bien! ¡Conecta"
+	line "el cable así!"
 	prompt
 
 _TradedForText::
-	text "<PLAYER> traded"
+	text "¡<PLAYER> cambió"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text " for"
+	text " por"
 	cont "@"
 	text_ram wInGameTradeReceiveMonName
 	text "!@"
 	text_end
 
 _WannaTrade1Text::
-	text "I'm looking for"
-	line "@"
-	text_ram wInGameTradeGiveMonName
-	text "! Wanna"
-
-	para "trade one for"
-	line "@"
-	text_ram wInGameTradeReceiveMonName
-	text "? "
-	done
-
-_NoTrade1Text::
-	text "Awww!"
-	line "Oh well..."
-	done
-
-_WrongMon1Text::
-	text "What? That's not"
+	text "¡Busco un"
 	line "@"
 	text_ram wInGameTradeGiveMonName
 	text "!"
 
-	para "If you get one,"
-	line "come back here!"
+	para "¿Quieres cambiarlo"
+	line "por @"
+	text_ram wInGameTradeReceiveMonName
+	text "?"
+	done
+
+_NoTrade1Text::
+	text "¡Auuu!"
+	line "Pues bien..."
+	done
+
+_WrongMon1Text::
+	text "¿Qué? ¡Ése no es"
+	line "@"
+	text_ram wInGameTradeGiveMonName
+	text "!"
+
+	para "¡Si tienes uno,"
+	line "vuelve aquí!"
 	done
 
 _Thanks1Text::
-	text "Hey thanks!"
+	text "¡Muchas gracias!"
 	done
 
 _AfterTrade1Text::
-	text "Isn't my old"
-	line "@"
+	text "¿No es estupendo"
+	line "mi @"
 	text_ram wInGameTradeReceiveMonName
-	text " great?"
+	text "?"
 	done
 
 _WannaTrade2Text::
-	text "Hello there! Do"
-	line "you want to trade"
+	text "¡Hola!"
+	line "¿Quieres cambiar"
 
-	para "your @"
+	para "tu @"
 	text_ram wInGameTradeGiveMonName
 	text_start
-	line "for @"
+	line "por @"
 	text_ram wInGameTradeReceiveMonName
 	text "?"
 	done
 
 _NoTrade2Text::
-	text "Well, if you"
-	line "don't want to..."
+	text "Vale, si no"
+	line "quieres..."
 	done
 
 _WrongMon2Text::
-	text "Hmmm? This isn't"
+	text "¿Qué? Éste no es"
 	line "@"
 	text_ram wInGameTradeGiveMonName
 	text "."
 
-	para "Think of me when"
-	line "you get one."
+	para "Cuando tengas uno"
+	line "piensa en mí."
 	done
 
 _Thanks2Text::
-	text "Thanks!"
+	text "¡Gracias!"
 	done
 
 _AfterTrade2Text::
-	text "Hello there! Your"
-	line "old @"
+	text "¡Hola! ¡Mi viejo"
+	line "@"
 	text_ram wInGameTradeGiveMonName
-	text " is"
-	cont "magnificent!"
+	text " es"
+	cont "magnífico!"
 	done
 
 _WannaTrade3Text::
-	text "Hi! Do you have"
+	text "¡Hola! ¿Tienes un"
 	line "@"
 	text_ram wInGameTradeGiveMonName
 	text "?"
 
-	para "Want to trade it"
-	line "for @"
+	para "¿Quieres cambiarlo"
+	line "por @"
 	text_ram wInGameTradeReceiveMonName
 	text "?"
 	done
 
 _NoTrade3Text::
-	text "That's too bad."
+	text "¡Qué pena!"
 	done
 
 _WrongMon3Text::
-	text "...This is no"
+	text "...Éste no es un"
 	line "@"
 	text_ram wInGameTradeGiveMonName
 	text "."
 
-	para "If you get one,"
-	line "trade it with me!"
+	para "¡Si consigues uno"
+	line "cámbialo conmigo!"
 	done
 
 _Thanks3Text::
-	text "Thanks, pal!"
+	text "¡Gracias, amigo!"
 	done
 
 _AfterTrade3Text::
-	text "How is my old"
-	line "@"
+	text "¿Cómo está mi"
+	line "viejo @"
 	text_ram wInGameTradeReceiveMonName
 	text "?"
 
-	para "My @"
+	para "¡Mi @"
 	text_ram wInGameTradeGiveMonName
-	text " is"
-	line "doing great!"
+	text_start
+	line "está fenomenal!"
 	done
 
 _NothingToCutText::
-	text "There isn't"
-	line "anything to CUT!"
+	text "¡No hay nada"
+	line "que CORTAR!"
 	prompt
 
 _UsedCutText::
+	text "¡@"
 	text_ram wNameBuffer
-	text " hacked"
-	line "away with CUT!"
+	text " lo"
+	line "CORTA todo!"
 	prompt

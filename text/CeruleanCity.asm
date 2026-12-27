@@ -1,235 +1,249 @@
 _CeruleanCityRivalPreBattleText::
-	text "<RIVAL>: Yo!"
+	text "<RIVAL>: ¡Hola"
 	line "<PLAYER>!"
 
-	para "You're still"
-	line "struggling along"
-	cont "back here?"
+	para "¿Sigues avanzando"
+	line "penosamente?"
 
-	para "I'm doing great!"
-	line "I caught a bunch"
-	cont "of strong and"
-	cont "smart #MON!"
+	para "¡Por aquí todo va"
+	line "genial! ¡Atrapé"
+	cont "un montón de"
+	cont "inteligentes y"
+	cont "fuertes #MON!"
 
-	para "Here, let me see"
-	line "what you caught,"
-	cont "<PLAYER>!"
+	para "¡Vale <PLAYER>,"
+	line "veamos qué has"
+	cont "atrapado!"
 	done
 
 _CeruleanCityRivalDefeatedText::
-	text "Hey!"
-	line "Take it easy!"
-	cont "You won already!"
+	text "¡Oye!"
+	line "¡Tranquilo!"
+	cont "¡Ya has ganado!"
 	prompt
 
 _CeruleanCityRivalVictoryText::
-	text "Heh!"
-	line "You're no match"
-	cont "for my genius!"
+	text "¡Je!"
+	line "¡Soy demasiado"
+	cont "genial para ti!"
 	prompt
 
 _CeruleanCityRivalIWentToBillsText::
-	text "<RIVAL>: Hey,"
-	line "guess what?"
+	text "<RIVAL>: ¿Sabes"
+	line "qué me pasó?"
 
-	para "I went to BILL's"
-	line "and got him to"
-	cont "show me his rare"
-	cont "#MON!"
+	para "¡Estuve con BILL"
+	line "y conseguí que me"
+	cont "enseñara sus"
+	cont "raros #MON!"
 
-	para "That added a lot"
-	line "of pages to my"
-	cont "#DEX!"
+	para "¡Y eso añadió"
+	line "muchas páginas"
+	cont "a mi #DEX!"
 
-	para "After all, BILL's"
-	line "world famous as a"
-	cont "#MANIAC!"
+	para "¡Por algo BILL es"
+	line "mundialmente"
+	cont "conocido como"
+	cont "#MANÍACO!"
 
-	para "He invented the"
-	line "#MON Storage"
-	cont "System on PC!"
+	para "¡Él inventó el"
+	line "Sistema de"
+	cont "Almacenamiento"
+	cont "de #MON"
+	cont "para PC!"
 
-	para "Since you're using"
-	line "his system, go"
-	cont "thank him!"
+	para "¡Como estás"
+	line "usando su sistema"
+	cont "dale las gracias!"
 
-	para "Well, I better"
-	line "get rolling!"
-	cont "Smell ya later!"
+	para "¡En fin, mejor"
+	line "que me vaya!"
+	cont "¡Hasta luego!"
 	done
 
 _CeruleanCityRocketText::
-	text "Hey! Stay out!"
-	line "It's not your"
-	cont "yard! Huh? Me?"
+	text "¡Oye! ¡Fuera de"
+	line "aquí! ¡Esto no"
+	cont "te pertenece!"
+	cont "¿Quién? ¿Yo?"
 
-	para "I'm an innocent"
-	line "bystander! Don't"
-	cont "you believe me?"
+	para "¡Soy un inocente"
+	line "peatón! ¿Es que"
+	cont "no me crees?"
 	done
 
 _CeruleanCityRocketReceivedTM28Text::
-	text "<PLAYER> recovered"
-	line "TM28!@"
+	text "¡<PLAYER> recuperó"
+	line "la MT28!@"
 	text_end
 
 _CeruleanCityRocketIBetterGetMovingText::
 	text_start
 
-	para "I better get"
-	line "moving! Bye!@"
+	para "¡Mejor que me"
+	line "vaya! ¡Adiós!@"
 	text_end
 
 _CeruleanCityRocketTM28NoRoomText::
-	text "Make room for"
-	line "this!"
+	text "¡Hazle sitio"
+	line "a esto!"
 
-	para "I can't run until"
-	line "I give it to you!"
+	para "¡No puedo irme"
+	line "hasta dártelo!"
 	done
 
 _CeruleanCityRocketIGiveUpText::
-	text "Stop!"
-	line "I give up! I'll"
-	cont "leave quietly!"
+	text "¡Alto!"
+	line "¡Me rindo!"
+	cont "¡Me iré"
+	cont "tranquilamente!"
 	prompt
 
 _CeruleanCityRocketIllReturnTheTMText::
-	text "OK! I'll return"
-	line "the TM I stole!"
+	text "¡Vale! ¡Devolveré"
+	line "la MT que robé!"
 	prompt
 
 _CeruleanCityCooltrainerMText::
-	text "You're a trainer"
-	line "too? Collecting,"
-	cont "fighting, it's a"
-	cont "tough life."
+	text "¿También eres"
+	line "entrenador?"
+	cont "Recoger, luchar,"
+	cont "¡qué vida tan"
+	cont "dura la nuestra!"
 	done
 
 _CeruleanCitySuperNerd1Text::
-	text "That bush in"
-	line "front of the shop"
-	cont "is in the way."
+	text "Ese arbusto que"
+	line "hay delante de"
+	cont "la tienda me"
+	cont "impide pasar."
 
-	para "There might be a"
-	line "way around."
+	para "Debería poder"
+	line "esquivarlo."
 	done
 
 _CeruleanCitySuperNerd2Text::
-	text "You're making an"
-	line "encyclopedia on"
-	cont "#MON? That"
-	cont "sounds amusing."
+	text "¿Estás haciendo"
+	line "una enciclopedia"
+	cont "de los #MON?"
+	cont "¡Qué increíble!"
 	done
 
 _CeruleanCityGuardText::
-	text "These poor people"
-	line "here were robbed."
+	text "A esta pobre gente"
+	line "le han robado."
 
-	para "We're positive"
-	line "that TEAM ROCKET"
-	cont "is behind this"
-	cont "terrible deed."
+	para "Estamos seguros de"
+	line "que ha sido cosa"
+	cont "del TEAM ROCKET."
 
-	para "Even our POLICE"
-	line "FORCE has trouble"
-	cont "with the ROCKETs!"
+	para "¡Ni la policía"
+	line "puede con los"
+	cont "ROCKET!"
 	done
 
 _CeruleanCityCooltrainerF1ElectrodeUseSonicboomText::
-	text "OK! ELECTRODE!"
-	line "Use SONICBOOM!"
-	cont "Please ELECTRODE,"
-	cont "pay attention!"
+	text "¡Vale! ¡ELECTRODE!"
+	line "¡Usa BOMBA"
+	cont "SÓNICA! ¡Por"
+	cont "favor, ELECTRODE,"
+	cont "haz caso!"
 	done
 
 _CeruleanCityCooltrainerF1ElectrodePunchText::
-	text "ELECTRODE, TACKLE!"
-	line "No! You blew it"
-	cont "again!"
+	text "¡ELECTRODE,"
+	line "PLACAJE! ¡No!"
+	cont "¡Otra vez has"
+	cont "fallado!"
 	done
 
 _CeruleanCityCooltrainerF1ElectrodeWithdrawText::
-	text "ELECTRODE, SWIFT!"
-	line "No! That's wrong!"
+	text "¡ELECTRODE, usa"
+	line "RAPIDEZ! ¡No!"
+	cont "¡Así no!"
 
-	para "Training #MON"
-	line "is difficult!"
+	para "¡Entrenar #MON"
+	line "es difícil!"
 
-	para "Your #MON's"
-	line "obedience depends"
-	cont "on your abilities"
-	cont "as a trainer!"
+	para "¡Que te obedezcan"
+	line "depende de tu"
+	cont "habilidad"
+	cont "entrenando!"
 	done
 
 _CeruleanCityElectrodeTookASnoozeText::
-	text "ELECTRODE took a"
-	line "snooze..."
+	text "¡ELECTRODE se ha"
+	line "echado una"
+	cont "siesta!"
 	done
 
 _CeruleanCityElectrodeIsLoafingAroundText::
-	text "ELECTRODE is"
-	line "loafing around..."
+	text "ELECTRODE está"
+	line "holgazaneando..."
 	done
 
 _CeruleanCityElectrodeTurnedAwayText::
-	text "ELECTRODE turned"
-	line "away..."
+	text "ELECTRODE ha"
+	line "mirado a otro"
+	cont "lado..."
 	done
 
 _CeruleanCityElectrodeIgnoredOrdersText::
-	text "ELECTRODE"
-	line "ignored orders..."
+	text "ELECTRODE ignoró"
+	line "las órdenes..."
 	done
 
 _CeruleanCityCooltrainerF2Text::
-	text "I want a bright"
-	line "red BICYCLE!"
+	text "Quiero una bonita"
+	line "BICICLETA roja."
 
-	para "I'll keep it at"
-	line "home, so it won't"
-	cont "get dirty!"
+	para "¡La guardaré en"
+	line "casa para que no"
+	cont "se ensucie!"
 	done
 
 _CeruleanCitySuperNerd3Text::
-	text "This is CERULEAN"
-	line "CAVE! Horribly"
-	cont "strong #MON"
-	cont "live in there!"
+	text "¡Ésta es la CUEVA"
+	line "CELESTE! ¡En ella"
+	cont "viven unos"
+	cont "#MON"
+	cont "súper fuertes!"
 
-	para "The #MON LEAGUE"
-	line "champion is the"
-	cont "only person who"
-	cont "is allowed in!"
+	para "¡Sólo puede"
+	line "entrar el campeón"
+	cont "de la LIGA"
+	cont "#MON!"
 	done
 
 _CeruleanCitySignText::
-	text "CERULEAN CITY"
-	line "A Mysterious,"
-	cont "Blue Aura"
-	cont "Surrounds It"
+	text "¡CIUDAD CELESTE!"
+	line "¡Una misteriosa"
+	cont "aura azulada la"
+	cont "rodea!"
 	done
 
 _CeruleanCityTrainerTipsText::
-	text "TRAINER TIPS"
+	text "PISTAS ENTRENADOR"
 
-	para "Pressing B Button"
-	line "during evolution"
-	cont "cancels the whole"
-	cont "process."
+	para "Pulsar el botón B"
+	line "durante la"
+	cont "evolución"
+	cont "cancelará todo"
+	cont "el proceso."
 	done
 
 _CeruleanCityBikeShopSign::
-	text "Grass and caves"
-	line "handled easily!"
-	cont "BIKE SHOP"
+	text "¡Hierbas y cuevas"
+	line "bajo control!"
+	cont "TIENDA-BICIS"
 	done
 
 _CeruleanCityGymSign::
-	text "CERULEAN CITY"
-	line "#MON GYM"
-	cont "LEADER: MISTY"
+	text "LÍDER del GIMNASIO"
+	line "#MON de la"
+	cont "CIUDAD CELESTE:"
+	cont "MISTY"
 
-	para "The Tomboyish"
-	line "Mermaid!"
+	para "¡La sirena"
+	line "distorsionada!"
 	done

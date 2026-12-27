@@ -363,23 +363,13 @@ CheckPetitCupRules:
 	ld a, [hli]
 	cp '@'
 	jr nz, .loop2
-	ld a, [hli]
-	cp $7
+	ld a, [hli] ; height in decimetres
+	cp 21
 	jp nc, HeightAbove6Feet8Inches
-	add a
-	add a
-	ld b, a
-	add a
-	add b
-	ld b, a
-	ld a, [hli]
-	add b
-	cp $51
-	jp nc, HeightAbove6Feet8Inches
-	ld a, [hli]
-	sub $b9
+	ld a, [hli] ; weight in hectograms
+	sub LOW(201)
 	ld a, [hl]
-	sbc $1
+	sbc HIGH(201)
 	jp nc, WeightAbove44Pounds
 	pop af
 	pop bc
@@ -547,29 +537,29 @@ ColosseumCupRulesTextPointers:
 	dw PetitCupRulesText
 
 PokeCupRulesText:
-	db   "LVs of 3<PKMN>:50-55"
-	next "Sum of LVs:155 MAX"
-	next "MEW can't attend.@"
+	db   "3<PKMN> de N50-55"
+	next "Suma N.: 155 MÁX"
+	next "Sin MEW.@"
 
 PikaCupRulesText:
-	db   "LVs of 3<PKMN>:15-20"
-	next "Sum of LVs:50 MAX"
-	next "MEW can't attend.@"
+	db   "3<PKMN> de N15-20"
+	next "Suma N.: 50 MÁX"
+	next "Sin MEW.@"
 
 PetitCupRulesText:
-	db   "3 Basic <PKMN>.LV25-30"
-	next "Sum of LVs:80 MAX"
-	next "6’8” and 44lb MAX@"
+	db   "3 básicos N25-30"
+	next "Suma N.: 80 MÁX"
+	next "MÁX 2m y 20kg@"
 
 ColosseumMenuText:
-	db   "View"
-	next "Rules@"
+	db   "Ver"
+	next "Normas@"
 
 ColosseumCupsMenuText:
-	db   "# Cup"
-	next "Pika Cup"
-	next "Petit Cup"
-	next "CANCEL@"
+	db   "Copa #"
+	next "Copa Pika"
+	next "Copa Mini"
+	next "SALIR@"
 
 Colosseum3MonsText:
 	text_far _Colosseum3MonsText
@@ -915,7 +905,7 @@ ColosseumClearText:
 	text_end
 
 TradeCenterText:
-	db   "TRADE CENTER"
-	next "COLOSSEUM"
-	next "COLOSSEUM2"
-	next "CANCEL@"
+	db   "CENT. CAMBIO"
+	next "COLISEO"
+	next "COLISEO 2"
+	next "SALIR@"

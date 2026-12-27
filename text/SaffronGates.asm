@@ -1,38 +1,35 @@
 _SaffronGateGuardGeeImThirstyText::
-	text "I'm on guard duty."
-	line "Gee, I'm thirsty,"
-	cont "though!"
+	text "Estoy de guardia."
+	line "¡Qué sed tengo!"
 
-	para "Oh, wait there,"
-	line "the road's closed."
+	para "Eh, espera, el"
+	line "camino está"
+	cont "cortado."
 	done
 
 _SaffronGateGuardImParchedText::
-	text "Whoa, boy!"
-	line "I'm parched!"
+	text "¡Uauu, chico!"
+	line "¡Estoy sediento!"
 	cont "..."
-	cont "Huh? I can have"
-	cont "this drink?"
-	cont "Gee, thanks!@"
+	cont "¿Eh? ¿Me das"
+	cont "esa bebida? "
+	cont "¡Gracias chaval!@"
 	text_end
 
 _SaffronGateGuardYouCanGoOnThroughText::
 	text_start
 
-	para "..."
-	line "Glug, glug..."
-	cont "..."
-	cont "Gulp..."
-	cont "If you want to go"
-	cont "to SAFFRON CITY..."
-	cont "..."
-	cont "You can go on"
-	cont "through. I'll"
-	cont "share this with"
-	cont "the other guards!"
+	para "... Glu, glu..."
+	line "... Glup... Si"
+	cont "quieres ir a"
+	cont "CIUDAD AZAFRÁN..."
+	cont "... Puedes pasar."
+	cont "¡Compartiré esto"
+	cont "con los otros"
+	cont "guardas!"
 	done
 
 _SaffronGateGuardThanksForTheDrinkText::
-	text "Hi, thanks for"
-	line "the cool drinks!"
+	text "¡Oye! ¡Gracias"
+	line "por las bebidas!"
 	done

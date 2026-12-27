@@ -1,104 +1,103 @@
 _Route6CooltrainerM1BattleText::
-	text "I'm doing this"
-	line "out of love."
-	cont "Leave me alone!"
+	text "Hago esto por"
+	line "amor. ¡Déjame en"
+	cont "paz!"
 	done
 
 _Route6CooltrainerM1EndBattleText::
-	text "No,"
-	line "this can't be..."
+	text "No puede ser..."
 	prompt
 
 _Route6CooltrainerM1AfterBattleText::
-	text "My love will leave"
-	line "me in disgust."
+	text "Mi amor me dejará"
+	line "muy a disgusto."
 	done
 
 _Route6CooltrainerF1BattleText::
-	text "I'm training for"
-	line "my love. Don't"
-	cont "bother me!"
+	text "Entreno por mi"
+	line "amor. ¡No"
+	cont "molestes!"
 	done
 
 _Route6CooltrainerF1EndBattleText::
-	text "My"
-	line "textbook never..."
+	text "En mi libro"
+	line "nunca..."
 	prompt
 
 _Route6CooltrainerF1AfterBattleText::
-	text "Now I understand,"
-	line "#MON isn't"
-	cont "about calculated"
-	cont "numbers."
+	text "Ya entiendo, los"
+	line "#MON no son"
+	cont "solo números."
 	done
 
 _Route6Youngster1BattleText::
-	text "There aren't many"
-	line "bugs out here."
+	text "No hay muchos"
+	line "bichos por aquí."
 	done
 
 _Route6Youngster1EndBattleText::
-	text "No!"
-	line "You're kidding!"
+	text "¡No!"
+	line "¿Bromeas?"
 	prompt
 
 _Route6Youngster1AfterBattleText::
-	text "I like bugs, so"
-	line "I'm going back to"
-	cont "VIRIDIAN FOREST."
+	text "Me gustan los"
+	line "bichos. Voy a"
+	cont "regresar al"
+	cont "BOSQUE VERDE."
 	done
 
 _Route6CooltrainerM2BattleText::
-	text "Huh? You want"
-	line "to talk to me?"
+	text "¿Qué? ¿Quieres"
+	line "hablar conmigo?"
 	done
 
 _Route6CooltrainerM2EndBattleText::
-	text "I"
-	line "didn't start it!"
+	text "¡Yo"
+	line "no empecé!"
 	prompt
 
 _Route6CooltrainerM2AfterBattleText::
-	text "I should carry"
-	line "more #MON with"
-	cont "me for safety."
+	text "Debería llevar"
+	line "más #MON"
+	cont "para protegerme."
 	done
 
 _Route6CooltrainerF2BattleText::
-	text "Me? Well, OK."
-	line "I'll play!"
+	text "¿Yo? Pues vale."
+	line "¡Jugaré!"
 	done
 
 _Route6CooltrainerF2EndBattleText::
-	text "Just"
-	line "didn't work!"
+	text "¡No"
+	line "funcionó!"
 	prompt
 
 _Route6CooltrainerF2AfterBattleText::
-	text "I want to get"
-	line "stronger! What's"
-	cont "your secret?"
+	text "¡Quiero ser más"
+	line "fuerte! ¿Cuál es"
+	cont "tu secreto?"
 	done
 
 _Route6Youngster2BattleText::
-	text "I've never seen"
-	line "you around!"
-	cont "Are you good?"
+	text "¡Jamás te había"
+	line "visto por aquí!"
+	cont "¿Eres bueno?"
 	done
 
 _Route6Youngster2EndBattleText::
-	text "You"
-	line "are too good!"
+	text "¡Eres"
+	line "demasiado bueno!"
 	prompt
 
 _Route6Youngster2AfterBattleText::
-	text "Are my #MON"
-	line "weak? Or, am I"
-	cont "just bad?"
+	text "¿Es débil mi"
+	line "#MON o soy"
+	cont "yo muy malo?"
 	done
 
 _Route6UndergroundPathSignText::
-	text "UNDERGROUND PATH"
-	line "CERULEAN CITY -"
-	cont "VERMILION CITY"
+	text "VÍA SUBTERRÁNEA:"
+	line "CIUDAD CELESTE -"
+	cont "CIUDAD CARMÍN"
 	done

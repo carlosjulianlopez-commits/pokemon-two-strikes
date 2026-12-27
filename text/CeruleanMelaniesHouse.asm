@@ -1,46 +1,46 @@
 _MelanieText1::
-	text "I take care of"
-	line "injured #MON."
+	text "Yo cuido #MON"
+	line "heridos."
 
-	para "I nursed this"
-	line "BULBASAUR back to"
-	cont "health."
+	para "He cuidado a este"
+	line "BULBASAUR hasta"
+	cont "que se ha curado."
 
-	para "It needs a good"
-	line "trainer to take"
-	cont "care of it now.@"
+	para "Ahora necesita a"
+	line "un buen"
+	cont "entrenador.@"
 	text_end
 
 _MelanieText2::
-	text "I know! Would you"
-	line "take care of this"
+	text "¡Ya sé! ¿Quieres"
+	line "cuidar a este"
 	cont "BULBASAUR?"
 	done
 
 _MelanieText3::
-	text "Please take care"
-	line "of BULBASAUR!@"
+	text "¡Cuida bien de"
+	line "BULBASAUR!@"
 	text_end
 
 _MelanieText4::
-	text "Is BULBASAUR"
-	line "doing well?@"
+	text "¿Qué tal está"
+	line "BULBASAUR?@"
 	text_end
 
 _MelanieText5::
-	text "Oh..."
-	line "That's too bad...@"
+	text "Oh... Qué"
+	line "lástima...@"
 	text_end
 
 _CeruleanMelaniesHouseBulbasaurText::
-	text "BULBASAUR: Bubba!"
-	line "Zoar!@"
+	text "BULBASAUR: ¡Bulba!"
+	line "¡Saur!@"
 	text_end
 
 _CeruleanMelaniesHouseOddishText::
-	text "ODDISH: Orddissh!@"
+	text "ODDISH: ¡Orddissh!@"
 	text_end
 
 _CeruleanMelaniesHouseSandshrewText::
-	text "SANDSHREW: Pikii!@"
+	text "SANDSHREW: ¡Pikii!@"
 	text_end

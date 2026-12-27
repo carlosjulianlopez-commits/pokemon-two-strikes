@@ -1,42 +1,43 @@
 _RedsHouse1FMomWakeUpText::
-	text "MOM: Right."
-	line "All boys leave"
-	cont "home someday."
-	cont "It said so on TV."
+	text "MAMÁ: Claro. Todos"
+	line "los chicos se van"
+	cont "de casa algún"
+	cont "día. Lo han dicho"
+	cont "en la tele."
 
-	para "PROF.OAK, next"
-	line "door, is looking"
-	cont "for you."
+	para "El PROF.OAK, de al"
+	line "lado, te está"
+	cont "buscando."
 	done
 
 _RedsHouse1FMomYouShouldRestText::
-	text "MOM: <PLAYER>, if"
-	line "you drive your"
-	cont "#MON too hard,"
-	cont "they'll dislike"
-	cont "you."
+	text "MAMÁ: <PLAYER>, si"
+	line "exiges demasiado"
+	cont "a tus #MON, te"
+	cont "cogerán manía."
 
-	para "You should take a"
-	line "rest."
+	para "Deberías"
+	line "descansar."
 	prompt
 
 _RedsHouse1FMomLookingGreatText::
-	text "MOM: Oh good!"
-	line "You and your"
-	cont "#MON are"
-	cont "looking great!"
-	cont "Take care now!"
+	text "MAMÁ: ¡Muy bien!"
+	line "¡Tú y tus"
+	cont "#MON estáis"
+	cont "en plena forma!"
+	cont "¡Cuídate!"
 	done
 
 _RedsHouse1FTVStandByMeMovieText::
-	text "There's a movie"
-	line "on TV. Four boys"
-	cont "are walking on"
-	cont "railroad tracks."
+	text "¡Hay una película"
+	line "en la TV! 4 niños"
+	cont "caminan por las"
+	cont "vías del tren."
 
-	para "I better go too."
+	para "¡Debería irme!"
 	done
 
 _RedsHouse1FTVWrongSideText::
-	text "Oops, wrong side."
+	text "¡Ay! Me equivoqué"
+	line "de lado."
 	done

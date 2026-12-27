@@ -176,13 +176,13 @@ SpecialEnterMap::
 	jp EnterMap
 
 ContinueText:
-	db "CONTINUE"
+	db "CONTINUAR"
 	next ""
 	; fallthrough
 
 NewGameText:
-	db   "NEW GAME"
-	next "OPTION@"
+	db   "JUEGO NUEVO"
+	next "OPCIONES@"
 
 DisplayContinueGameInfo:
 	xor a
@@ -263,10 +263,10 @@ PrintPlayTime:
 	jp PrintNumber
 
 SaveScreenInfoText:
-	db   "PLAYER"
-	next "BADGES    "
+	db   "JUGAD."
+	next "MEDALLAS  "
 	next "#DEX    "
-	next "TIME@"
+	next "TIEMPO@"
 
 DisplayOptionMenu:
 	callfar DisplayOptionMenu_

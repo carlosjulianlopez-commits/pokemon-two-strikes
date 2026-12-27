@@ -1,124 +1,128 @@
 _SafariZoneGateSafariZoneWorker1Text::
-	text "Welcome to the"
-	line "SAFARI ZONE!"
+	text "¡Bienvenido a la"
+	line "ZONA del SAFARI!"
 	done
 
 _SafariZoneGateSafariZoneWorker1LeavingEarlyText::
-	text "Leaving early?@"
+	text "¿Ya te vas?@"
 	text_end
 
 _SafariZoneGateSafariZoneWorker1ReturnSafariBallsText::
-	text "Please return any"
-	line "SAFARI BALLs you"
-	cont "have left."
+	text "Devuelve las"
+	line "SAFARI BALL que"
+	cont "te sobren."
 	done
 
 _SafariZoneGateSafariZoneWorker1GoodLuckText::
-	text "Good Luck!"
+	text "¡Buena suerte!"
 	done
 
 _SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText::
-	text "Did you get a"
-	line "good haul?"
-	cont "Come again!"
+	text "¿Has tenido buena"
+	line "caza? ¡Vuelve"
+	cont "cuando quieras!"
 	done
 
 _SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText::
-	text "For just ¥500,"
-	line "you can catch all"
-	cont "the #MON you"
-	cont "want in the park!"
+	text "¡Por sólo 500¥,"
+	line "podrás atrapar a"
+	cont "todos los #MON"
+	cont "que quieras en"
+	cont "el parque!"
 
-	para "Would you like to"
-	line "join the hunt?@"
+	para "¿Te gustaría"
+	line "unirte a la caza?@"
 	text_end
 
 _SafariZoneGateSafariZoneWorker1ThatllBe500PleaseText::
-	text "That'll be ¥@"
+	text "Serán @"
 	text_bcd wPriceTemp, $c3
-	text ","
-	line "please!"
+	text "¥."
+	line "¡Gracias!"
 
-	para "We only use a"
-	line "special # BALL"
-	cont "here."
+	para "Aquí solo se usa"
+	line "una # BALL"
+	cont "especial."
 
-	para "<PLAYER> received"
+	para "¡<PLAYER> recibe"
 	line "30 SAFARI BALLs!@"
 	text_end
 
 _SafariZoneGateSafariZoneWorker1CallYouOnThePAText::
 	text_start
 
-	para "We'll call you on"
-	line "the PA when you"
-	cont "run out of time"
-	cont "or SAFARI BALLs!"
+	para "¡Te avisaremos"
+	line "cuando se agoten"
+	cont "tus SAFARI BALL"
+	cont "o tu tiempo!"
 	done
 
 _SafariZoneGateSafariZoneWorker1PleaseComeAgainText::
-	text "OK! Please come"
-	line "again!"
+	text "¡Bien! ¡Vuelve"
+	line "cuando quieras!"
 	done
 
 _SafariZoneGateSafariZoneWorker1NotEnoughMoneyText::
-	text "Oops! Not enough"
-	line "money!"
+	text "¡Uuups! ¡No hay"
+	line "bastante dinero!"
 	done
 
 _SafariZoneGateSafariZoneWorker2FirstTimeHereText::
-	text "Hi! Is it your"
-	line "first time here?"
+	text "¡Hola! ¿Es tu"
+	line "primera vez aquí?"
 	done
 
 _SafariZoneGateSafariZoneWorker2SafariZoneExplanationText::
-	text "SAFARI ZONE has 4"
-	line "zones in it."
+	text "La ZONA-SAFARI"
+	line "incluye 4 áreas."
 
-	para "Each zone has"
-	line "different kinds"
-	cont "of #MON. Use"
-	cont "SAFARI BALLs to"
-	cont "catch them!"
+	para "Cada zona tiene"
+	line "diferentes tipos"
+	cont "de #MON. ¡Usa"
+	cont "las SAFARI BALL"
+	cont "para atraparlos!"
 
-	para "When you run out"
-	line "of time or SAFARI"
-	cont "BALLs, it's game"
-	cont "over for you!"
+	para "¡Si agotas el"
+	line "tiempo o las"
+	cont "SAFARI BALL, el"
+	cont "juego se dará"
+	cont "por terminado!"
 
-	para "Before you go,"
-	line "open an unused"
-	cont "#MON BOX so"
-	cont "there's room for"
-	cont "new #MON!"
+	para "¡Antes de ir,"
+	line "abre una nueva"
+	cont "CAJA #MON"
+	cont "y tendrás más"
+	cont "sitio para nuevos"
+	cont "#MON!"
 	done
 
 _SafariZoneGateSafariZoneWorker2YoureARegularHereText::
-	text "Sorry, you're a"
-	line "regular here!"
+	text "¡Perdona, vienes"
+	line "mucho por aquí!"
 	done
 
 _SafariZoneLowCostText1::
 	text_start
 
-	para "Oh, all right, pay"
-	line "me what you have."
+	para "Bueno, está bien,"
+	line "págame lo que"
+	cont "tengas."
 	prompt
 
 _SafariZoneLowCostText2::
-	text "But, I can't give"
-	line "you all 30 BALLs."
+	text "Pero no puedo"
+	line "darte las 30"
+	cont "BALLs."
 	done
 
 _SafariZoneLowCostText3::
 	text_start
 
-	para "You're persistent,"
-	line "aren't you?"
+	para "Qué pesadez, ¿eh?"
 
-	para "OK, you can go in"
-	line "for free, but"
-	cont "just this once!@"
+	para "Vale, entra"
+	line "gratis, ¡pero"
+	cont "solo esta vez!@"
 	text_end
 
 _SafariZoneLowCostText4::
@@ -126,22 +130,22 @@ _SafariZoneLowCostText4::
 	done
 
 _SafariZoneLowCostText5::
-	text "I'm sorry, but you"
-	line "have to pay to"
-	cont "enter."
+	text "Lo siento, hay que"
+	line "pagar para"
+	cont "entrar."
 	done
 
 _SafariZoneLowCostText6::
-	text "You can't enter"
-	line "without paying!"
+	text "¡No puedes entrar"
+	line "sin pagar!"
 	done
 
 _SafariZoneLowCostText7::
-	text "I said, no money,"
-	line "no entry!"
+	text "¡Que sin dinero no"
+	line "se entra!"
 	done
 
 _SafariZoneLowCostText8::
-	text "Read my lips, NO!"
-	line "Get it?"
+	text "¡Léeme los labios:"
+	line "NO! ¿Lo pillas?"
 	done

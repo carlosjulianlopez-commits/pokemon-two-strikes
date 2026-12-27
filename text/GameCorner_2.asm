@@ -1,4 +1,4 @@
 _GameCornerOopsForgotCoinCaseText::
-	text "Oops! Forgot the"
-	line "COIN CASE!"
+	text "¡Ups! ¡Olvidé"
+	line "el MONEDERO!"
 	done

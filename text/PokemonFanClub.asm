@@ -1,107 +1,110 @@
 _PokemonFanClubClefairyFanNormalText::
-	text "Won't you admire"
-	line "my CLEFAIRY's"
-	cont "adorable tail?"
+	text "¿No admiras la"
+	line "preciosa cola de"
+	cont "mi CLEFAIRY?"
 	done
 
 _PokemonFanClubClefairyFanBetterText::
-	text "Humph! My CLEFAIRY"
-	line "is twice as cute"
-	cont "as that one!"
+	text "¡Bah! ¡Mi CLEFAIRY"
+	line "es el doble de"
+	cont "mono que ese!"
 	done
 
 _PokemonFanClubClefairyFanText::
-	text "Our CHAIRMAN's new"
-	line "hobby is taking"
-	cont "#MON photos."
+	text "A nuestro"
+	line "PRESIDENTE le ha"
+	cont "dado por hacer"
+	cont "fotos de #MON."
 
-	para "He gave me a nice"
-	line "PRINT of my cute"
-	cont "CLEFAIRY."
+	para "Me ha imprimido"
+	line "una muy bonita de"
+	cont "mi CLEFAIRY."
 	done
 
 _PokemonFanClubSeelFanNormalText::
-	text "I just love my"
+	text "¡Me encanta mi"
 	line "SEEL!"
 
-	para "It squeals when I"
-	line "hug it!"
+	para "¡Chilla cuando"
+	line "lo abrazo!"
 	done
 
 _PokemonFanClubSeelFanBetterText::
-	text "Oh dear!"
+	text "¡Dios mío!"
 
-	para "My SEEL is far"
-	line "more attractive!"
+	para "¡Mi SEEL es mucho"
+	line "más atractivo!"
 	done
 
 _PokemonFanClubSeelFanText::
-	text "I'm going to hook"
-	line "up the cable to"
-	cont "get a photo PRINT"
-	cont "of my SEEL!"
+	text "¡Voy a conectar el"
+	line "cable para"
+	cont "imprimir una foto"
+	cont "de mi SEEL!"
 	done
 
 _PokemonFanClubClefairyText::
-	text "CLEFAIRY: Pippii!"
+	text "CLEFAIRY: ¡Pippii!"
 	done
 
 _PokemonFanClubSeelText::
-	text "SEEL: Kyuoo!"
+	text "SEEL: ¡Eeel!"
 	done
 
 _PokemonFanClubChairmanIntroText::
-	text "I chair the"
-	line "#MON Fan Club!"
+	text "¡Presido el Club"
+	line "de Fans #MON!"
 
-	para "I have more than"
-	line "100 #MON. I"
-	cont "love them all!"
+	para "Tengo más de 100"
+	line "#MON. ¡Los"
+	cont "quiero a todos!"
 
-	para "I'm very fussy"
-	line "when it comes to"
-	cont "#MON!"
+	para "¡Soy muy exigente"
+	line "con los #MON!"
 
-	para "So..."
+	para "Así que..."
 
-	para "Did you come to"
-	line "hear me brag"
-	cont "about my #MON?"
+	para "¿Vienes a oírme"
+	line "presumir de"
+	cont "ellos?"
 	done
 
 _PokemonFanClubChairmanStoryText::
-	text "Good!"
-	line "Then listen up!"
+	text "¡Bien! ¡Pues"
+	line "escucha!"
 
-	para "My favorite"
-	line "RAPIDASH..."
+	para "Mi RAPIDASH"
+	line "favorito..."
 
-	para "It...cute..."
-	line "lovely...smart..."
-	cont "plus...amazing..."
-	cont "you think so?..."
-	cont "oh yes...it..."
-	cont "stunning..."
-	cont "kindly..."
-	cont "love it!"
+	para "Es... mono..."
+	line "precioso..."
+	cont "listo... y..."
+	cont "increíble... ¿tú"
+	cont "crees?... sí..."
+	cont "es... genial..."
+	cont "tan dulce... ¡lo"
+	cont "adoro!"
 
-	para "Hug it...when..."
-	line "sleeping...warm"
-	cont "and cuddly..."
-	cont "spectacular..."
-	cont "ravishing..."
-	cont "...Oops! Look at"
-	cont "the time! I kept"
-	cont "you too long!"
+	para "Lo abrazo..."
+	line "cuando..."
+	cont "duerme..."
+	cont "calentito y"
+	cont "suave..."
+	cont "magnífico..."
+	cont "encantador..."
+	cont "¡Uy! ¡Qué tarde"
+	cont "es! ¡Te he"
+	cont "entretenido"
+	cont "demasiado!"
 
-	para "Thanks for hearing"
-	line "me out! I want"
-	cont "you to have this!"
+	para "¡Gracias por"
+	line "escucharme! ¡Toma"
+	cont "esto!"
 	prompt
 
 _PokemonFanClubReceivedBikeVoucherText::
-	text "<PLAYER> received"
-	line "a @"
+	text "¡<PLAYER> recibió"
+	line "@"
 	text_ram wStringBuffer
 	text "!@"
 	text_end
@@ -109,72 +112,73 @@ _PokemonFanClubReceivedBikeVoucherText::
 _PokemonFanClubExplainBikeVoucherText::
 	text_start
 
-	para "Exchange that for"
-	line "a BICYCLE!"
+	para "¡Cambia eso por"
+	line "una BICICLETA!"
 
-	para "Don't worry, my"
-	line "FEAROW will FLY"
-	cont "me anywhere!"
+	para "¡No importa, mi"
+	line "FEAROW me llevará"
+	cont "VOLANDO a donde"
+	cont "sea!"
 
-	para "So, I don't need a"
-	line "BICYCLE!"
+	para "¡No necesito"
+	line "una BICICLETA!"
 
-	para "I hope you like"
-	line "cycling!"
+	para "¡Espero que te"
+	line "guste pedalear!"
 	done
 
 _PokemonFanClubNoStoryText::
-	text "Oh. Come back"
-	line "when you want to"
-	cont "hear my story!"
+	text "¡Oh! ¡Pues vuelve"
+	line "cuando quieras"
+	cont "oír mi historia!"
 	done
 
 _PokemonFanClubChairFinalText::
-	text "Hello, <PLAYER>!"
+	text "¡Hola <PLAYER>!"
 
-	para "Did you come see"
-	line "me about my"
-	cont "#MON again?"
+	para "¿Has vuelto para"
+	line "saber más cosas"
+	cont "de mi #MON?"
 
-	para "No? Too bad!"
+	para "¿No? ¡Qué pena!"
 	done
 
 _PokemonFanClubBagFullText::
-	text "Make room for"
-	line "this!"
+	text "¡No tienes sitio"
+	line "para esto!"
 	done
 
 FanClubChairPrintText1::
-	text "Hi there, <PLAYER>!"
-	line "Have you seen my"
-	cont "#MON photos?"
+	text "¡Hola, <PLAYER>!"
+	line "¿Has visto mis"
+	cont "fotos de #MON?"
 
-	para "I have them framed"
-	line "up on that wall."
+	para "Las tengo colgadas"
+	line "en esa pared."
 
-	para "Ah, I know!"
+	para "¡Ya sé!"
 
-	para "Would you like me"
-	line "to take a photo"
-	cont "of your #MON?"
+	para "¿Quieres que le"
+	line "haga una foto a"
+	cont "tu #MON?"
 	done
 
 FanClubChairPrintText2::
-	text "No? That's really"
-	line "disappointing."
+	text "¿No? Qué"
+	line "decepción."
 	done
 
 FanClubChairPrintText3::
-	text "OK, I'm done."
+	text "Vale, ya está."
 	done
 
 FanClubChairPrintText4::
-	text "Maybe we won't"
-	line "PRINT this now."
+	text "Mejor no la"
+	line "imprimimos ahora."
 	done
 
 _PokemonFanClubReceptionistText::
-	text "Our CHAIRMAN is"
-	line "very vocal about"
+	text "Nuestro PRESIDENTE"
+	line "habla mucho de"
 	cont "#MON."
 	done

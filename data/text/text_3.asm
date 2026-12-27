@@ -1,41 +1,45 @@
 _EnemyAppearedText::
+	text "¡@"
 	text_ram wEnemyMonNick
 	text_start
-	line "appeared!"
+	line "apareció!"
 	prompt
 
 _TrainerWantsToFightText::
+	text "¡@"
 	text_ram wTrainerName
-	text " wants"
-	line "to fight!"
+	text_start
+	line "quiere luchar!"
 	prompt
 
 _UnveiledGhostText::
-	text "SILPH SCOPE"
-	line "unveiled the"
-	cont "GHOST's identity!"
+	text "¡El SCOPE SILPH"
+	line "reveló la"
+	cont "identidad"
+	cont "del GHOST!"
 	prompt
 
 _GhostCantBeIDdText::
-	text "Darn! The GHOST"
-	line "can't be ID'd!"
+	text "¡Maldición! ¡El"
+	line "GHOST no puede"
+	cont "ser identificado!"
 	prompt
 
 _GoText::
-	text "Go! @"
+	text "¡Ve @"
 	text_end
 
 _DoItText::
-	text "Do it! @"
+	text "¡Ataca @"
 	text_end
 
 _GetmText::
-	text "Get'm! @"
+	text "¡Ataca @"
 	text_end
 
 _EnemysWeakText::
-	text "The enemy's weak!"
-	line "Get'm! @"
+	text "¡Está débil!"
+	line "¡Ve @"
 	text_end
 
 _PlayerMon1Text::
@@ -45,581 +49,622 @@ _PlayerMon1Text::
 
 _PlayerMon2Text::
 	text_ram wBattleMonNick
-	text " @"
+	text ", @"
 	text_end
 
 _EnoughText::
-	text "enough!@"
+	text "¡Para!@"
 	text_end
 
 _OKExclamationText::
-	text "OK!@"
+	text "¡VALE!@"
 	text_end
 
 _GoodText::
-	text "good!@"
+	text "¡Bien!@"
 	text_end
 
 _ComeBackText::
 	text_start
-	line "Come back!"
+	line "¡Vuelve!@"
 	done
 
 ; money related
 _PickUpPayDayMoneyText::
-	text "<PLAYER> picked up"
-	line "¥@"
+	text "¡<PLAYER> recogió"
+	line "@"
 	text_bcd wTotalPayDayMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text "!"
+	text "¥!"
 	prompt
 
 _ClearSaveDataText::
-	text "Clear all saved"
-	line "data?"
+	text "¿Borrar todos los"
+	line "datos guardados?"
 	done
 
 _WhichFloorText::
-	text "Which floor do"
-	line "you want? "
+	text "¿A qué piso"
+	line "quieres ir?"
 	done
 
 _SleepingPikachuText1::
-	text "There isn't any"
-	line "response..."
+	text "No hay ninguna"
+	line "respuesta..."
 	prompt
 
 _PartyMenuNormalText::
-	text "Choose a #MON."
+	text "Elige un #MON."
 	done
 
 _PartyMenuItemUseText::
-	text "Use item on which"
-	line "#MON?"
+	text "¿Usar objeto en"
+	line "qué #MON?"
 	done
 
 _PartyMenuBattleText::
-	text "Bring out which"
-	line "#MON?"
+	text "¿Qué #MON"
+	line "quieres utilizar?"
 	done
 
 _PartyMenuUseTMText::
-	text "Teach to which"
-	line "#MON?"
+	text "¿A qué #MON se"
+	line "la enseñas?"
 	done
 
 _PartyMenuSwapMonText::
-	text "Move #MON"
-	line "where?"
+	text "¿Mover #MON"
+	line "adónde?"
 	done
 
 _PotionText::
+	text "¡@"
 	text_ram wNameBuffer
 	text_start
-	line "recovered by @"
+	line "ha recuperado @"
 	text_decimal wHPBarHPDifference, 2, 3
 	text "!"
 	done
 
 _AntidoteText::
+	text "¡@"
 	text_ram wNameBuffer
-	text " was"
-	line "cured of poison!"
+	text " fue"
+	line "curado del veneno!"
 	done
 
 _ParlyzHealText::
+	text "¡@"
 	text_ram wNameBuffer
-	text "'s"
-	line "rid of paralysis!"
+	text_start
+	line "no está paraliz.!"
 	done
 
 _BurnHealText::
+	text "¡@"
 	text_ram wNameBuffer
-	text "'s"
-	line "burn was healed!"
+	text_start
+	line "fue curado!"
 	done
 
 _IceHealText::
+	text "¡@"
 	text_ram wNameBuffer
-	text " was"
-	line "defrosted!"
+	text_start
+	line "fue descongelado!"
 	done
 
 _AwakeningText::
+	text "¡@"	
 	text_ram wNameBuffer
 	text_start
-	line "woke up!"
+	line "se despertó!"
 	done
 
 _FullHealText::
+	text "¡@"
 	text_ram wNameBuffer
-	text "'s"
-	line "health returned!"
+	text_start
+	line "está recuperado!"
 	done
 
 _ReviveText::
+	text "¡@"
 	text_ram wNameBuffer
 	text_start
-	line "is revitalized!"
+	line "revitalizado!"
 	done
 
 _RareCandyText::
+	text "¡@"
 	text_ram wNameBuffer
-	text " grew"
-	line "to level @"
+	text " subió"
+	line "al nivel @"
 	text_decimal wCurEnemyLevel, 1, 3
 	text "!@"
 	text_end
 
 _TurnedOnPC1Text::
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER> encendió"
+	line "el PC."
 	prompt
 
 _AccessedBillsPCText::
-	text "Accessed BILL's"
-	line "PC."
+	text "Accedes al"
+	line "PC de BILL."
 
-	para "Accessed #MON"
-	line "Storage System."
+	para "Accedes al"
+	line "Sistema de"
+	cont "Almacenamiento"
+	cont "de los #MON."
 	prompt
 
 _AccessedSomeonesPCText::
-	text "Accessed someone's"
-	line "PC."
+	text "Accedes al PC"
+	line "de Alguien."
 
-	para "Accessed #MON"
-	line "Storage System."
+	para "Accedes al"
+	line "Sistema de"
+	cont "Almacenamiento"
+	cont "de los #MON."
 	prompt
 
 _AccessedMyPCText::
-	text "Accessed my PC."
+	text "Accedes a tu PC."
 
-	para "Accessed Item"
-	line "Storage System."
+	para "Accedes al"
+	line "Sistema de"
+	cont "Almacenamiento"
+	cont "de Objetos."
 	prompt
 
 _TurnedOnPC2Text::
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER> encendió"
+	line "el PC."
 	prompt
 
 _WhatDoYouWantText::
-	text "What do you want"
-	line "to do?"
+	text "¿Qué quieres"
+	line "hacer?"
 	done
 
 _WhatToDepositText::
-	text "What do you want"
-	line "to deposit?"
+	text "¿Qué quieres"
+	line "guardar?"
 	done
 
 _DepositHowManyText::
-	text "How many?"
+	text "¿Cuántos?"
 	done
 
 _ItemWasStoredText::
 	text_ram wNameBuffer
-	text " was"
-	line "stored via PC."
+	text " fue"
+	line "guardado vía PC."
 	prompt
 
 _NothingToDepositText::
-	text "You have nothing"
-	line "to deposit."
+	text "No tienes nada"
+	line "para dejar."
 	prompt
 
 _NoRoomToStoreText::
-	text "No room left to"
-	line "store items."
+	text "No tienes sitio"
+	line "donde guardar"
+	cont "los objetos."
 	prompt
 
 _WhatToWithdrawText::
-	text "What do you want"
-	line "to withdraw?"
+	text "¿Qué quieres"
+	line "retirar?"
 	done
 
 _WithdrawHowManyText::
-	text "How many?"
+	text "¿Cuántos?"
 	done
 
 _WithdrewItemText::
-	text "Withdrew"
+	text "Retirado:"
 	line "@"
 	text_ram wNameBuffer
 	text "."
 	prompt
 
 _NothingStoredText::
-	text "There is nothing"
-	line "stored."
+	text "No hay nada"
+	line "almacenado."
 	prompt
 
 _CantCarryMoreText::
-	text "You can't carry"
-	line "any more items."
+	text "No puedes llevar"
+	line "más objetos."
 	prompt
 
 _WhatToTossText::
-	text "What do you want"
-	line "to toss away?"
+	text "¿Qué quieres"
+	line "tirar?"
 	done
 
 _TossHowManyText::
-	text "How many?"
+	text "¿Cuántos?"
 	done
 
 _AccessedHoFPCText::
-	text "Accessed #MON"
-	line "LEAGUE's site."
+	text "Accedido sitio de"
+	line "la LIGA #MON."
 
-	para "Accessed the HALL"
-	line "OF FAME List."
+	para "Accedida la lista"
+	line "del HALL de FAMA."
 	prompt
 
 _SleepingPikachuText2::
-	text "There isn't any"
-	line "response..."
+	text "No hay ninguna"
+	line "respuesta..."
 	prompt
 
 _SwitchOnText::
-	text "Switch on!"
+	text "¡Encender!"
 	prompt
 
 _WhatText::
-	text "What?"
+	text "¿Qué?"
 	done
 
 _DepositWhichMonText::
-	text "Deposit which"
+	text "¿Dejar qué"
 	line "#MON?"
 	done
 
 _MonWasStoredText::
 	text_ram wStringBuffer
-	text " was"
-	line "stored in Box @"
+	text " fue"
+	line "guardado en la"
+	cont "Caja @"
 	text_ram wBoxNumString
 	text "."
 	prompt
 
 _CantDepositLastMonText::
-	text "You can't deposit"
-	line "the last #MON!"
+	text "¡No puedes"
+	line "guardar el"
+	cont "último #MON!"
 	prompt
 
 _BoxFullText::
-	text "Oops! This Box is"
-	line "full of #MON."
+	text "¡Uups! ¡Esta Caja"
+	line "está llena de"
+	cont "#MON!"
 	prompt
 
 _MonIsTakenOutText::
+	text "Retirado"
+	line "@"
 	text_ram wStringBuffer
-	text " is"
-	line "taken out."
-	cont "Got @"
+	text "."
+	cont "Recibes"
+	cont "@"
 	text_ram wStringBuffer
 	text "."
 	prompt
 
 _NoMonText::
-	text "What? There are"
-	line "no #MON here!"
+	text "¡Aquí no hay"
+	line "ningún #MON!"
 	prompt
 
 _CantTakeMonText::
-	text "You can't take"
-	line "any more #MON."
+	text "No puedes recoger"
+	line "más #MON."
 
-	para "Deposit #MON"
-	line "first."
+	para "Primero deposita"
+	line "algún #MON."
 	prompt
 
 _PikachuUnhappyText::
 	text_ram wNameBuffer
-	text " looks"
-	line "unhappy about it!"
+	text " no"
+	line "está contento!"
 	prompt
 
 _ReleaseWhichMonText::
-	text "Release which"
-	line "#MON?"
+	text "¿Qué #MON"
+	line "quieres soltar?"
 	done
 
 _OnceReleasedText::
-	text "Once released,"
-	line "@"
+	text "Si lo sueltas,"
+	line "no volverás a ver"
+	cont "a @"
 	text_ram wStringBuffer
-	text " is"
-	cont "gone forever. OK?"
+	text "."
+	cont "¿De acuerdo?"
 	done
 
 _MonWasReleasedText::
 	text_ram wStringBuffer
-	text " was"
-	line "released outside."
-	cont "Bye @"
+	text " fue"
+	line "liberado. ¡Adiós"
+	cont "@"
 	text_ram wStringBuffer
 	text "!"
 	prompt
 
 _RequireCoinCaseText::
-	text "A COIN CASE is"
-	line "required!@"
+	text "¡Se requiere un"
+	line "MONEDERO!@"
 	text_end
 
 _ExchangeCoinsForPrizesText::
-	text "We exchange your"
-	line "coins for prizes."
+	text "Intercambiamos"
+	line "tus fichas por"
+	cont "premios."
 	prompt
 
 _WhichPrizeText::
-	text "Which prize do"
-	line "you want?"
+	text "¿Qué premio"
+	line "quieres?"
 	done
 
 _HereYouGoText::
-	text "Here you go!@"
+	text "¡Aquí tienes!@"
 	text_end
 
 _SoYouWantPrizeText::
-	text "So, you want"
+	text "Bien, ¿quieres"
 	line "@"
 	text_ram wNameBuffer
 	text "?"
 	done
 
 _SorryNeedMoreCoinsText::
-	text "Sorry, you need"
-	line "more coins.@"
+	text "Perdón, necesitas"
+	line "más fichas.@"
 	text_end
 
 _OopsYouDontHaveEnoughRoomText::
-	text "Oops! You don't"
-	line "have enough room.@"
+	text "¡Uups! No tienes"
+	line "bastante sitio.@"
 	text_end
 
 _OhFineThenText::
-	text "Oh, fine then.@"
+	text "Bueno. Muy bien.@"
 	text_end
 
 _GetDexRatedText::
-	text "Want to get your"
-	line "#DEX rated?"
+	text "¿Quieres evaluar"
+	line "tu #DEX?"
 	done
 
 _ClosedOaksPCText::
-	text "Closed link to"
-	line "PROF.OAK's PC.@"
+	text "Cerrado enlace al"
+	line "PC del PROF. OAK.@"
 	text_end
 
 _AccessedOaksPCText::
-	text "Accessed PROF."
-	line "OAK's PC."
+	text "Accedes al PC"
+	line "del PROF.OAK."
 
-	para "Accessed #DEX"
-	line "Rating System."
+	para "Accedes al Sist."
+	line "de Evaluación de"
+	cont "la #DEX."
 	prompt
 
 _ExpressionText::
-	text "This expression is"
-	line "No. @"
+	text "Esta expresión es"
+	line "la n.º @"
 	text_decimal wExpressionNumber, 1, 2
 	text "."
 	prompt
 
 _NotEnoughMemoryText::
-	text "Not enough Yellow"
-	line "Version memory."
+	text "No hay memoria en"
+	line "la Edición"
+	cont "Amarilla."
 	done
 
 _OakSpeechText1::
-	text "Hello there!"
-	line "Welcome to the"
-	cont "world of #MON!"
+	text "¡Hola a todos!"
+	line "¡Bienvenidos al"
+	cont "mundo de #MON!"
 
-	para "My name is OAK!"
-	line "People call me"
-	cont "the #MON PROF!"
+	para "¡Me llamo OAK!"
+	line "¡Pero la gente me"
+	cont "llama el PROFESOR"
+	cont "#MON!"
 	prompt
 
 _OakSpeechText2A::
-	text "This world is"
-	line "inhabited by"
-	cont "creatures called"
-	cont "#MON!@"
+	text "¡Este mundo está"
+	line "habitado por unas"
+	cont "criaturas"
+	cont "llamadas #MON!@"
 	text_end
 
 _OakSpeechText2B::
 	text_start
 
-	para "For some people,"
-	line "#MON are"
-	cont "pets. Others use"
-	cont "them for fights."
+	para "Para algunos, los"
+	line "#MON son"
+	cont "mascotas. Pero"
+	cont "otros los usan"
+	cont "para pelear."
 
-	para "Myself..."
+	para "En cuanto a mí..."
 
-	para "I study #MON"
-	line "as a profession."
+	para "Estudio a los"
+	line "#MON como"
+	cont "profesión."
 	prompt
 
 _IntroducePlayerText::
-	text "First, what is"
-	line "your name?"
+	text "Pero primero dime"
+	line "cómo te llamas."
 	prompt
 
 _IntroduceRivalText::
-	text "This is my grand-"
-	line "son. He's been"
-	cont "your rival since"
-	cont "you were a baby."
+	text "Este es mi nieto."
+	line "Él ha sido tu"
+	cont "rival desde que"
+	cont "eras un niño."
 
-	para "...Erm, what is"
-	line "his name again?"
+	para "...Mmm, ¿podrías"
+	line "decirme cómo se"
+	cont "llama?"
 	prompt
 
 _OakSpeechText3::
-	text "<PLAYER>!"
+	text "¡<PLAYER>!"
 
-	para "Your very own"
-	line "#MON legend is"
-	cont "about to unfold!"
+	para "¡Tu propia"
+	line "leyenda #MON"
+	cont "está a punto de"
+	cont "comenzar!"
 
-	para "A world of dreams"
-	line "and adventures"
-	cont "with #MON"
-	cont "awaits! Let's go!"
+	para "¡Te espera un"
+	line "mundo de sueños"
+	cont "y aventuras con"
+	cont "los #MON!"
+	cont "¡Adelante!"
 	done
 
 _DoYouWantToNicknameText::
-	text "Do you want to"
-	line "give a nickname"
-	cont "to @"
+	text "¿Quieres darle"
+	line "un mote a tu"
+	cont "@"
 	text_ram wNameBuffer
 	text "?"
 	done
 
 _YourNameIsText::
-	text "Right! So your"
-	line "name is <PLAYER>!"
+	text "¡Bien! ¡Tu nombre"
+	line "es <PLAYER>!"
 	prompt
 
 _HisNameIsText::
-	text "That's right! I"
-	line "remember now! His"
-	cont "name is <RIVAL>!"
+	text "¡Ah, sí! ¡Ahora"
+	line "lo recuerdo! ¡Se"
+	cont "llama <RIVAL>!"
 	prompt
 
 _WillBeTradedText::
 	text_ram wNameOfPlayerMonToBeTraded
-	text " and"
+	text " y"
 	line "@"
 	text_ram wNameBuffer
-	text " will"
-	cont "be traded."
+	text_start
+	cont "serán cambiados."
 	done
 
 _Colosseum3MonsText::
-	text "You need 3 #MON"
-	line "to fight!"
+	text "¡Necesitas 3"
+	line "#MON para"
+	cont "luchar!"
 	prompt
 
 _ColosseumMewText::
-	text "Sorry, MEW can't"
-	line "attend!"
+	text "¡Lo siento, MEW no"
+	line "puede participar!"
 	prompt
 
 _ColosseumDifferentMonsText::
-	text "Your #MON must"
-	line "all be different!"
+	text "¡Todos tus #MON"
+	line "deben ser"
+	cont "distintos!"
 	prompt
 
 _ColosseumMaxL55Text::
-	text "No #MON can"
-	line "exceed L55!"
+	text "¡Ningún #MON"
+	line "puede superar"
+	cont "N55!"
 	prompt
 
 _ColosseumMinL50Text::
-	text "All #MON must"
-	line "be at least L50!"
+	text "¡Todos los #MON"
+	line "deben ser N50 o"
+	cont "más!"
 	prompt
 
 _ColosseumTotalL155Text::
-	text "Your total levels"
-	line "exceed 155!"
+	text "¡Tus niveles suman"
+	line "más de 155!"
 	prompt
 
 _ColosseumMaxL30Text::
-	text "No #MON can"
-	line "exceed L30!"
+	text "¡Ningún #MON"
+	line "puede superar"
+	cont "N30!"
 	prompt
 
 _ColosseumMinL25Text::
-	text "All #MON must"
-	line "be at least L25!"
+	text "¡Todos los #MON"
+	line "deben ser N25 o"
+	cont "más!"
 	prompt
 
 _ColosseumTotalL80Text::
-	text "Your total levels"
-	line "exceed 80!"
+	text "¡Tus niveles suman"
+	line "más de 80!"
 	prompt
 
 _ColosseumMaxL20Text::
-	text "No #MON can"
-	line "exceed L20!"
+	text "¡Ningún #MON"
+	line "puede superar"
+	cont "N20!"
 	prompt
 
 _ColosseumMinL15Text::
-	text "All #MON must"
-	line "be at least L15!"
+	text "¡Todos los #MON"
+	line "deben ser N15 o"
+	cont "más!"
 	prompt
 
 _ColosseumTotalL50Text::
-	text "Your total levels"
-	line "exceed 50!"
+	text "¡Tus niveles suman"
+	line "más de 50!"
 	prompt
 
 _ColosseumHeightText::
 	text_ram wNameBuffer
-	text " is over"
-	line "6’8” tall!"
+	text " mide"
+	line "más de 2 metros!"
 	prompt
 
 _ColosseumWeightText::
 	text_ram wNameBuffer
-	text " weighs"
-	line "over 44 pounds!"
+	text " pesa"
+	line "más de 20 kilos!"
 	prompt
 
 _ColosseumEvolvedText::
 	text_ram wNameBuffer
-	text " is an"
-	line "evolved #MON!"
+	text " es un"
+	line "#MON"
+	cont "evolucionado!"
 	prompt
 
 _ColosseumIneligibleText::
-	text "Your opponent is"
-	line "ineligible."
+	text "Tu rival no cumple"
+	line "las normas."
 	prompt
 
 _ColosseumWhereToText::
-	text "Where would you"
-	line "like to go?"
+	text "¿Adónde te"
+	line "gustaría ir?"
 	done
 
 _ColosseumPleaseWaitText::
-	text "OK, please wait"
-	line "just a moment."
+	text "Vale, un momento"
+	line "por favor."
 	done
 
 _ColosseumCanceledText::
-	text "The link was"
-	line "canceled."
+	text "El enlace fue"
+	line "cancelado."
 	done
 
 _ColosseumVersionText::
-	text "The game versions"
-	line "don't match."
+	text "Las ediciones de"
+	line "los juegos no"
+	cont "coinciden."
 	prompt
 
 _TextIDErrorText::
@@ -632,6 +677,6 @@ _ContCharText::
 	text_end
 
 _NoPokemonText::
-	text "There are no"
-	line "#MON here!"
+	text "¡Aquí no hay"
+	line "ningún #MON!"
 	prompt

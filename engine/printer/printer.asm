@@ -580,7 +580,7 @@ GBPrinter_UpdateStatusMessage:
 	ret
 
 .PressBToCancel:
-	db "Press B to Cancel@"
+	db "B para cancelar@"
 
 .PrinterStatusMessages:
 	dw .Blank
@@ -597,35 +597,35 @@ GBPrinter_UpdateStatusMessage:
 	db   "@"
 .CheckingLink:
 	db   ""
-	next " CHECKING LINK...@"
+	next " COMPROBANDO...@"
 .Transmitting:
 	db   ""
-	next "  TRANSMITTING...@"
+	next "  ENVIANDO...@"
 .Printing:
 	db   ""
-	next "    PRINTING...@"
+	next "   IMPRIMIENDO...@"
 .Error1:
-	db   " Printer Error 1"
+	db   "Error impresora 1"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual.@"
+	next "Mira el manual de"
+	next "la impresora.@"
 .Error2:
-	db   " Printer Error 2"
+	db   "Error impresora 2"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual.@"
+	next "Mira el manual de"
+	next "la impresora.@"
 .Error3:
-	db   " Printer Error 3"
+	db   "Error impresora 3"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual.@"
+	next "Mira el manual de"
+	next "la impresora.@"
 .Error4:
-	db   " Printer Error 4"
+	db   "Error impresora 4"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual.@"
+	next "Mira el manual de"
+	next "la impresora.@"
 .WrongDevice:
-	db   "This is not the"
+	db   "¡No es la"
 	next "Game Boy Printer!@"
 
 Printer_PrepareSurfingMinigameHighScoreTileMap::
@@ -725,11 +725,11 @@ INCBIN "gfx/surfing_pikachu/high_score_1.tilemap"
 INCBIN "gfx/surfing_pikachu/high_score_2.tilemap"
 
 .PikachusBeachString:
-	db "Pikachu's Beach@"
+	db "Playa de Pikachu@"
 .HiScoreString:
-	db "'s Hi-Score@"
+	db ": récord@"
 .PointsString:
-	db "Points@"
+	db "puntos@"
 
 Diploma_Surfing_CopyBox:
 .y
@@ -785,7 +785,7 @@ PrintPCBox_DrawPage1:
 	hlcoord 4, 4
 	ld de, .PokemonListString
 	call PlaceString
-	hlcoord 7, 6
+	hlcoord 6, 6
 	ld de, .BoxString
 	call PlaceString
 	hlcoord 11, 6
@@ -809,8 +809,8 @@ PrintPCBox_DrawPage1:
 	call PrintPCBox_PlaceBoxMonInfo
 	ret
 
-.PokemonListString: db "POKéMON LIST@"
-.BoxString: db "BOX@"
+.PokemonListString: db "LISTA POKéMON@"
+.BoxString: db "CAJA@"
 
 PrintPCBox_DrawPage2:
 	call ClearScreen

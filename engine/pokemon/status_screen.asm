@@ -220,14 +220,14 @@ NamePointers2:
 	dw wDayCareMonName
 
 TypesIDNoOTText:
-	db   "TYPE1/"
-	next "TYPE2/"
-	next "<ID>№/"
-	next "OT/"
+	db   "TIPO1/"
+	next "TIPO2/"
+	next "№<ID>/"
+	next "EO/"
 	next "@"
 
 StatusText:
-	db "STATUS/@"
+	db "ESTADO/@"
 
 OKText:
 	db "OK@"
@@ -296,10 +296,10 @@ PrintStatsBox:
 	ret
 
 .StatsText:
-	db   "ATTACK"
-	next "DEFENSE"
-	next "SPEED"
-	next "SPECIAL@"
+	db   "ATAQUE"
+	next "DEFENSA"
+	next "VELOCID."
+	next "ESPECIAL@"
 
 StatusScreen2:
 	ldh a, [hTileAnimations]
@@ -472,8 +472,8 @@ CalcExpToLevelUp:
 	ret
 
 StatusScreenExpText:
-	db   "EXP POINTS"
-	next "LEVEL UP@"
+	db   "PUNTOS EXP"
+	next "SIG.NIVEL@"
 
 StatusScreen_ClearName:
 	ld bc, NAME_LENGTH - 1

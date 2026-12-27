@@ -129,11 +129,13 @@ LoadTownMap_Nest:
 	push hl
 	call DisplayWildLocations
 	call GetMonName
+	push de
 	hlcoord 1, 0
+	ld de, MonsNestText
 	call PlaceString
 	ld h, b
 	ld l, c
-	ld de, MonsNestText
+	pop de
 	call PlaceString
 	call WaitForTextScrollButtonPress
 	call ExitTownMap
@@ -143,7 +145,7 @@ LoadTownMap_Nest:
 	ret
 
 MonsNestText:
-	db "'s NEST@"
+	db "NIDO DE @"
 
 LoadTownMap_Fly::
 	call ClearSprites
@@ -260,7 +262,7 @@ LoadTownMap_Fly::
 	jr .pressedDown
 
 ToText:
-	db "To@"
+	db "A@"
 
 BuildFlyLocationsList:
 	ld hl, wFlyAnimUsingCoordList
@@ -428,7 +430,7 @@ DisplayWildLocations:
 	jp CopyData
 
 AreaUnknownText:
-	db " AREA UNKNOWN@"
+	db " DESCONOCIDA@"
 
 TownMapCoordsToOAMCoords:
 ; in: lower nybble of a = x, upper nybble of a = y

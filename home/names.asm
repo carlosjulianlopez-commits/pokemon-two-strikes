@@ -57,15 +57,15 @@ GetMachineName::
 	push af
 	cp TM01 ; is this a TM? [not HM]
 	jr nc, .WriteTM
-; if HM, then write "HM" and add NUM_HMS to the item ID, so we can reuse the
+; if HM, then write "MO" and add NUM_HMS to the item ID, so we can reuse the
 ; TM printing code
 	add NUM_HMS
 	ld [wNamedObjectIndex], a
-	ld hl, HiddenPrefix ; points to "HM"
+	ld hl, HiddenPrefix ; points to "MO"
 	ld bc, 2
 	jr .WriteMachinePrefix
 .WriteTM
-	ld hl, TechnicalPrefix ; points to "TM"
+	ld hl, TechnicalPrefix ; points to "MT"
 	ld bc, 2
 .WriteMachinePrefix
 	ld de, wNameBuffer
@@ -101,9 +101,9 @@ GetMachineName::
 	ret
 
 TechnicalPrefix::
-	db "TM"
+	db "MT"
 HiddenPrefix::
-	db "HM"
+	db "MO"
 
 ; sets carry if item is HM, clears carry if item is not HM
 ; Input: a = item ID

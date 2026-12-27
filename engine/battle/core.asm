@@ -2133,7 +2133,7 @@ DisplayBattleMenu::
 	ld a, $2 ; select the "ITEM" menu
 	jp .upperLeftMenuItemWasNotSelected
 .oldManName
-	db "OLD MAN@"
+	db "ANCIANO@"
 .profOakName
 	db "PROF.OAK@"
 .handleBattleMenuInput
@@ -2796,7 +2796,7 @@ MoveDisabledText:
 	text_end
 
 WhichTechniqueString:
-	db "WHICH TECHNIQUE?@"
+	db "¿Qué técnica?@"
 
 SelectMenuItem_CursorUp:
 	ld a, [wCurrentMenuItem]
@@ -3078,10 +3078,10 @@ PrintMenuItem:
 	jp Delay3
 
 DisabledText:
-	db "Disabled!@"
+	db "¡Anulado!@"
 
 TypeText:
-	db "TYPE@"
+	db "TIPO@"
 
 SelectEnemyMove:
 	ld a, [wLinkState]

@@ -1,17 +1,18 @@
 _PewterMartYoungsterText::
-	text "A shady old man"
-	line "got me to buy"
-	cont "this really weird"
-	cont "fish #MON!"
+	text "¡Un viejo muy raro"
+	line "me vendió este"
+	cont "#MON pez!"
 
-	para "It's totally weak"
-	line "and it cost ¥500!"
+	para "¡Es debilucho y me"
+	line "costó 500¥!"
 	done
 
 _PewterMartSuperNerdText::
-	text "Good things can"
-	line "happen if you"
-	cont "raise #MON"
-	cont "diligently, even"
-	cont "the weak ones!"
+	text "¡Podrían suceder"
+	line "cosas buenas"
+	cont "si entrenas"
+	cont "rápidamente a"
+	cont "tus #MON,"
+	cont "hasta a los más"
+	cont "débiles!"
 	done

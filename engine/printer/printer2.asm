@@ -162,16 +162,16 @@ Printer_GetMonStats:
 	ret
 
 .OT:
-	db "OT/@"
+	db "EO/@"
 
 .IDNo:
-	db "<ID>№/@"
+	db "№<ID>/@"
 
 .Stats:
-	db   "ATTACK"
-	next "DEFENSE"
-	next "SPEED"
-	next "SPECIAL@"
+	db   "ATAQUE"
+	next "DEFENSA"
+	next "VELOCID."
+	next "ESPECIAL@"
 
 .Blank:
 	db "--------------@"

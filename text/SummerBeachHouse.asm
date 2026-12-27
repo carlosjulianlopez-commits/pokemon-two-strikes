@@ -1,29 +1,32 @@
 _SummerBeachHouseSurfinDudeText1::
-	text "Whoa!"
+	text "¡Halaaa!"
 
-	para "Your PIKACHU knows"
-	line "how to SURF! So,"
-	cont "I'm not alone..."
+	para "¡Tu PIKACHU sabe"
+	line "hacer SURF! Así"
+	cont "que no estoy"
+	cont "solo..."
 
-	para "Great! You earned"
-	line "the right to SURF"
-	cont "with the DUDE!"
+	para "¡Genial! ¡Te has"
+	line "ganado surfear"
+	cont "conmigo!"
 
-	para "Give it a go?"
+	para "¿Te animas?"
 	done
 
 _SummerBeachHouseSurfinDudeText2::
-	text "Come SURF anytime,"
-	line "my friend!"
+	text "¡Ven a surfear"
+	line "cuando quieras!"
 	done
 
 _SummerBeachHouseSurfinDudeText3::
-	text "Wanna go SURF?"
+	text "¿Quieres surfear?"
 	done
 
 _SummerBeachHouseSurfinDudeText4::
-	text "Dogs and burgers"
-	line "on special today!"
+	text "¡Hoy tenemos"
+	line "oferta de"
+	cont "perritos y"
+	cont "hamburguesas!"
 	done
 
 _SummerBeachHousePikachuText::
@@ -31,77 +34,73 @@ _SummerBeachHousePikachuText::
 	done
 
 _SummerBeachHousePoster1Text1::
-	text "SURFIN' DUDE's"
-	line "scribbles..."
+	text "Garabatos del"
+	line "SURFISTA..."
 
-	para "When I shoot the"
-	line "tube, the tunes"
-	cont "hit the groove!"
+	para "¡Cuando cojo el"
+	line "tubo, la música"
+	cont "suena a tope!"
 	done
 
 _SummerBeachHousePoster1Text2::
-	text "30 years of waves!"
-	line "SURFIN' DUDE"
+	text "¡30 años de olas!"
+	line "El SURFISTA"
 	done
 
 _SummerBeachHousePoster2Text1::
-	text "SURFING TIP 1!"
-
-	para "After flips, line"
-	line "the board up with"
-	cont "a wave for a cool"
-	cont "effect!"
+	text "¡TRUCO DE SURF 1!"
+	line "Tras girar,"
+	cont "alinea la tabla"
+	cont "con la ola y"
+	cont "quedará genial."
 	done
 
 _SummerBeachHousePoster2Text2::
-	text "SUMMER BEACH HOUSE"
-	line "#MON welcome!"
+	text "CASETA DE PLAYA"
+	line "¡Se admiten"
+	cont "#MON!"
 	done
 
 _SummerBeachHousePoster3Text1::
-	text "SURFING TIP 2!"
-
-	para "Pulling flips in"
-	line "a jump is totally"
-	cont "rad!"
+	text "¡TRUCO DE SURF 2!"
+	line "¡Girar en el"
+	cont "salto es lo más!"
 	done
 
 _SummerBeachHousePoster3Text2::
-	text "The sea unites"
-	line "all in surfdom!"
+	text "¡El mar une a toda"
+	line "la peña del surf!"
 	done
 
 _SummerBeachHousePrinterText1::
-	text "It's some sort of"
-	line "a machine...@"
+	text "Es algún tipo de"
+	line "máquina...@"
 	text_end
 
 _SummerBeachHousePrinterText2::
-	text "SUMMER BEACH HOUSE"
-	line "PRINTER, it says.@"
+	text "Pone: IMPRESORA DE"
+	line "LA CASETA.@"
 	text_end
 
 _SummerBeachHousePrinterText3::
-	text "The Hi-Score is"
-	line "shown."
-
-	para "PRINT it out?"
+	text "Aparece el récord."
+	line "¿Imprimirlo?"
 	done
 
 _SummerBeachHousePrinterText4::
-	text "SUMMER BEACH HOUSE"
-	line "PRINTER, it says."
+	text "Pone: IMPRESORA DE"
+	line "LA CASETA."
 
-	para "The Hi-Score is"
-	line "shown."
-
-	para "PRINT it out?"
+	para "Aparece el récord."
+	line "¿Imprimirlo?"
 	done
 
 _SummerBeachHousePrinterText5::
-	text "PRINT completed.@"
+	text "Impresión"
+	line "completa.@"
 	text_end
 
 _SummerBeachHousePrinterText6::
-	text "PRINT error!@"
+	text "¡Error al"
+	line "imprimir!@"
 	text_end

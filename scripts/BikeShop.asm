@@ -81,8 +81,8 @@ BikeShopClerkText:
 	jp TextScriptEnd
 
 BikeShopMenuText:
-	db   "BICYCLE"
-	next "CANCEL@"
+	db   "BICICLETA"
+	next "SALIR@"
 
 BikeShopMenuPrice:
 	db "¥1000000@"

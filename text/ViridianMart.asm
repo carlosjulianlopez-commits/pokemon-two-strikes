@@ -1,33 +1,33 @@
 _ViridianMartClerkSayHiToOakText::
-	text "Okay! Say hi to"
-	line "PROF.OAK for me!"
+	text "¡Bien! ¡Saluda al"
+	line "PROF. OAK de mi"
+	cont "parte!"
 	done
 
 _ViridianMartClerkYouCameFromPalletTownText::
-	text "Hey! You came from"
-	line "PALLET TOWN?"
+	text "¡Oye! ¿Vienes del"
+	line "PUEBLO PALETA?"
 	done
 
 _ViridianMartClerkParcelQuestText::
-	text "You know PROF."
-	line "OAK, right?"
+	text "¿Conoces al"
+	line "PROFESOR OAK?"
 
-	para "His order came in."
-	line "Will you take it"
-	cont "to him?"
+	para "Tiene correo."
+	line "¿Se lo puedes"
+	cont "llevar?"
 
-	para "<PLAYER> got"
-	line "OAK's PARCEL!@"
+	para "¡<PLAYER> recibe"
+	line "el CORREO de OAK!@"
 	text_end
 
 _ViridianMartYoungsterText::
-	text "This shop sells a"
-	line "lot of PARLYZ"
-	cont "HEALs."
+	text "Aquí venden mucho"
+	line "ANTIPARALIZ."
 	done
 
 _ViridianMartCooltrainerMText::
-	text "The shop finally"
-	line "has some POTIONs"
-	cont "in stock."
+	text "Por fin han traído"
+	line "POCIONES a la"
+	cont "tienda."
 	done

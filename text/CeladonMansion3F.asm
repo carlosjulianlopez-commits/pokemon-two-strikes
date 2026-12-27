@@ -1,118 +1,123 @@
 _CeladonMansion3FProgrammerText::
-	text "Me? I'm the"
-	line "programmer!"
+	text "¿Yo? ¡Soy el"
+	line "programador!"
 	done
 
 _CeladonMansion3FProgrammerText2::
-	text "Me? I'm the"
-	line "programmer!"
+	text "¿Yo? ¡Soy quien"
+	line "programa!"
 
-	para "What a surprise!"
-	line "I never expected"
-	cont "anyone to fill a"
-	cont "#DEX."
+	para "¡Qué sorpresa! ¡No"
+	line "esperaba que"
+	cont "alguien llenara"
+	cont "la #DEX!"
 	done
 
 _CeladonMansion3FGraphicArtistText::
-	text "I'm the graphic"
-	line "artist!"
-	cont "I drew you!"
+	text "¡Soy el diseñador"
+	line "gráfico!"
+	cont "¡Yo te dibujé!"
 	done
 
 _CeladonMansion3FGraphicArtistText2::
-	text "I'm the graphic"
-	line "artist!"
+	text "¡Soy quien dibuja!"
 
-	para "Wow, you finished"
-	line "your #DEX!"
-	cont "Want me to PRINT"
-	cont "out a DIPLOMA"
-	cont "as proof?"
+	para "¡Vaya, has"
+	line "completado tu"
+	cont "#DEX! ¿Quieres"
+	cont "que imprima un"
+	cont "DIPLOMA como"
+	cont "prueba?"
 	done
 
 _CeladonMansion3FGraphicArtistText3::
-	text "Just tell me if"
-	line "you want to PRINT"
-	cont "out a DIPLOMA."
+	text "Dímelo si quieres"
+	line "imprimir un"
+	cont "DIPLOMA."
 	done
 
 _CeladonMansion3FGraphicArtistText4::
-	text "All done!"
+	text "¡Ya está!"
 	done
 
 _CeladonMansion3FGraphicArtistText5::
-	text "OK, let's not"
-	line "PRINT."
+	text "Vale, no lo"
+	line "imprimimos."
 	done
 
 _CeladonMansion3FWriterText::
-	text "I wrote the story!"
-	line "Isn't ERIKA cute?"
+	text "¡Yo escribí la"
+	line "historia! ¿A que"
+	cont "es guapa ERIKA?"
 
-	para "I like MISTY a"
-	line "lot too!"
+	para "¡También me gusta"
+	line "mucho MISTY!"
 
-	para "Oh, and SABRINA,"
-	line "I like her!"
+	para "¡Y también me"
+	line "gusta SABRINA!"
 	done
 
 _CeladonMansion3FWriterText2::
-	text "I wrote the story!"
+	text "¡Yo escribí la"
+	line "historia!"
 
-	para "It's great you"
-	line "caught all the"
-	cont "#MON! Thanks!"
+	para "¡Qué bien que"
+	line "hayas atrapado"
+	cont "todos los"
+	cont "#MON!"
+	cont "¡Gracias!"
 	done
 
 _CeladonMansion3FGameDesignerText::
-	text "Is that right?"
+	text "¿Es eso cierto?"
 
-	para "I'm the game"
-	line "designer!"
+	para "¡Soy el diseñador"
+	line "del juego!"
 
-	para "Filling up your"
-	line "#DEX is tough,"
-	cont "but don't quit!"
+	para "¡Completar tu"
+	line "#DEX es"
+	cont "difícil, pero no"
+	cont "te rindas!"
 
-	para "When you finish,"
-	line "come tell me!"
+	para "¡Cuando termines"
+	line "ven a decírmelo!"
 	done
 
 _CeladonMansion3FGameDesignerCompletedDexText::
-	text "Wow! Excellent!"
-	line "You completed"
-	cont "your #DEX!"
-	cont "Congratulations!"
+	text "¡Uauu! ¡Genial!"
+	line "¡Completaste"
+	cont "tu #DEX!"
+	cont "¡Enhorabuena!"
 	cont "...@"
 	text_end
 
 _CeladonMansion3FGameDesignerCompletedDexText2::
-	text "Go show off your"
-	line "DIPLOMA to"
-	cont "the development"
-	cont "crew."
+	text "¡Ve a enseñar tu"
+	line "DIPLOMA al"
+	cont "equipo de"
+	cont "desarrollo!"
 	done
 
 _CeladonMansion3FGameProgramPCText::
-	text "It's the game"
-	line "program! Messing"
-	cont "with it could bug"
-	cont "out the game!"
+	text "¡Es el programa"
+	line "del juego! ¡No lo"
+	cont "toques o podrías"
+	cont "estropearlo!"
 	done
 
 _CeladonMansion3FPlayingGamePCText::
-	text "Someone's playing"
-	line "a game instead of"
-	cont "working!"
+	text "¡Alguien está"
+	line "jugando en lugar"
+	cont "de trabajar!"
 	done
 
 _CeladonMansion3FGameScriptPCText::
-	text "It's the script!"
-	line "Better not look"
-	cont "at the ending!"
+	text "¡Es el script del"
+	line "juego! ¡Mejor no"
+	cont "mirar el final!"
 	done
 
 _CeladonMansion3FDevRoomSignText::
 	text "GAME FREAK"
-	line "Development Room"
+	line "Sala Desarrollo"
 	done

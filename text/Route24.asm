@@ -1,187 +1,194 @@
 _Route24CooltrainerM1YouBeatOurContestText::
-	text "Congratulations!"
-	line "You beat our 5"
-	cont "contest trainers!@"
+	text "¡Enhorabuena!"
+	line "¡Ganaste a"
+	cont "nuestros 5"
+	cont "entrenadores!@"
 	text_end
 
 _Route24CooltrainerM1YouJustEarnedAPrizeText::
 	text_start
 
-	para "You just earned a"
-	line "fabulous prize!"
+	para "¡Has ganado un"
+	line "premio fabuloso!"
 	prompt
 
 _Route24CooltrainerM1ReceivedNuggetText::
-	text "<PLAYER> received"
-	line "a @"
+	text "¡<PLAYER> obtuvo:"
+	line "@"
 	text_ram wStringBuffer
 	text "!@"
 	text_end
 
 _Route24CooltrainerM1NoRoomText::
-	text "You don't have"
-	line "any room!"
+	text "¡No te queda"
+	line "sitio!"
 	done
 
 _Route24CooltrainerM1JoinTeamRocketText::
-	text "By the way, would"
-	line "you like to join"
+	text "¿Te gustaría"
+	line "unirte al"
 	cont "TEAM ROCKET?"
 
-	para "We're a group"
-	line "dedicated to evil"
-	cont "using #MON!"
+	para "¡Somos un grupo"
+	line "dedicado a hacer"
+	cont "maldades con los"
+	cont "#MON!"
 
-	para "Want to join?"
+	para "¿Te interesa?"
 
-	para "Are you sure?"
+	para "¿Estás seguro?"
 
-	para "Come on, join us!"
+	para "Únete a nosotros."
 
-	para "I'm telling you"
-	line "to join!"
+	para "¡Ya te he dicho"
+	line "que te unas a"
+	cont "nosotros!"
 
-	para "OK, you need"
-	line "convincing!"
+	para "Necesitas que"
+	line "te convenza."
 
-	para "I'll make you an"
-	line "offer you can't"
-	cont "refuse!"
+	para "¡Te haré una"
+	line "oferta que no"
+	cont "podrás rechazar!"
 	done
 
 _Route24CooltrainerM1DefeatedText::
-	text "Arrgh!"
-	line "You are good!"
+	text "¡Arrgh!"
+	line "¡Eres bueno!"
 	prompt
 
 _Route24CooltrainerM1YouCouldBecomeATopLeaderText::
-	text "With your ability,"
-	line "you could become"
-	cont "a top leader in"
+	text "¡Con tu habilidad"
+	line "podrías ser uno"
+	cont "de los jefes del"
 	cont "TEAM ROCKET!"
 	done
 
 _Route24CooltrainerM2BattleText::
-	text "I saw your feat"
-	line "from the grass!"
+	text "¡Vi tu hazaña"
+	line "desde la hierba!"
 	done
 
 _Route24CooltrainerM2EndBattleText::
-	text "I"
-	line "thought not!"
+	text_start
+	line "¡Creía que no"
+	cont "me ibas a ganar!"
 	prompt
 
 _Route24CooltrainerM2AfterBattleText::
-	text "I hid because the"
-	line "people on the"
-	cont "bridge scared me!"
+	text "¡Me oculté porque"
+	line "me asustaron"
+	cont "los del puente!"
 	done
 
 _Route24CooltrainerM3BattleText::
-	text "OK! I'm No. 5!"
-	line "I'll stomp you!"
+	text "¡Yo soy el 5º!"
+	line "¡Te aplastaré!"
 	done
 
 _Route24CooltrainerM3EndBattleText::
-	text "Whoa!"
-	line "Too much!"
+	text_start
+	line "¡Uauu! ¡Eso"
+	cont "fue demasiado!"
 	prompt
 
 _Route24CooltrainerM3AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "¡Hice todo lo"
+	line "que pude!"
 	done
 
 _Route24CooltrainerF1BattleText::
-	text "I'm No. 4!"
-	line "Getting tired?"
+	text "¡Yo soy la 4a.!"
+	line "¿Estás cansado?"
 	done
 
 _Route24CooltrainerF1EndBattleText::
-	text "I lost"
-	line "too!"
+	text "¡También"
+	line "he perdido!"
 	prompt
 
 _Route24CooltrainerF1AfterBattleText::
-	text "I did my best, so"
-	line "I've no regrets!"
+	text "¡Hice todo lo"
+	line "que pude!"
 	done
 
 _Route24Youngster1BattleText::
-	text "Here's No. 3!"
-	line "I won't be easy!"
+	text "¡Yo soy el 3º!"
+	line "¡Te va a costar!"
 	done
 
 _Route24Youngster1EndBattleText::
-	text "Ow!"
-	line "Stomped flat!"
+	text "¡Oye!"
+	line "¡Me machacaste!"
 	prompt
 
 _Route24Youngster1AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "¡Hice todo lo"
+	line "que pude!"
 	done
 
 _Route24CooltrainerF2BattleText::
-	text "I'm second!"
-	line "Now it's serious!"
+	text "¡Yo soy la 2a.!"
+	line "¡En guardia!"
 	done
 
 _Route24CooltrainerF2EndBattleText::
-	text "How could I"
-	line "lose?"
+	text "¿Cómo he"
+	line "podido perder?"
 	prompt
 
 _Route24CooltrainerF2AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "¡Hice todo"
+	line "lo que pude!"
 	done
 
 _Route24Youngster2BattleText::
-	text "This is NUGGET"
-	line "BRIDGE! Beat us 5"
-	cont "trainers and win"
-	cont "a fabulous prize!"
+	text "¡Éste es el"
+	line "PUENTE PEPITA!"
+	cont "¡Derrótanos a"
+	cont "los 5 y gana un"
+	cont "fabuloso premio!"
 
-	para "Think you got"
-	line "what it takes?"
+	para "¿Crees que puedes"
+	line "hacerlo?"
 	done
 
 _Route24Youngster2EndBattleText::
-	text "Whoo!"
-	line "Good stuff!"
+	text "¡Uau!"
+	line "¡Bien jugado!"
 	prompt
 
 _Route24Youngster2AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "¡Hice todo lo"
+	line "que pude!"
 	done
 
 _Route24DamianText1::
-	text "I'm not good at"
-	line "raising #MON."
+	text "No se me da bien"
+	line "criar #MON."
 
-	para "I should release"
-	line "my CHARMANDER"
-	cont "because I haven't"
-	cont "raised it well..."
+	para "Debería soltar a"
+	line "mi CHARMANDER"
+	cont "porque no lo he"
+	cont "criado bien..."
 
-	para "If you promise me"
-	line "you'll care for"
-	cont "it, it's yours."
+	para "Si me prometes que"
+	line "lo cuidarás, es"
+	cont "tuyo."
 	done
 
 _Route24DamianText2::
-	text "Take good care of"
-	line "my CHARMANDER!@"
+	text "¡Cuida bien a mi"
+	line "CHARMANDER!@"
 	text_end
 
 _Route24DamianText3::
-	text "Oh... I'd better"
-	line "release it then."
+	text "Oh... Entonces"
+	line "tendré que"
+	cont "soltarlo."
 	done
 
 _Route24DamianText4::
-	text "How's CHARMANDER"
-	line "doing?"
+	text "¿Qué tal está"
+	line "CHARMANDER?"
 	done

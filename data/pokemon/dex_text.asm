@@ -1,1508 +1,1343 @@
 _BulbasaurDexEntry::
-	text "It can go for days"
-	next "without eating a"
-	next "single morsel."
+	text "Puede pasar días"
+	next "sin comer ni un"
+	next "bocado."
 
-	page "In the bulb on"
-	next "its back, it"
-	next "stores energy"
+	page "En su bulbo del"
+	next "lomo almacena"
+	next "energía"
 	dex
 
 _IvysaurDexEntry::
-	text "The bulb on its"
-	next "back grows by"
-	next "drawing energy."
+	text "El bulbo del lomo"
+	next "crece absorbiendo"
+	next "energía."
 
-	page "It gives off an"
-	next "aroma when it is"
-	next "ready to bloom"
+	page "Desprende aroma"
+	next "cuando va a"
+	next "florecer"
 	dex
 
 _VenusaurDexEntry::
-	text "The flower on its"
-	next "back catches the"
-	next "sun's rays."
+	text "La flor de su lomo"
+	next "recoge los rayos"
+	next "del sol."
 
-	page "The sunlight is"
-	next "then absorbed and"
-	next "used for energy"
+	page "La luz se absorbe"
+	next "y se usa como"
+	next "energía"
 	dex
 
 _CharmanderDexEntry::
-	text "The flame at the"
-	next "tip of its tail"
-	next "makes a sound as"
+	text "La llama de su"
+	next "cola chisporrotea."
 
-	page "it burns. You can"
-	next "only hear it in"
-	next "quiet places"
+	page "Solo puede oírse"
+	next "en sitios"
+	next "tranquilos"
 	dex
 
 _CharmeleonDexEntry::
-	text "Tough fights could"
-	next "excite this"
-	next "#MON. When"
+	text "Los combates duros"
+	next "lo excitan y puede"
 
-	page "excited, it may"
-	next "blow out bluish-"
-	next "white flames"
+	page "escupir llamas de"
+	next "un blanco azulado"
 	dex
 
 _CharizardDexEntry::
-	text "When expelling a"
-	next "blast of super"
-	next "hot fire, the red"
+	text "Al lanzar una gran"
+	next "llamarada, el"
+	next "fuego"
 
-	page "flame at the tip"
-	next "of its tail burns"
-	next "more intensely"
+	page "de su cola arde"
+	next "con mayor"
+	next "intensidad"
 	dex
 
 _SquirtleDexEntry::
-	text "Shoots water at"
-	next "prey while in the"
-	next "water."
+	text "Lanza agua a sus"
+	next "presas desde el"
+	next "agua."
 
-	page "Withdraws into"
-	next "its shell when in"
-	next "danger"
+	page "Se oculta en su"
+	next "caparazón si"
+	next "peligra"
 	dex
 
 _WartortleDexEntry::
-	text "When tapped, this"
-	next "#MON will pull"
-	next "in its head, but"
+	text "Si lo golpean,"
+	next "esconde la cabeza,"
 
-	page "its tail will"
-	next "still stick out a"
-	next "little bit"
+	page "pero la cola le"
+	next "sigue asomando"
 	dex
 
 _BlastoiseDexEntry::
-	text "Once it takes aim"
-	next "at its enemy, it"
-	next "blasts out water"
+	text "Cuando apunta a un"
+	next "rival, dispara"
+	next "agua"
 
-	page "with even more"
-	next "force than a fire"
-	next "hose"
+	page "con más fuerza que"
+	next "una manguera"
 	dex
 
 _CaterpieDexEntry::
-	text "If you touch the"
-	next "feeler on top of"
-	next "its head, it will"
+	text "Si le tocas la"
+	next "antena, suelta"
 
-	page "release a horrible"
-	next "stink to protect"
-	next "itself"
+	page "un hedor horrible"
+	next "para protegerse"
 	dex
 
 _MetapodDexEntry::
-	text "Hardens its shell"
-	next "to protect itself."
-	next "However, a large"
+	text "Endurece su"
+	next "coraza, pero"
 
-	page "impact may cause"
-	next "it to pop out of"
-	next "its shell"
+	page "un gran golpe"
+	next "puede hacer que se"
+	next "salga"
 	dex
 
 _ButterfreeDexEntry::
-	text "Its wings, covered"
-	next "with poisonous"
-	next "powders, repel"
+	text "Sus alas, con"
+	next "polvo tóxico,"
+	next "repelen"
 
-	page "water. This"
-	next "allows it to fly"
-	next "in the rain"
+	page "el agua. Así puede"
+	next "volar con lluvia"
 	dex
 
 _WeedleDexEntry::
-	text "Beware of the"
-	next "sharp stinger on"
-	next "its head. It"
+	text "Cuidado con su"
+	next "aguijón. Se"
+	next "esconde"
 
-	page "hides in grass"
-	next "and bushes where"
-	next "it eats leaves"
+	page "en la hierba,"
+	next "donde come hojas"
 	dex
 
 _KakunaDexEntry::
-	text "Able to move only"
-	next "slightly. When"
-	next "endangered, it"
+	text "Apenas se mueve."
+	next "Si peligra, saca"
 
-	page "may stick out its"
-	next "stinger and poison"
-	next "its enemy"
+	page "el aguijón y"
+	next "envenena al rival"
 	dex
 
 _BeedrillDexEntry::
-	text "It has 3 poisonous"
-	next "stingers on its"
-	next "forelegs and its"
+	text "Tiene 3 aguijones"
+	next "con veneno. Los"
+	next "usa"
 
-	page "tail. They are"
-	next "used to jab its"
-	next "enemy repeatedly"
+	page "para pinchar al"
+	next "rival sin parar"
 	dex
 
 _PidgeyDexEntry::
-	text "Very docile. If"
-	next "attacked, it will"
-	next "often kick up"
+	text "Es muy dócil. Si"
+	next "lo atacan, levanta"
 
-	page "sand to protect"
-	next "itself rather"
-	next "than fight back"
+	page "arena para"
+	next "defenderse sin"
+	next "luchar"
 	dex
 
 _PidgeottoDexEntry::
-	text "This #MON is"
-	next "full of vitality."
-	next "It constantly"
+	text "Rebosa vitalidad."
+	next "Sobrevuela su"
 
-	page "flies around its"
-	next "large territory in"
-	next "search of prey"
+	page "territorio"
+	next "buscando presas"
 	dex
 
 _PidgeotDexEntry::
-	text "This #MON flies"
-	next "at Mach 2 speed,"
-	next "seeking prey."
+	text "Vuela a Mach 2"
+	next "buscando presas."
 
-	page "Its large talons"
-	next "are feared as"
-	next "wicked weapons"
+	page "Sus grandes garras"
+	next "son armas"
+	next "temibles"
 	dex
 
 _RattataDexEntry::
-	text "Will chew on any-"
-	next "thing with its"
-	next "fangs. If you see"
+	text "Lo roe todo. Si"
+	next "ves uno, seguro"
 
-	page "one, it is certain"
-	next "that 40 more live"
-	next "in the area"
+	page "que hay otros 40"
+	next "viviendo cerca"
 	dex
 
 _RaticateDexEntry::
-	text "Its hind feet are"
-	next "webbed. They act"
-	next "as flippers, so"
+	text "Sus patas traseras"
+	next "palmeadas le"
 
-	page "it can swim in"
-	next "rivers and hunt"
-	next "for prey"
+	page "sirven para nadar"
+	next "y cazar en ríos"
 	dex
 
 _SpearowDexEntry::
-	text "Inept at flying"
-	next "high. However, it"
-	next "can fly around"
+	text "No sabe volar"
+	next "alto, pero vuela"
+	next "veloz"
 
-	page "very fast to"
-	next "protect its ter-"
-	next "ritory"
+	page "para proteger su"
+	next "territorio"
 	dex
 
 _FearowDexEntry::
-	text "A #MON that"
-	next "dates back many"
-	next "years. If it"
+	text "Un #MON muy"
+	next "antiguo. Si nota"
+	next "peligro,"
 
-	page "senses danger, it"
-	next "flies high and"
-	next "away, instantly"
+	page "huye volando alto"
+	next "al instante"
 	dex
 
 _EkansDexEntry::
-	text "The older it gets,"
-	next "the longer it"
-	next "grows. At night,"
+	text "Cuanto más viejo,"
+	next "más largo. De"
+	next "noche"
 
-	page "it wraps its long"
-	next "body around tree"
-	next "branches to rest"
+	page "se enrosca en"
+	next "ramas para"
+	next "descansar"
 	dex
 
 _ArbokDexEntry::
-	text "The frightening"
-	next "patterns on its"
-	next "belly have been"
+	text "Se han estudiado"
+	next "los dibujos de su"
 
-	page "studied. Six"
-	next "variations have"
-	next "been confirmed"
+	page "panza. Hay seis"
+	next "variantes"
+	next "distintas"
 	dex
 
 _PikachuDexEntry::
-	text "It keeps its tail"
-	next "raised to monitor"
-	next "its surroundings."
+	text "Alza la cola para"
+	next "vigilar."
 
-	page "If you yank its"
-	next "tail, it will try"
-	next "to bite you"
+	page "Si tiras de ella,"
+	next "intentará"
+	next "morderte"
 	dex
 
 _RaichuDexEntry::
-	text "When electricity"
-	next "builds up inside"
-	next "its body, it"
+	text "Si acumula"
+	next "electricidad, se"
+	next "pone"
 
-	page "becomes feisty."
-	next "It also glows in"
-	next "the dark"
+	page "violento. Brilla"
+	next "en la oscuridad"
 	dex
 
 _SandshrewDexEntry::
-	text "Its body is dry."
-	next "When it gets cold"
-	next "at night, its"
+	text "Su cuerpo es seco."
+	next "En noches frías,"
 
-	page "hide is said to"
-	next "become coated with"
-	next "a fine dew"
+	page "su piel se cubre"
+	next "de fino rocío"
 	dex
 
 _SandslashDexEntry::
-	text "It is skilled at"
-	next "slashing enemies"
-	next "with its claws."
+	text "Es experto en dar"
+	next "zarpazos. Si se"
 
-	page "If broken, they"
-	next "start to grow back"
-	next "in a day"
+	page "le rompen las"
+	next "garras, vuelven a"
+	next "salir"
 	dex
 
 _NidoranFDexEntry::
-	text "A mild-mannered"
-	next "#MON that does"
-	next "not like to"
+	text "Es apacible y no"
+	next "le gusta luchar."
 
-	page "fight. Beware, its"
-	next "small horns"
-	next "secrete venom"
+	page "Cuidado, sus"
+	next "cuernos tienen"
+	next "veneno"
 	dex
 
 _NidorinaDexEntry::
-	text "When resting deep"
-	next "in its burrow, its"
-	next "thorns always"
+	text "Cuando descansa en"
+	next "su madriguera,"
 
-	page "retract."
-	next "This is proof that"
-	next "it is relaxed"
+	page "esconde las púas"
+	next "porque está en"
+	next "calma"
 	dex
 
 _NidoqueenDexEntry::
-	text "Tough scales cover"
-	next "the sturdy body"
-	next "of this #MON."
+	text "Duras escamas"
+	next "cubren su cuerpo."
 
-	page "It appears that"
-	next "the scales grow"
-	next "in cycles"
+	page "Parece que crecen"
+	next "por ciclos"
 	dex
 
 _NidoranMDexEntry::
-	text "Its large ears"
-	next "are always kept"
-	next "upright. If it"
+	text "Lleva las orejas"
+	next "tiesas. Si"
+	next "peligra,"
 
-	page "senses danger, it"
-	next "will attack with a"
-	next "poisonous sting"
+	page "ataca con su"
+	next "aguijón venenoso"
 	dex
 
 _NidorinoDexEntry::
-	text "Its horns contain"
-	next "venom. If they"
-	next "are stabbed into"
+	text "Sus cuernos tienen"
+	next "veneno, que sale"
 
-	page "an enemy, the"
-	next "impact makes the"
-	next "poison leak out"
+	page "con el golpe al"
+	next "clavarse en el"
+	next "rival"
 	dex
 
 _NidokingDexEntry::
-	text "Its steel-like"
-	next "hide adds to its"
-	next "powerful tackle."
+	text "Su piel de acero"
+	next "potencia su"
+	next "embestida."
 
-	page "Its horns are so"
-	next "hard, they can"
-	next "pierce a diamond"
+	page "Sus cuernos"
+	next "perforan el"
+	next "diamante"
 	dex
 
 _ClefairyDexEntry::
-	text "Adored for their"
-	next "cute looks and"
-	next "playfulness. They"
+	text "Adorado por lo"
+	next "mono y juguetón."
+	next "Se"
 
-	page "are thought to be"
-	next "rare, as they do"
-	next "not appear often"
+	page "cree que es raro,"
+	next "pues apenas se ve"
 	dex
 
 _ClefableDexEntry::
-	text "They appear to be"
-	next "very protective of"
-	next "their own world."
+	text "Protege mucho su"
+	next "mundo. Es una"
+	next "especie"
 
-	page "It is a kind of"
-	next "fairy, rarely seen"
-	next "by people"
+	page "de hada que casi"
+	next "nadie ha visto"
 	dex
 
 _VulpixDexEntry::
-	text "Both its fur and"
-	next "its tails are"
-	next "beautiful. As it"
+	text "Su piel y sus"
+	next "colas son"
+	next "preciosas. Al"
 
-	page "grows, the tails"
-	next "split and form"
-	next "more tails"
+	page "crecer, las colas"
+	next "se dividen"
 	dex
 
 _NinetalesDexEntry::
-	text "According to an"
-	next "enduring legend,"
-	next "9 noble saints"
+	text "Según la leyenda,"
+	next "9 santos se"
+	next "unieron"
 
-	page "were united and"
-	next "reincarnated as"
-	next "this #MON"
+	page "y renacieron como"
+	next "este #MON"
 	dex
 
 _JigglypuffDexEntry::
-	text "Uses its alluring"
-	next "eyes to enrapture"
-	next "its foe. It then"
+	text "Embelesa al rival"
+	next "con sus ojos y le"
 
-	page "sings a pleasing"
-	next "melody that lulls"
-	next "the foe to sleep"
+	page "canta hasta que se"
+	next "queda dormido"
 	dex
 
 _WigglytuffDexEntry::
-	text "Its body is full"
-	next "of elasticity. By"
-	next "inhaling deeply,"
+	text "Su cuerpo es muy"
+	next "elástico. Si"
+	next "aspira"
 
-	page "it can continue"
-	next "to inflate itself"
-	next "without limit"
+	page "hondo, puede"
+	next "hincharse sin"
+	next "límite"
 	dex
 
 _ZubatDexEntry::
-	text "Emits ultrasonic"
-	next "cries while it"
-	next "flies. They act"
+	text "Emite ultrasonidos"
+	next "al volar. Le"
+	next "sirven"
 
-	page "as a sonar used"
-	next "to check for ob-"
-	next "jects in its way"
+	page "de radar para"
+	next "evitar obstáculos"
 	dex
 
 _GolbatDexEntry::
-	text "It attacks in a"
-	next "stealthy manner,"
-	next "without warning."
+	text "Ataca a traición,"
+	next "sin avisar. Muerde"
+	next "y"
 
-	page "Its sharp fangs"
-	next "are used to bite"
-	next "and suck blood"
+	page "chupa sangre con"
+	next "sus colmillos"
 	dex
 
 _OddishDexEntry::
-	text "It may be mistaken"
-	next "for a clump of"
-	next "weeds. If you try"
+	text "Parece un montón"
+	next "de hierbas. Si"
+	next "tiras"
 
-	page "to yank it out of"
-	next "the ground, it"
-	next "shrieks horribly"
+	page "de él, chilla de"
+	next "forma horrible"
 	dex
 
 _GloomDexEntry::
-	text "Smells incredibly"
-	next "foul! However,"
-	next "around 1 out of"
+	text "¡Huele fatal! Pero"
+	next "a una de cada mil"
 
-	page "1,000 people enjoy"
-	next "sniffing its nose-"
-	next "bending stink"
+	page "personas le gusta"
+	next "olerlo"
 	dex
 
 _VileplumeDexEntry::
-	text "Flaps its broad"
-	next "flower petals to"
-	next "scatter its"
+	text "Agita sus anchos"
+	next "pétalos para"
+	next "esparcir"
 
-	page "poisonous pollen."
-	next "The flapping sound"
-	next "is very loud"
+	page "polen venenoso."
+	next "Hace mucho ruido"
 	dex
 
 _ParasDexEntry::
-	text "Burrows under the"
-	next "ground to gnaw on"
-	next "tree roots. The"
+	text "Cava bajo tierra"
+	next "para roer raíces."
+	next "Sus"
 
-	page "mushrooms on its"
-	next "back absorb most"
-	next "of the nutrition"
+	page "setas absorben"
+	next "casi todo el"
+	next "alimento"
 	dex
 
 _ParasectDexEntry::
-	text "The bug host is"
-	next "drained of energy"
-	next "by the mushrooms"
+	text "Las setas le roban"
+	next "la energía. Parece"
 
-	page "on its back. They"
-	next "appear to do all"
-	next "the thinking"
+	page "que son ellas las"
+	next "que piensan"
 	dex
 
 _VenonatDexEntry::
-	text "Its large eyes act"
-	next "as radars. In a"
-	next "bright place, you"
+	text "Sus ojos son"
+	next "radares. Con luz"
+	next "se ve"
 
-	page "can see that they"
-	next "are clusters of"
-	next "many tiny eyes"
+	page "que son muchos"
+	next "ojos diminutos"
 	dex
 
 _VenomothDexEntry::
-	text "The powdery scales"
-	next "on its wings are"
-	next "hard to remove."
+	text "El polvo de sus"
+	next "alas cuesta de"
+	next "quitar."
 
-	page "They also contain"
-	next "poison that leaks"
-	next "out on contact"
+	page "Tiene veneno que"
+	next "actúa al tocarlo"
 	dex
 
 _DiglettDexEntry::
-	text "It prefers dark"
-	next "places. It spends"
-	next "most of its time"
+	text "Prefiere la"
+	next "oscuridad. Vive"
+	next "bajo"
 
-	page "underground,"
-	next "though it may pop"
-	next "up in caves"
+	page "tierra, aunque"
+	next "asoma en las"
+	next "cuevas"
 	dex
 
 _DugtrioDexEntry::
-	text "A team of triplets"
-	next "that can burrow"
-	next "over 60 MPH."
+	text "Trillizos que"
+	next "cavan a 100 km/h."
+	next "Algunos"
 
-	page "Due to this, some"
-	next "people think it's"
-	next "an earthquake"
+	page "creen que es un"
+	next "terremoto"
 	dex
 
 _MeowthDexEntry::
-	text "Appears to be more"
-	next "active at night."
-	next "It loves round"
+	text "Es más activo de"
+	next "noche. No puede"
 
-	page "and shiny things."
-	next "It can't stop from"
-	next "picking them up"
+	page "evitar coger todo"
+	next "lo redondo que"
+	next "brille"
 	dex
 
 _PersianDexEntry::
-	text "The gem in its"
-	next "forehead glows on"
-	next "its own! It walks"
+	text "La gema de su"
+	next "frente brilla"
+	next "sola. Anda"
 
-	page "with all the grace"
-	next "and elegance of a"
-	next "proud queen"
+	page "con la elegancia"
+	next "de una reina"
 	dex
 
 _PsyduckDexEntry::
-	text "Always tormented"
-	next "by headaches."
-	next "It uses psychic"
+	text "Sufre jaquecas."
+	next "Usa poderes"
+	next "psíquicos,"
 
-	page "powers, but it is"
-	next "not known if it"
-	next "intends to do so"
+	page "pero no se sabe si"
+	next "quiere hacerlo"
 	dex
 
 _GolduckDexEntry::
-	text "Its slim and long"
-	next "limbs end in broad"
-	next "flippers. They"
+	text "Sus largas patas"
+	next "acaban en aletas."
+	next "Nada"
 
-	page "are used for swim-"
-	next "ming gracefully"
-	next "in lakes"
+	page "con gracia en los"
+	next "lagos"
 	dex
 
 _MankeyDexEntry::
-	text "An agile #MON"
-	next "that lives in"
-	next "trees. It angers"
+	text "Ágil y arborícola."
+	next "Se enfada"
+	next "fácilmente"
 
-	page "easily and will"
-	next "not hesitate to"
-	next "attack anything"
+	page "y ataca a"
+	next "cualquiera sin"
+	next "dudar"
 	dex
 
 _PrimeapeDexEntry::
-	text "It stops being"
-	next "angry only when"
-	next "nobody else is"
+	text "Solo se calma"
+	next "cuando no hay"
+	next "nadie"
 
-	page "around. To view"
-	next "this moment is"
-	next "very difficult"
+	page "cerca. Es muy"
+	next "difícil verlo así"
 	dex
 
 _GrowlitheDexEntry::
-	text "A #MON with a"
-	next "friendly nature."
-	next "However, it will"
+	text "Es amistoso, pero"
+	next "ladra con fiereza"
 
-	page "bark fiercely at"
-	next "anything invading"
-	next "its territory"
+	page "a quien invada su"
+	next "territorio"
 	dex
 
 _ArcanineDexEntry::
-	text "A legendary #-"
-	next "MON in China."
-	next "Many people are"
+	text "Legendario en"
+	next "China. Su gracia y"
 
-	page "charmed by its"
-	next "grace and beauty"
-	next "while running"
+	page "belleza al correr"
+	next "cautivan a muchos"
 	dex
 
 _PoliwagDexEntry::
-	text "The direction of"
-	next "the spiral on the"
-	next "belly differs by"
+	text "La espiral de su"
+	next "panza varía según"
+	next "la"
 
-	page "area. It is more"
-	next "adept at swimming"
-	next "than walking"
+	page "zona. Nada mejor"
+	next "de lo que anda"
 	dex
 
 _PoliwhirlDexEntry::
-	text "Under attack, it"
-	next "uses its belly "
-	next "spiral to put the"
+	text "Si lo atacan,"
+	next "duerme al rival"
+	next "con la"
 
-	page "foe to sleep. It"
-	next "then makes its"
-	next "escape"
+	page "espiral de su"
+	next "panza y escapa"
 	dex
 
 _PoliwrathDexEntry::
-	text "Swims powerfully"
-	next "using all the"
-	next "muscles in its"
+	text "Nada con gran"
+	next "potencia. Supera"
+	next "incluso"
 
-	page "body. It can even"
-	next "overtake champion"
-	next "swimmers"
+	page "a los campeones de"
+	next "natación"
 	dex
 
 _AbraDexEntry::
-	text "Sleeps 18 hours a"
-	next "day. If it senses"
-	next "danger, it will"
+	text "Duerme 18 horas."
+	next "Si nota peligro,"
 
-	page "teleport itself to"
-	next "safety even as it"
-	next "sleeps"
+	page "se teletransporta"
+	next "aun dormido"
 	dex
 
 _KadabraDexEntry::
-	text "Many odd things"
-	next "happen if this"
-	next "#MON is close"
+	text "Cerca de él pasan"
+	next "cosas raras. Los"
 
-	page "by. For example,"
-	next "it makes clocks"
-	next "run backwards"
+	page "relojes, por"
+	next "ejemplo, van hacia"
+	next "atrás"
 	dex
 
 _AlakazamDexEntry::
-	text "A #MON that can"
-	next "memorize anything."
-	next "It never forgets"
+	text "Puede memorizarlo"
+	next "todo. Nunca olvida"
 
-	page "what it learns--"
-	next "that's why this"
-	next "#MON is smart"
+	page "lo aprendido, por"
+	next "eso es tan listo"
 	dex
 
 _MachopDexEntry::
-	text "Very powerful in"
-	next "spite of its small"
-	next "size. Its mastery"
+	text "Muy fuerte pese a"
+	next "ser pequeño."
+	next "Domina"
 
-	page "of many types of"
-	next "martial arts makes"
-	next "it very tough"
+	page "artes marciales"
+	next "que lo hacen muy"
+	next "duro"
 	dex
 
 _MachokeDexEntry::
-	text "The belt around"
-	next "its waist holds"
-	next "back its energy."
+	text "El cinturón"
+	next "contiene su"
+	next "energía."
 
-	page "Without it, this"
-	next "#MON would be"
-	next "unstoppable"
+	page "Sin él, sería"
+	next "imparable"
 	dex
 
 _MachampDexEntry::
-	text "One arm alone can"
-	next "move mountains."
-	next "Using all four"
+	text "Con un brazo mueve"
+	next "montañas. Con los"
 
-	page "arms, this #MON"
-	next "fires off awesome"
-	next "punches"
+	page "cuatro lanza"
+	next "puñetazos"
+	next "tremendos"
 	dex
 
 _BellsproutDexEntry::
-	text "Prefers hot and"
-	next "humid places."
-	next "It ensnares tiny"
+	text "Le gustan el calor"
+	next "y la humedad. Caza"
 
-	page "insects with its"
-	next "vines and devours"
-	next "them"
+	page "insectos con sus"
+	next "lianas y los"
+	next "devora"
 	dex
 
 _WeepinbellDexEntry::
-	text "When hungry, it"
-	next "swallows anything"
-	next "that moves. Its"
+	text "Si tiene hambre,"
+	next "engulle lo que se"
 
-	page "hapless prey is"
-	next "melted inside by"
-	next "strong acids"
+	page "mueva y lo"
+	next "disuelve con"
+	next "ácidos"
 	dex
 
 _VictreebelDexEntry::
-	text "Lures prey with"
-	next "the sweet aroma of"
-	next "honey. Swallowed"
+	text "Atrae presas con"
+	next "olor a miel. En un"
 
-	page "whole, the prey is"
-	next "melted in a day,"
-	next "bones and all"
+	page "día las disuelve,"
+	next "huesos incluidos"
 	dex
 
 _TentacoolDexEntry::
-	text "It can sometimes"
-	next "be found all dry"
-	next "and shriveled up"
+	text "A veces aparece"
+	next "seco en la playa."
+	next "Al"
 
-	page "on a beach. Toss"
-	next "it back into the"
-	next "sea to revive it"
+	page "devolverlo al mar,"
+	next "revive"
 	dex
 
 _TentacruelDexEntry::
-	text "Its 80 tentacles"
-	next "can stretch and"
-	next "contract freely."
+	text "Estira sus 80"
+	next "tentáculos para"
+	next "atrapar"
 
-	page "They wrap around"
-	next "prey and weaken"
-	next "it with poison"
+	page "presas y"
+	next "debilitarlas con"
+	next "veneno"
 	dex
 
 _GeodudeDexEntry::
-	text "Commonly found"
-	next "near mountain"
-	next "trails, etc."
+	text "Abunda en los"
+	next "senderos de"
+	next "montaña. Si"
 
-	page "If you step on"
-	next "one by accident,"
-	next "it gets angry"
+	page "lo pisas sin"
+	next "querer, se enfada"
 	dex
 
 _GravelerDexEntry::
-	text "Often seen rolling"
-	next "down mountain"
-	next "trails. Obstacles"
+	text "Baja rodando por"
+	next "las montañas."
+	next "Arrolla"
 
-	page "are just things to"
-	next "roll straight"
-	next "over, not avoid"
+	page "los obstáculos sin"
+	next "esquivarlos"
 	dex
 
 _GolemDexEntry::
-	text "Once it sheds its"
-	next "skin, its body"
-	next "turns tender and"
+	text "Al mudar la piel"
+	next "queda tierno y"
+	next "blanco."
 
-	page "whitish. Its hide"
-	next "hardens when it's"
-	next "exposed to air"
+	page "Se endurece en"
+	next "contacto con el"
+	next "aire"
 	dex
 
 _PonytaDexEntry::
-	text "Capable of jumping"
-	next "incredibly high."
-	next "Its hooves and"
+	text "Salta altísimo."
+	next "Sus cascos y patas"
 
-	page "sturdy legs absorb"
-	next "the impact of a"
-	next "hard landing"
+	page "amortiguan las"
+	next "caídas más duras"
 	dex
 
 _RapidashDexEntry::
-	text "Just loves to run."
-	next "If it sees some-"
-	next "thing faster than"
+	text "Le encanta correr."
+	next "Si ve algo más"
 
-	page "itself, it will"
-	next "give chase at top"
-	next "speed"
+	page "veloz, lo persigue"
+	next "a toda marcha"
 	dex
 
 _SlowpokeDexEntry::
-	text "Incredibly slow"
-	next "and sluggish. It"
-	next "is quite content"
+	text "Lentísimo y"
+	next "perezoso. Le gusta"
 
-	page "to loll about"
-	next "without worrying"
-	next "about the time"
+	page "holgazanear sin"
+	next "mirar la hora"
 	dex
 
 _SlowbroDexEntry::
-	text "Lives lazily by"
-	next "the sea. If the"
-	next "SHELLDER on its"
+	text "Vive vagueando"
+	next "junto al mar. Sin"
+	next "el"
 
-	page "tail comes off,"
-	next "it becomes a"
-	next "SLOWPOKE again"
+	page "SHELLDER, vuelve a"
+	next "ser SLOWPOKE"
 	dex
 
 _MagnemiteDexEntry::
-	text "It is born with"
-	next "the ability to"
-	next "defy gravity. It"
+	text "Desde que nace"
+	next "desafía la"
+	next "gravedad."
 
-	page "floats in air on"
-	next "powerful electro-"
-	next "magnetic waves"
+	page "Flota gracias a"
+	next "ondas magnéticas"
 	dex
 
 _MagnetonDexEntry::
-	text "Generates strange"
-	next "radio signals. It"
-	next "raises the tem-"
+	text "Genera extrañas"
+	next "ondas. Sube 2"
+	next "grados"
 
-	page "perature by 3.6F"
-	next "degrees within"
-	next "3,300 feet"
+	page "la temperatura en"
+	next "1 km"
 	dex
 
 _FarfetchdDexEntry::
-	text "Lives where reedy"
-	next "plants grow. They"
-	next "are rarely seen,"
+	text "Vive entre juncos."
+	next "Se ve muy poco y"
 
-	page "so it's thought"
-	next "their numbers are"
-	next "decreasing"
+	page "se cree que está"
+	next "en declive"
 	dex
 
 _DoduoDexEntry::
-	text "Its short wings"
-	next "make flying dif-"
-	next "ficult. Instead,"
+	text "Sus alas cortas no"
+	next "le dejan volar."
 
-	page "this #MON runs"
-	next "at high speed on"
-	next "developed legs"
+	page "Corre veloz con"
+	next "sus fuertes patas"
 	dex
 
 _DodrioDexEntry::
-	text "One of DODUO's 2"
-	next "heads splits to"
-	next "form a unique"
+	text "Una cabeza de"
+	next "DODUO se divide y"
+	next "surge él."
 
-	page "species. It runs"
-	next "close to 40 MPH"
-	next "in prairies"
+	page "Corre a 60 km/h"
+	next "por las praderas"
 	dex
 
 _SeelDexEntry::
-	text "Loves freezing"
-	next "cold conditions."
-	next "Relishes swimming"
+	text "Adora el frío"
+	next "helador. Disfruta"
+	next "nadando"
 
-	page "in a frigid cli-"
-	next "mate of around 14F"
-	next "degrees"
+	page "en aguas a 10"
+	next "grados bajo cero"
 	dex
 
 _DewgongDexEntry::
-	text "Its entire body is"
-	next "a snowy-white."
-	next "Unharmed by even"
+	text "Es blanco como la"
+	next "nieve. No teme al"
 
-	page "intense cold, it"
-	next "swims powerfully"
-	next "in icy waters"
+	page "frío y nada con"
+	next "brío entre hielos"
 	dex
 
 _GrimerDexEntry::
-	text "Made of hardened"
-	next "sludge. It smells"
-	next "too putrid to"
+	text "Es lodo"
+	next "endurecido."
+	next "Apesta. Ni la mala"
 
-	page "touch."
-	next "Even weeds won't"
-	next "grow in its path"
+	page "hierba crece por"
+	next "donde pasa"
 	dex
 
 _MukDexEntry::
-	text "Smells so awful,"
-	next "it can cause"
-	next "fainting. Through"
+	text "Huele tan mal que"
+	next "puede causar"
+	next "desmayos."
 
-	page "degeneration, it"
-	next "lost its sense of"
-	next "smell"
+	page "Ha perdido el"
+	next "sentido del"
+	next "olfato"
 	dex
 
 _ShellderDexEntry::
-	text "The shell can"
-	next "withstand any"
-	next "attack. However,"
+	text "Su concha resiste"
+	next "cualquier ataque,"
 
-	page "when it is open,"
-	next "the tender body"
-	next "is exposed"
+	page "pero abierta deja"
+	next "ver su carne"
+	next "tierna"
 	dex
 
 _CloysterDexEntry::
-	text "For protection, it"
-	next "uses its harder-"
-	next "than-diamonds"
+	text "Su concha es más"
+	next "dura que el"
+	next "diamante."
 
-	page "shell. It also"
-	next "shoots spikes from"
-	next "the shell"
+	page "Además, dispara"
+	next "púas desde ella"
 	dex
 
 _GastlyDexEntry::
-	text "Said to appear in"
-	next "decrepit, deserted"
-	next "buildings. It has"
+	text "Aparece en"
+	next "edificios en"
+	next "ruinas. No tiene"
 
-	page "no real shape as"
-	next "it appears to be"
-	next "made of a gas"
+	page "forma, pues parece"
+	next "hecho de gas"
 	dex
 
 _HaunterDexEntry::
-	text "By licking, it"
-	next "saps the victim's"
-	next "life. It causes"
+	text "Roba la vida al"
+	next "lamer. La víctima"
 
-	page "shaking that won't"
-	next "stop until the"
-	next "victim's demise"
+	page "tiembla sin parar"
+	next "hasta morir"
 	dex
 
 _GengarDexEntry::
-	text "A GENGAR is close"
-	next "by if you feel a"
-	next "sudden chill."
+	text "Si notas un"
+	next "escalofrío, hay un"
+	next "GENGAR"
 
-	page "It may be trying"
-	next "to lay a curse"
-	next "on you"
+	page "cerca. Quizá"
+	next "quiera maldecirte"
 	dex
 
 _OnixDexEntry::
-	text "Burrows at high"
-	next "speed in search"
-	next "of food. The"
+	text "Excava veloz"
+	next "buscando comida."
+	next "DIGLETT"
 
-	page "tunnels it leaves"
-	next "are used as homes"
-	next "by DIGLETTs"
+	page "vive en los"
+	next "túneles que deja"
 	dex
 
 _DrowzeeDexEntry::
-	text "If you sleep by"
-	next "it all the time,"
-	next "it will sometimes"
+	text "Si duermes cerca"
+	next "de él, te mostrará"
 
-	page "show you dreams"
-	next "it has eaten in"
-	next "the past"
+	page "sueños que ha"
+	next "devorado antes"
 	dex
 
 _HypnoDexEntry::
-	text "Avoid eye contact"
-	next "if you come across"
-	next "one. It will try"
+	text "No lo mires a los"
+	next "ojos. Intentará"
 
-	page "to put you to"
-	next "sleep by using"
-	next "its pendulum"
+	page "dormirte con su"
+	next "péndulo"
 	dex
 
 _KrabbyDexEntry::
-	text "Its pincers are"
-	next "superb weapons."
-	next "They sometimes"
+	text "Sus pinzas son"
+	next "armas soberbias."
+	next "Si se"
 
-	page "break off during"
-	next "battle, but they"
-	next "grow back fast"
+	page "rompen luchando,"
+	next "vuelven a crecer"
 	dex
 
 _KinglerDexEntry::
-	text "One claw grew"
-	next "massively and as"
-	next "hard as steel."
+	text "Una pinza creció"
+	next "dura como el"
+	next "acero."
 
-	page "It has 10,000-HP"
-	next "strength. However,"
-	next "it is too heavy"
+	page "Tiene enorme"
+	next "fuerza, pero pesa"
+	next "mucho"
 	dex
 
 _VoltorbDexEntry::
-	text "It is said to"
-	next "camouflage itself"
-	next "as a # BALL. It"
+	text "Se camufla como"
+	next "# BALL. Se"
+	next "autodestruye"
 
-	page "will self-destruct"
-	next "with very little"
-	next "stimulus"
+	page "al menor estímulo"
 	dex
 
 _ElectrodeDexEntry::
-	text "Stores electrical"
-	next "energy inside its"
-	next "body. Even the"
+	text "Almacena"
+	next "electricidad. El"
+	next "más leve"
 
-	page "slightest shock"
-	next "could trigger a"
-	next "huge explosion"
+	page "golpe puede"
+	next "provocar una"
+	next "explosión"
 	dex
 
 _ExeggcuteDexEntry::
-	text "The heads attract"
-	next "each other and"
-	next "spin around."
+	text "Las cabezas se"
+	next "atraen y giran."
+	next "Deben"
 
-	page "There must be 6"
-	next "heads for it to"
-	next "maintain balance"
+	page "ser 6 para guardar"
+	next "el equilibrio"
 	dex
 
 _ExeggutorDexEntry::
-	text "Its cries are very"
-	next "noisy. This is"
-	next "because each of"
+	text "Es muy ruidoso"
+	next "porque cada una de"
+	next "sus"
 
-	page "the 3 heads thinks"
-	next "about whatever it"
-	next "likes"
+	page "3 cabezas piensa"
+	next "en lo que quiere"
 	dex
 
 _CuboneDexEntry::
-	text "Wears the skull"
-	next "of its deceased"
-	next "mother. Its cries"
+	text "Lleva el cráneo de"
+	next "su madre muerta."
+	next "Sus"
 
-	page "echo inside the"
-	next "skull and come out"
-	next "as a sad melody"
+	page "llantos resuenan"
+	next "en él con"
+	next "tristeza"
 	dex
 
 _MarowakDexEntry::
-	text "Small and weak,"
-	next "this #MON is"
-	next "adept with its"
+	text "Pequeño y débil,"
+	next "domina su garrote"
+	next "de"
 
-	page "bone club. It has"
-	next "grown more vicious"
-	next "over the ages"
+	page "hueso. Se ha"
+	next "vuelto muy feroz"
 	dex
 
 _HitmonleeDexEntry::
-	text "When kicking, the"
-	next "sole of its foot"
-	next "turns as hard as"
+	text "Al patear, su"
+	next "planta se vuelve"
+	next "dura"
 
-	page "a diamond on im-"
-	next "pact and destroys"
-	next "its enemy"
+	page "como el diamante y"
+	next "destroza al rival"
 	dex
 
 _HitmonchanDexEntry::
-	text "Punches in cork-"
-	next "screw fashion. It"
-	next "can punch its way"
+	text "Da puñetazos en"
+	next "espiral. Atraviesa"
 
-	page "through a concrete"
-	next "wall in the same"
-	next "way as a drill"
+	page "un muro como si"
+	next "fuera un taladro"
 	dex
 
 _LickitungDexEntry::
-	text "Its tongue spans"
-	next "almost 7 feet and"
-	next "moves more freely"
+	text "Su lengua mide 2"
+	next "metros y la mueve"
 
-	page "than its forelegs."
-	next "Its licks can"
-	next "cause paralysis"
+	page "mejor que las"
+	next "patas. Puede"
+	next "paralizar"
 	dex
 
 _KoffingDexEntry::
-	text "In hot places, its"
-	next "internal gases"
-	next "could expand and"
+	text "Con calor, sus"
+	next "gases pueden"
+	next "hincharse"
 
-	page "explode without"
-	next "any warning. Be"
-	next "very careful!@@"
+	page "y explotar sin"
+	next "avisar. ¡Cuidado!@@"
 
 _WeezingDexEntry::
-	text "It lives and grows"
-	next "by absorbing dust,"
-	next "germs and poison"
+	text "Vive y crece"
+	next "absorbiendo polvo,"
+	next "gérmenes"
 
-	page "gases that are"
-	next "contained in toxic"
-	next "waste and garbage"
+	page "y gases de"
+	next "residuos tóxicos"
 	dex
 
 _RhyhornDexEntry::
-	text "A #MON with a"
-	next "one-track mind."
-	next "Once it charges, "
+	text "Solo tiene una"
+	next "idea en mente. Si"
 
-	page "it won't stop"
-	next "running until it"
-	next "falls asleep"
+	page "embiste, no para"
+	next "hasta dormirse"
 	dex
 
 _RhydonDexEntry::
-	text "Walks on its hind"
-	next "legs. Shows signs"
-	next "of intelligence."
+	text "Anda sobre dos"
+	next "patas y es algo"
+	next "listo."
 
-	page "Its armor-like"
-	next "hide even repels"
-	next "molten lava"
+	page "Su coraza repele"
+	next "hasta la lava"
 	dex
 
 _ChanseyDexEntry::
-	text "A gentle and kind-"
-	next "hearted #MON"
-	next "that shares its"
+	text "Es amable y de"
+	next "gran corazón."
 
-	page "nutritious eggs"
-	next "if it sees an"
-	next "injured #MON"
+	page "Comparte sus"
+	next "huevos con los"
+	next "#MON heridos"
 	dex
 
 _TangelaDexEntry::
-	text "Its identity is"
-	next "obscured by masses"
-	next "of thick, blue"
+	text "Lo ocultan marañas"
+	next "de lianas azules"
+	next "que,"
 
-	page "vines. The vines"
-	next "are said to never"
-	next "stop growing"
+	page "según se dice,"
+	next "nunca dejan de"
+	next "crecer"
 	dex
 
 _KangaskhanDexEntry::
-	text "Raises its young"
-	next "in its belly"
-	next "pouch. Won't run"
+	text "Cría en su bolsa."
+	next "No huye de ningún"
 
-	page "from any fight"
-	next "to keep its young"
-	next "protected"
+	page "combate para"
+	next "proteger a su"
+	next "cría"
 	dex
 
 _HorseaDexEntry::
-	text "If it senses any"
-	next "danger, it will"
-	next "vigorously spray"
+	text "Si nota peligro,"
+	next "lanza por la boca"
 
-	page "water or a special"
-	next "type of ink from"
-	next "its mouth"
+	page "agua o una tinta"
+	next "especial"
 	dex
 
 _SeadraDexEntry::
-	text "Touching the back"
-	next "fin causes numb-"
-	next "ness. It hooks"
+	text "Su aleta dorsal"
+	next "entumece. Se"
+	next "agarra con"
 
-	page "its tail to coral"
-	next "to stay in place"
-	next "while sleeping"
+	page "la cola a corales"
+	next "para dormir"
 	dex
 
 _GoldeenDexEntry::
-	text "When it is time"
-	next "for them to lay"
-	next "eggs, they can be"
+	text "En época de"
+	next "puesta, remontan"
+	next "en grupo"
 
-	page "seen swimming up"
-	next "rivers and falls"
-	next "in large groups"
+	page "ríos y cascadas"
 	dex
 
 _SeakingDexEntry::
-	text "It is the male's"
-	next "job to make a"
-	next "nest by carving"
+	text "El macho hace el"
+	next "nido perforando"
+	next "rocas"
 
-	page "out boulders in a"
-	next "stream using the"
-	next "horn on its head"
+	page "del río con su"
+	next "cuerno"
 	dex
 
 _StaryuDexEntry::
-	text "As long as the"
-	next "center section is"
-	next "unharmed, it can"
+	text "Si el centro queda"
+	next "intacto, se"
+	next "regenera"
 
-	page "grow back fully"
-	next "even if it is"
-	next "chopped to bits"
+	page "aunque lo hagan"
+	next "pedazos"
 	dex
 
 _StarmieDexEntry::
-	text "The center section"
-	next "is named the core."
-	next "People think it"
+	text "Su centro es el"
+	next "núcleo. Si brilla"
+	next "en"
 
-	page "is communicating"
-	next "when it glows in"
-	next "7 colors"
+	page "7 colores, quizá"
+	next "se esté"
+	next "comunicando"
 	dex
 
 _MrMimeDexEntry::
-	text "Always practices"
-	next "its pantomime act."
-	next "It makes enemies"
+	text "Siempre ensaya su"
+	next "mimo. Hace creer"
+	next "al"
 
-	page "believe something"
-	next "exists that"
-	next "really doesn't"
+	page "rival cosas que no"
+	next "existen"
 	dex
 
 _ScytherDexEntry::
-	text "Leaps out of tall"
-	next "grass and slices"
-	next "prey with its"
+	text "Salta de la hierba"
+	next "y corta con sus"
 
-	page "scythes. The move-"
-	next "ment looks like"
-	next "that of a ninja"
+	page "guadañas. Se mueve"
+	next "como un ninja"
 	dex
 
 _JynxDexEntry::
-	text "Appears to move"
-	next "to a rhythm of"
-	next "its own, as if it"
+	text "Se mueve a su"
+	next "propio ritmo, como"
+	next "si"
 
-	page "were dancing. It"
-	next "wiggles its hips"
-	next "as it walks"
+	page "bailara. Menea las"
+	next "caderas al andar"
 	dex
 
 _ElectabuzzDexEntry::
-	text "If a major power"
-	next "outage occurs, it"
-	next "is certain that"
+	text "Si hay un gran"
+	next "apagón, seguro que"
+	next "se"
 
-	page "this #MON has"
-	next "eaten electricity"
-	next "at a power plant"
+	page "ha comido la luz"
+	next "de una central"
 	dex
 
 _MagmarDexEntry::
-	text "Born in an active"
-	next "volcano. Its body"
-	next "is always cloaked"
+	text "Nació en un volcán"
+	next "activo. Envuelto"
+	next "en"
 
-	page "in flames, so it"
-	next "looks like a big"
-	next "ball of fire"
+	page "llamas, parece una"
+	next "bola de fuego"
 	dex
 
 _PinsirDexEntry::
-	text "Grips its prey in"
-	next "its pincers and"
-	next "squeezes hard! It"
+	text "¡Aprieta a su"
+	next "presa con las"
+	next "pinzas! Con"
 
-	page "can't move if it's"
-	next "cold, so it lives"
-	next "in warm places"
+	page "frío no se mueve;"
+	next "vive en el calor"
 	dex
 
 _TaurosDexEntry::
-	text "A rowdy #MON"
-	next "with a lot of"
-	next "stamina. Once"
+	text "Bruto y con mucho"
+	next "aguante. Si echa a"
 
-	page "running, it won't"
-	next "stop until it hits"
-	next "something"
+	page "correr, no para"
+	next "hasta chocar"
 	dex
 
 _MagikarpDexEntry::
-	text "Famous for being"
-	next "very unreliable."
-	next "It can be found"
+	text "Famoso por no"
+	next "servir de nada."
+	next "Nada en"
 
-	page "swimming in seas,"
-	next "lakes, rivers and"
-	next "shallow puddles"
+	page "mares, ríos y"
+	next "hasta en charcos"
 	dex
 
 _GyaradosDexEntry::
-	text "Brutally vicious"
-	next "and enormously"
-	next "destructive."
+	text "Muy brutal y"
+	next "destructivo. Se"
+	next "dice que"
 
-	page "Known for totally"
-	next "destroying cities"
-	next "in ancient times"
+	page "antaño arrasaba"
+	next "ciudades enteras"
 	dex
 
 _LaprasDexEntry::
-	text "A gentle soul that"
-	next "can read the minds"
-	next "of people. It can"
+	text "Alma noble que lee"
+	next "la mente. Puede"
 
-	page "ferry people"
-	next "across the sea on"
-	next "its back"
+	page "cruzar el mar con"
+	next "gente en el lomo"
 	dex
 
 _DittoDexEntry::
-	text "When it spots an"
-	next "enemy, its body"
-	next "transfigures into"
+	text "Al ver a un rival,"
+	next "se transforma en"
+	next "una"
 
-	page "an almost perfect"
-	next "copy of its oppo-"
-	next "nent"
+	page "copia casi"
+	next "perfecta de él"
 	dex
 
 _EeveeDexEntry::
-	text "Its genetic code"
-	next "is unstable, so it"
-	next "could evolve in"
+	text "Su código genético"
+	next "es inestable y"
+	next "puede"
 
-	page "a variety of ways."
-	next "There are only a"
-	next "few alive"
+	page "evolucionar de"
+	next "varias formas. Es"
+	next "raro"
 	dex
 
 _VaporeonDexEntry::
-	text "Its cell structure"
-	next "is similar to"
-	next "water molecules."
+	text "Sus células se"
+	next "parecen al agua."
+	next "En ella"
 
-	page "It will melt away"
-	next "and become invis-"
-	next "ible in water"
+	page "se funde y se"
+	next "vuelve invisible"
 	dex
 
 _JolteonDexEntry::
-	text "A sensitive #-"
-	next "MON that easily"
-	next "becomes sad or"
+	text "Se entristece o"
+	next "enfada con"
+	next "facilidad."
 
-	page "angry. Every time"
-	next "its mood changes,"
-	next "it charges power"
+	page "Cada cambio de"
+	next "humor lo carga"
 	dex
 
 _FlareonDexEntry::
-	text "It has a flame"
-	next "chamber inside its"
-	next "body. It inhales,"
+	text "Tiene una cámara"
+	next "de fuego. Aspira y"
 
-	page "then blows out"
-	next "fire that is over"
-	next "3,000F degrees"
+	page "escupe llamas de"
+	next "más de 1600"
+	next "grados"
 	dex
 
 _PorygonDexEntry::
-	text "The only #MON"
-	next "people anticipate"
-	next "can fly into"
+	text "Se espera que sea"
+	next "el único #MON"
+	next "capaz"
 
-	page "space. None has"
-	next "managed the feat"
-	next "yet, however"
+	page "de volar al"
+	next "espacio. Aún no lo"
+	next "logra"
 	dex
 
 _OmanyteDexEntry::
-	text "An ancient #MON"
-	next "that was recovered"
-	next "from a fossil. It"
+	text "#MON antiguo"
+	next "recuperado de un"
+	next "fósil."
 
-	page "swims by cleverly"
-	next "twisting its 10"
-	next "tentacles about"
+	page "Nada moviendo sus"
+	next "10 tentáculos"
 	dex
 
 _OmastarDexEntry::
-	text "Sharp beaks ring"
-	next "its mouth. Its"
-	next "shell was too big"
+	text "Tiene picos"
+	next "afilados. Su"
+	next "concha creció"
 
-	page "for it to move"
-	next "freely, so it"
-	next "became extinct"
+	page "tanto que no podía"
+	next "moverse y se"
+	next "extinguió"
 	dex
 
 _KabutoDexEntry::
-	text "A #MON that was"
-	next "recovered from a"
-	next "fossil. It uses"
+	text "Recuperado de un"
+	next "fósil. Escondido"
+	next "en el"
 
-	page "the eyes on its"
-	next "back while hiding"
-	next "on the sea floor"
+	page "fondo, mira con"
+	next "los ojos del lomo"
 	dex
 
 _KabutopsDexEntry::
-	text "A slim and fast"
-	next "swimmer. It slices"
-	next "its prey with its"
+	text "Nadador ágil."
+	next "Corta presas con"
+	next "sus"
 
-	page "sharp sickles and"
-	next "drinks the body"
-	next "fluids"
+	page "hoces y bebe sus"
+	next "fluidos"
 	dex
 
 _AerodactylDexEntry::
-	text "A savage #MON"
-	next "that died out in"
-	next "ancient times. It"
+	text "Fiero #MON"
+	next "extinto. Lo"
+	next "resucitaron"
 
-	page "was resurrected"
-	next "using DNA taken"
-	next "from amber"
+	page "usando ADN hallado"
+	next "en ámbar"
 	dex
 
 _SnorlaxDexEntry::
-	text "Will eat anything,"
-	next "even if the food"
-	next "happens to be a"
+	text "Come de todo,"
+	next "aunque esté algo"
+	next "mohoso."
 
-	page "little moldy. It"
-	next "never gets an"
-	next "upset stomach"
+	page "Nunca le sienta"
+	next "mal"
 	dex
 
 _ArticunoDexEntry::
-	text "A legendary bird"
-	next "#MON. It"
-	next "freezes water"
+	text "Ave legendaria."
+	next "Congela el agua"
+	next "del"
 
-	page "that is contained"
-	next "in winter air and"
-	next "makes it snow"
+	page "aire invernal y"
+	next "hace que nieve"
 	dex
 
 _ZapdosDexEntry::
-	text "This legendary"
-	next "bird #MON is"
-	next "said to appear"
+	text "Se dice que esta"
+	next "ave legendaria"
+	next "aparece"
 
-	page "when the sky turns"
-	next "dark and lightning"
-	next "showers down"
+	page "cuando el cielo se"
+	next "llena de rayos"
 	dex
 
 _MoltresDexEntry::
-	text "A legendary bird"
-	next "#MON. As it"
-	next "flaps its flaming"
+	text "Ave legendaria. Al"
+	next "batir sus alas en"
 
-	page "wings, even the"
-	next "night sky will"
-	next "turn red"
+	page "llamas, tiñe de"
+	next "rojo la noche"
 	dex
 
 _DratiniDexEntry::
-	text "The existence of"
-	next "this mythical"
-	next "#MON was only"
+	text "Hace poco un"
+	next "pescador atrapó"
+	next "uno y"
 
-	page "recently confirmed"
-	next "by a fisherman"
-	next "who caught one"
+	page "confirmó que este"
+	next "mito existe"
 	dex
 
 _DragonairDexEntry::
-	text "According to a"
-	next "witness, its body"
-	next "was surrounded by"
+	text "Según un testigo,"
+	next "lo rodeaba un aura"
 
-	page "a strange aura"
-	next "that gave it a"
-	next "mystical look"
+	page "extraña que le"
+	next "daba aire místico"
 	dex
 
 _DragoniteDexEntry::
-	text "It is said that"
-	next "this #MON lives"
-	next "somewhere in the"
+	text "Se dice que vive"
+	next "en el mar y que"
 
-	page "sea and that it"
-	next "flies. However, it"
-	next "is only a rumor"
+	page "vuela, pero es"
+	next "solo un rumor"
 	dex
 
 _MewtwoDexEntry::
-	text "Its DNA is almost"
-	next "the same as MEW's."
-	next "However, its size"
+	text "Su ADN es casi"
+	next "igual al de MEW,"
+	next "pero su"
 
-	page "and disposition"
-	next "are vastly dif-"
-	next "ferent"
+	page "tamaño y carácter"
+	next "son muy distintos"
 	dex
 
 _MewDexEntry::
-	text "When viewed"
-	next "through a micro-"
-	next "scope, this"
+	text "Visto al"
+	next "microscopio,"
 
-	page "#MON's short,"
-	next "fine, delicate"
-	next "hair can be seen"
+	page "se aprecia su pelo"
+	next "corto, fino y"
+	next "suave"
 	dex

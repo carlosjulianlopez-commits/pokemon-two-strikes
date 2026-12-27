@@ -1,97 +1,102 @@
 _DaycareGentlemanIntroText::
-	text "I run a DAYCARE."
-	line "Would you like me"
-	cont "to raise one of"
-	cont "your #MON?"
+	text "Esta GUARDERÍA es"
+	line "mía. ¿Quieres que"
+	cont "cuide de alguno"
+	cont "de tus #MON?"
 	done
 
 _DaycareGentlemanWhichMonText::
-	text "Which #MON"
-	line "should I raise?"
+	text "¿Qué #MON"
+	line "quieres que"
+	cont "cuide?"
 	prompt
 
 _DaycareGentlemanWillLookAfterMonText::
-	text "Fine, I'll look"
-	line "after @"
+	text "Muy bien, cuidaré"
+	line "de @"
 	text_ram wNameBuffer
 	text_start
-	cont "for a while."
+	cont "un rato."
 	prompt
 
 _DaycareGentlemanComeSeeMeInAWhileText::
-	text "Come see me in"
-	line "a while."
+	text "Vuelve dentro"
+	line "de un rato."
 	done
 
 _DaycareGentlemanMonHasGrownText::
-	text "Your @"
+	text "¡Tu @"
 	text_ram wNameBuffer
 	text_start
-	line "has grown a lot!"
+	line "ha crecido mucho!"
 
-	para "By level, it's"
-	line "grown by @"
+	para "¡Su nivel ha"
+	line "subido @"
 	text_decimal wDayCareNumLevelsGrown, 1, 3
 	text "!"
 
-	para "Aren't I great?"
+	para "¿No soy genial?"
 	prompt
 
 _DaycareGentlemanOweMoneyText::
-	text "You owe me ¥@"
+	text "Me debes @"
 	text_bcd wDayCareTotalCost, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text_start
-	line "for the return"
-	cont "of this #MON."
+	text "¥"
+	line "por este"
+	cont "#MON."
 	done
 
 _DaycareGentlemanGotMonBackText::
-	text "<PLAYER> got"
-	line "@"
+	text "¡<PLAYER>"
+	line "recuperó un"
+	cont "@"
 	text_ram wDayCareMonName
-	text " back!"
+	text "!"
 	done
 
 _DaycareGentlemanMonNeedsMoreTimeText::
-	text "Back already?"
-	line "Your @"
+	text "¿Ya de vuelta?"
+	line "Tu @"
 	text_ram wNameBuffer
 	text_start
-	cont "needs some more"
-	cont "time with me."
+	cont "aún necesita de"
+	cont "mis cuidados."
 	prompt
 
 _DaycareGentlemanAllRightThenText::
-	text "All right then,"
+	text "¡Muy bien!"
 	line "@"
 	text_end
 
 _DaycareGentlemanComeAgainText::
-	text "Come again."
+	text "Vuelve cuando"
+	line "quieras."
 	done
 
 _DaycareGentlemanNoRoomForMonText::
-	text "You have no room"
-	line "for this #MON!"
+	text "¡No tienes sitio"
+	line "para este"
+	cont "#MON!"
 	done
 
 _DaycareGentlemanOnlyHaveOneMonText::
-	text "You only have one"
-	line "#MON with you."
+	text "Sólo tienes un"
+	line "#MON contigo."
 	done
 
 _DaycareGentlemanCantAcceptMonWithHMText::
-	text "I can't accept a"
-	line "#MON that"
-	cont "knows an HM move."
+	text "No puedo aceptar"
+	line "a un #MON"
+	cont "que conozca un"
+	cont "movimiento MO."
 	done
 
 _DaycareGentlemanHeresYourMonText::
-	text "Thank you! Here's"
-	line "your #MON!"
+	text "¡Gracias! ¡Aquí"
+	line "está tu #MON!"
 	prompt
 
 _DaycareGentlemanNotEnoughMoneyText::
-	text "Hey, you don't"
-	line "have enough ¥!"
+	text "¡Oye, no tienes"
+	line "bastante dinero!"
 	done

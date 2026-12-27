@@ -240,10 +240,10 @@ PlayerPCToss:
 	jp .loop
 
 PlayersPCMenuEntries:
-	db   "WITHDRAW ITEM"
-	next "DEPOSIT ITEM"
-	next "TOSS ITEM"
-	next "LOG OFF@"
+	db   "SACAR OBJETO"
+	next "DEJAR OBJETO"
+	next "TIRAR OBJETO"
+	next "DESCONEXIÓN@"
 
 TurnedOnPC2Text:
 	text_far _TurnedOnPC2Text

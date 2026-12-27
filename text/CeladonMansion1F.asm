@@ -1,68 +1,70 @@
 _CeladonMansion1FMeowthText::
-	text "MEOWTH: Meow!@"
+	text "MEOWTH: ¡Meow!@"
 	text_end
 
 _CeladonMansion1FClefairyText::
-	text "CLEFAIRY: Pi"
-	line "pippippi!@"
+	text "CLEFAIRY: ¡Iry!"
+	line "¡Cleclecle!@"
 	text_end
 
 _CeladonMansion1FNidoranFText::
-	text "NIDORAN: Kya"
-	line "kyaoo!@"
+	text "NIDORAN: ¡Nidor!"
+	line "¡Nidoorr!@"
 	text_end
 
 _CeladonMansion1FManagersSuiteSignText::
-	text "CELADON MANSION"
-	line "Manager's Suite"
+	text "MANSIÓN AZULONA"
+	line "Suite"
+	cont "Presidencial"
 	done
 
 _CeladonMansion1Text2::
-	text "My dear #MON"
-	line "keep me company."
+	text "¡Mis queridos"
+	line "#MON me"
+	cont "acompañan!"
 
-	para "MEOWTH even brings"
-	line "money home!"
+	para "¡Y MEOWTH hasta"
+	line "trae dinero"
+	cont "a casa!"
 	done
 
 _CeladonMansion1Text6::
-	text "Oh, you have an"
-	line "adorable PIKACHU"
-	cont "with you.@"
+	text "Vaya, llevas"
+	line "contigo un"
+	cont "PIKACHU monísimo.@"
 	text_end
 
 _CeladonMansion1Text7::
-	text "It seems like it"
-	line "hasn't been tamed"
-	cont "at all."
+	text "Parece que no está"
+	line "nada domesticado."
 	done
 
 _CeladonMansion1Text8::
-	text "Why don't you"
-	line "take more care"
-	cont "with PIKACHU?"
+	text "¿Por qué no cuidas"
+	line "mejor a PIKACHU?"
 	done
 
 _CeladonMansion1Text9::
-	text "You must be happy"
-	line "to have a #MON"
-	cont "that cute."
+	text "Debes de estar"
+	line "feliz con un"
+	cont "#MON tan"
+	cont "bonito."
 	done
 
 _CeladonMansion1Text10::
-	text "Your PIKACHU seems"
-	line "tamed."
+	text "Tu PIKACHU parece"
+	line "domesticado."
 	done
 
 _CeladonMansion1Text11::
-	text "Your PIKACHU looks"
-	line "happy with you."
+	text "Tu PIKACHU parece"
+	line "feliz contigo."
 	done
 
 _CeladonMansion1Text12::
-	text "You look like a"
-	line "fantastic duo."
+	text "Hacéis una pareja"
+	line "fantástica."
 
-	para "You're making me"
-	line "jealous!"
+	para "¡Qué envidia me"
+	line "dais!"
 	done

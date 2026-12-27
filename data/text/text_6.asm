@@ -1,10 +1,10 @@
 TeachingHMsText::
-	text "Once a #MON"
-	line "learns an HM, the"
-	cont "technique can't"
-	cont "be replaced."
+	text "Si un #MON"
+	line "aprende una MO,"
+	cont "no podrá olvidar"
+	cont "esa técnica."
 
-	para "Better think care-"
-	line "fully before you"
-	cont "teach HM moves."
+	para "Piénsalo bien"
+	line "antes de enseñar"
+	cont "una MO."
 	done
