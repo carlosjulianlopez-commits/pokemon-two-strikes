@@ -1,29 +1,46 @@
-# Pokémon Yellow [![Build Status][ci-badge]][ci]
+# Pokémon: Two Strikes
 
-This is a disassembly of Pokémon Yellow.
+Hackrom en castellano sobre Pokémon Amarillo (USA), en desarrollo.
 
-It builds the following ROMs:
+Eres el científico que ayudó a Giovanni a crear a Mewtwo, y recorres Kanto
+para arreglarlo mientras Rojo vive su propia aventura. La trama completa está
+en [two-strikes/trama.md](two-strikes/trama.md) (contiene destripes).
 
-- Pokemon Yellow (UE) [C][!].gbc  `sha1: cc7d03262ebfaf2f06772c1a480c7d9d5f4a38e1`
-- YELLMONS.GB (debug build) `sha1: d44e96eddfbdad633cbe4e6e64915e9e198974b0`
-- Dmgapse0.h08.patch `sha1: f3346a5559d52c296b8feab0cdbbfb0e250ac161`
+## Estado
 
-To set up the repository, see [**INSTALL.md**](INSTALL.md).
+Hecho:
 
+- Juego traducido al castellano.
+- 27 Pokémon de Johto, con sprites de Oro (frente y espalda) en los 178.
+- Tipos Siniestro y Acero.
+- Encuentros de prueba en orden en la Ruta 1.
 
-## See also
+Pendiente: la historia nueva (todavía no está en el juego).
 
-- [**Wiki**][wiki] (includes [tutorials][tutorials])
-- [**Symbols**][symbols]
-- [**Tools**][tools]
+## Jugar
 
-You can find us on [Discord (pret, #pokered)](https://discord.gg/d5dubZ3).
+Este repositorio no incluye ninguna ROM. Necesitas tu propia copia de
+Pokémon Amarillo (USA), SHA-1 `cc7d03262ebfaf2f06772c1a480c7d9d5f4a38e1`.
 
-For other pret projects, see [pret.github.io](https://pret.github.io/).
+1. Aplica `two-strikes/parches/amarillo-johto.bps` sobre esa ROM.
+2. Para la partida de pruebas, copia `two-strikes/guardado/amarillo-johto.sav`
+   junto a la ROM, con el mismo nombre.
 
-[wiki]: https://github.com/pret/pokeyellow/wiki
-[tutorials]: https://github.com/pret/pokeyellow/wiki/Tutorials
-[symbols]: https://github.com/pret/pokeyellow/tree/symbols
-[tools]: https://github.com/pret/gb-asm-tools
-[ci]: https://github.com/pret/pokeyellow/actions
-[ci-badge]: https://github.com/pret/pokeyellow/actions/workflows/main.yml/badge.svg
+`amarillo-es.bps` es la versión anterior, solo traducida.
+
+## Compilar
+
+Con RGBDS 1.0.5 (ver [INSTALL.md](INSTALL.md)):
+
+```
+make pokeyellow.gbc
+```
+
+## Créditos
+
+Basado en [pret/pokeyellow](https://github.com/pret/pokeyellow); su README
+original está en [README-pret.md](README-pret.md).
+
+Proyecto de aficionados sin ánimo de lucro, no afiliado a Nintendo,
+Game Freak ni The Pokémon Company, propietarios de Pokémon y de sus gráficos
+y textos.
