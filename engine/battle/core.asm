@@ -6239,6 +6239,7 @@ LoadEnemyMonData:
 	ld [wEnemyMonStatus], a
 	jr .copyTypes
 .copyTypes
+	farcall TwoStrikesBoostEevee
 	ld hl, wMonHTypes
 	ld de, wEnemyMonType
 	ld a, [hli]            ; copy type 1

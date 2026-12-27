@@ -1,25 +1,21 @@
 _PewterCityCooltrainerFText::
-	text "¡Dicen que los"
-	line "CLEFAIRY vinieron"
-	cont "de la luna!"
+	text "¡Ayer el GIMNASIO"
+	line "tembló entero!"
 
-	para "¡Aparecieron tras"
-	line "la caída de la"
-	cont "PIEDRA LUNAR en"
-	cont "el MT. MOON!"
+	para "Un crío, un"
+	line "PIKACHU y"
+	cont "muchísimo polvo."
 	done
 
 _PewterCityCooltrainerMText::
-	text "¡No hay muchos"
-	line "entrenadores"
-	cont "de #MON"
-	cont "por aquí!"
+	text "En PLATEADA el"
+	line "suelo es pura"
+	cont "roca."
 
-	para "¡Todos parecen"
-	line "CAMPISTAS, salvo"
-	cont "BROCK, del"
-	cont "GIMNASIO de la"
-	cont "CIUDAD PLATEADA!"
+	para "Por eso nadie"
+	line "planta nada y"
+	cont "todos pican"
+	cont "piedra."
 	done
 
 _PewterCitySuperNerd1DidYouCheckOutMuseumText::
@@ -67,16 +63,18 @@ _PewterCitySuperNerd2ImSprayingRepelText::
 
 _PewterCityYoungsterYoureATrainerFollowMeText::
 	text "¿Eres entrenador?"
-	line "¡BROCK está"
-	cont "buscando a nuevos"
-	cont "adversarios!"
-	cont "¡Sígueme!"
+
+	para "¡BROCK está picado"
+	line "desde ayer!"
+
+	para "¡Ven, que te"
+	line "llevo!"
 	done
 
 _PewterCityYoungsterGoTakeOnBrockText::
-	text "¡Si eres valiente"
-	line "pelearás contra"
-	cont "BROCK!"
+	text "¡Suerte! ¡Luego me"
+	line "cuentas cuánto"
+	cont "aguantaste!"
 	done
 
 _PewterCityTrainerTipsText::
@@ -89,16 +87,15 @@ _PewterCityTrainerTipsText::
 	done
 
 _PewterCityPoliceNoticeSignText::
-	text "¡AVISO!"
+	text "AVISO DEL MUSEO"
 
-	para "¡Unos ladrones"
-	line "robaron fósiles"
-	cont "de #MON del"
-	cont "MT. MOON!"
-	cont "¡Avisad a la"
-	cont "POLICÍA de CIUDAD"
-	cont "PLATEADA si"
-	cont "sabéis algo!"
+	para "Las piezas"
+	line "prestadas durante"
+	cont "la guerra deben"
+	cont "devolverse."
+
+	para "Ya van tres"
+	line "cartas."
 	done
 
 _PewterCityMuseumSignText::

@@ -6,27 +6,34 @@ Eres el científico que ayudó a Giovanni a crear a Mewtwo, y recorres Kanto
 para arreglarlo mientras Rojo vive su propia aventura. La trama completa está
 en [two-strikes/trama.md](two-strikes/trama.md) (contiene destripes).
 
-## Estado: v0.2, primera demo jugable
+## Estado: v0.3, demo hasta el Monte Moon
 
-- Arranque propio en **Guyana**: cabaña, selva con palmeras y barca a Carmín.
-- **Ciudad Carmín** reescrita entera, muelle con la camioneta, el depósito y
-  combate contra dos reclutas del Team Rocket.
-- **Ruta 6** y **Ruta 11** con sus entrenadores, y la **Cueva Diglett**, donde
-  acaba la demo.
-- Protagonista con sprites propios. Empiezas con Psyduck; Scyther te espera.
-- Sin cambio gratuito de Pokémon entre rival y rival.
+- Pantalla de título propia.
+- **Guyana**, **Ciudad Carmín**, **Ruta 6**, **Ruta 11** y **Cueva Diglett**.
+- **Ruta 2**, **Bosque Verde** y **Ciudad Plateada**: primera medalla y primer
+  combate contra Azul.
+- **Ruta 3** y entrada del **Monte Moon**, donde acaba la demo.
+- Una rareza entre los Pokémon salvajes de cada ruta.
+- Protagonista con sprites propios. Difícil, sin cambio gratuito de Pokémon.
 - Juego en castellano, con los 27 Pokémon de Johto.
 
-Hay secretos. No están apuntados en ningún sitio.
+Hay secretos.
 
 ## Jugar
 
 Este repositorio no incluye ninguna ROM. Necesitas tu propia copia de
 Pokémon Amarillo (USA), SHA-1 `cc7d03262ebfaf2f06772c1a480c7d9d5f4a38e1`.
 
-1. Aplica `two-strikes/parches/two-strikes-v0.2.bps` sobre esa ROM.
-2. Empieza una **partida nueva**. Los guardados de versiones anteriores no
+1. Pon en una misma carpeta tu ROM, `two-strikes/aplicar-v0.3.py` y
+   `two-strikes/parches/two-strikes-v0.3.bps`.
+2. Ejecuta `python3 aplicar-v0.3.py`.
+3. Empieza una **partida nueva**. Los guardados de versiones anteriores no
    sirven.
+
+Cómo instalarlo en un iPhone y el recorrido completo:
+[two-strikes/guia-v0.3.md](two-strikes/guia-v0.3.md) (contiene destripes).
+
+![Capturas](two-strikes/capturas/v0.3.png)
 
 Los parches `amarillo-es.bps` (solo traducción) y `amarillo-johto.bps`, con su
 partida de pruebas en `two-strikes/guardado/`, se conservan como versiones

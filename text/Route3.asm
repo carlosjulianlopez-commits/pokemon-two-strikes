@@ -1,16 +1,17 @@
 _Route3Text1::
-	text "¡Uff!... Mejor"
-	line "que descanse."
-	cont "(Gemido)..."
+	text "¡Uf! He recorrido"
+	line "la ruta dos veces"
+	cont "buscando a un"
+	cont "chico con gorra."
 
-	para "¡Ese túnel a"
-	line "CELESTE es"
-	cont "agotador!"
+	para "Me debe la"
+	line "revancha."
 	done
 
 _Route3Youngster1BattleText::
-	text "¡Nos vimos en"
-	line "el BOSQUE VERDE!"
+	text "¡Nos vimos en el"
+	line "BOSQUE! ¿O era"
+	cont "otro?"
 	done
 
 _Route3Youngster1EndBattleText::
@@ -46,13 +47,13 @@ _Route3Youngster2AfterBattleText::
 	done
 
 _Route3CooltrainerF1BattleText::
-	text "Estabas mirándome"
-	line "¿verdad?"
+	text "¿Me estabas"
+	line "mirando? ¡Pues a"
+	cont "combatir!"
 	done
 
 _Route3CooltrainerF1EndBattleText::
-	text "¡Eres"
-	line "muy malo!"
+	text "¡Jo!"
 	prompt
 
 _Route3CooltrainerF1AfterBattleText::
@@ -62,22 +63,22 @@ _Route3CooltrainerF1AfterBattleText::
 	done
 
 _Route3Youngster3BattleText::
-	text "¿Eres entrenador?"
-	line "¡Pues luchemos!"
+	text "¡El PROF.OAK"
+	line "necesita datos!"
+	cont "¡Vas a ser uno!"
 	done
 
 _Route3Youngster3EndBattleText::
-	text "¡Con #MON"
-	line "nuevos habría"
-	cont "ganado!"
+	text "¡Dato perdido!"
 	prompt
 
 _Route3Youngster3AfterBattleText::
-	text "¡Si una CAJA de"
-	line "#MON del PC"
-	cont "está llena,"
-	cont "cambia a otra"
-	cont "CAJA!"
+	text "Dice que la"
+	line "ciencia no"
+	cont "espera."
+
+	para "Él la espera"
+	line "sentado."
 	done
 
 _Route3CooltrainerF2BattleText::

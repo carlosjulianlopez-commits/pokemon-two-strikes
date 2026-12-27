@@ -1,21 +1,17 @@
 _ViridianForestNorthGateSuperNerdText::
-	text "Muchos #MON"
-	line "sólo viven en"
-	cont "bosques y cuevas."
+	text "Los bichos duermen"
+	line "de día."
 
-	para "¡Tienes que mirar"
-	line "por todas partes"
-	cont "para conseguirlos"
-	cont "todos!"
+	para "Los chicos con"
+	line "gorra, nunca."
 	done
 
 _ViridianForestNorthGateGrampsText::
-	text "¿Has visto los"
-	line "arbustos que hay"
-	cont "junto al camino?"
+	text "En la guerra este"
+	line "bosque servía de"
+	cont "escondite."
 
-	para "Puedes cortarlos"
-	line "con un movimiento"
-	cont "especial de los"
-	cont "#MON."
+	para "Ahora se cazan"
+	line "bichos. Mucho"
+	cont "mejor."
 	done

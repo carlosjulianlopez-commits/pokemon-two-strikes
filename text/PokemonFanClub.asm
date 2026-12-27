@@ -11,12 +11,12 @@ _PokemonFanClubClefairyFanBetterText::
 	done
 
 _PokemonFanClubClefairyFanText::
-	text "Mi CLEFAIRY"
-	line "bailaba cuando se"
-	cont "iba la luz."
+	text "¡Mi CLEFAIRY"
+	line "bailó a oscuras"
+	cont "las tres noches!"
 
-	para "Este apagón no"
-	line "bailó."
+	para "¡Y yo sin poder"
+	line "verla!"
 	done
 
 _PokemonFanClubSeelFanNormalText::
@@ -35,12 +35,14 @@ _PokemonFanClubSeelFanBetterText::
 	done
 
 _PokemonFanClubSeelFanText::
-	text "SEEL ladra hacia"
-	line "el muelle a las"
-	cont "tres."
+	text "¡Mi SEEL no pega"
+	line "ojo desde el"
+	cont "apagón!"
 
-	para "Siempre a las"
-	line "tres."
+	para "Ladra toda la"
+	line "noche y los"
+	cont "vecinos ya me"
+	cont "miran mal."
 	done
 
 _PokemonFanClubClefairyText::
@@ -52,14 +54,13 @@ _PokemonFanClubSeelText::
 	text_end
 
 _PokemonFanClubChairmanIntroText::
-	text "PRESIDENTE: Yo"
-	line "coleccionaba fotos"
-	cont "de #MON"
-	cont "felices."
+	text "PRESIDENTE: ¡Este"
+	line "es el CLUB de"
+	cont "FANS de #MON!"
 
-	para "En la guerra"
-	line "descubrí cuántas"
-	cont "eran las últimas."
+	para "Tengo más fotos"
+	line "que sitio en la"
+	cont "pared."
 	done
 
 _PokemonFanClubChairmanStoryText::
@@ -172,9 +173,10 @@ FanClubChairPrintText4::
 
 _PokemonFanClubReceptionistText::
 	text "El PRESIDENTE"
-	line "habla mucho desde"
-	cont "el apagón."
+	line "lleva tres días"
+	cont "hablando de su"
+	cont "RAPIDASH."
 
-	para "Creo que no quiere"
-	line "irse a casa."
+	para "¡Sálvese quien"
+	line "pueda!"
 	done

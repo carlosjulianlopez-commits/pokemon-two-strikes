@@ -8,7 +8,7 @@ Route7WildMons:
 	db 24, PIDGEOTTO
 	db 26, ABRA
 	db 19, JIGGLYPUFF
-	db 24, JIGGLYPUFF
+	db 22, HOUNDOUR ; rareza
 	db 24, JIGGLYPUFF
 	end_grass_wildmons
 

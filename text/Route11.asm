@@ -1,54 +1,58 @@
 _Route11Gambler1BattleText::
-	text "Nadie entra en la"
-	line "cueva sin apostar"
-	cont "algo."
+	text "¡Me juego la cena"
+	line "a que te gano!"
+	cont "¿Va?"
 	done
 
 _Route11Gambler1EndBattleText::
-	text "Cobra y calla."
+	text "¡Adiós, cena!"
 	prompt
 
 _Route11Gambler1AfterBattleText::
-	text "Ahí dentro hay un"
-	line "tipo que dice"
-	cont "dónde acaba todo."
+	text "¡En esa cueva hay"
+	line "tantos DIGLETT"
+	cont "que no sabes"
+	cont "dónde pisar!"
 	done
 
 _Route11Gambler2BattleText::
-	text "Te he visto antes."
-	line "En una foto con un"
-	cont "hombre de traje."
+	text "¡Me suena tu cara!"
+	line "¿Tú no salías en"
+	cont "el periódico?"
 	done
 
 _Route11Gambler2EndBattleText::
-	text "Me habré"
-	line "confundido."
+	text "Pues no caigo..."
 	prompt
 
 _Route11Gambler2AfterBattleText::
-	text "La foto estaba en"
-	line "el periódico."
-	cont "Página de"
-	cont "desaparecidos."
+	text "Ya me acordaré."
+
+	para "¡Tengo memoria de"
+	line "SLOWPOKE!"
 	done
 
 _Route11Youngster1BattleText::
-	text "¡Mis padres no me"
-	line "dejan salir sin"
-	cont "luz! Por eso"
-	cont "salgo."
+	text "¡Sin farolas no me"
+	line "dejan salir de"
+	cont "noche!"
+
+	para "¡Así que de día"
+	line "lucho el doble!"
 	done
 
 _Route11Youngster1EndBattleText::
-	text "¡Jo! Ya lo sé..."
+	text "¡Jo! ¡No es"
+	line "justo!"
 	prompt
 
 _Route11Youngster1AfterBattleText::
-	text "Un chico de PUEBLO"
-	line "PALETA va a llegar"
-	cont "lejos."
+	text "¡El PROF.OAK"
+	line "busca chavales"
+	cont "para llenar la"
+	cont "#DEX!"
 
-	para "Lo dice mi radio."
+	para "¡Yo me apunto!"
 	done
 
 _Route11SuperNerd1BattleText::

@@ -1,13 +1,9 @@
 _PewterPokecenterGentlemanText::
-	text "¿¡Qué!?"
+	text "¿El TEAM ROCKET en"
+	line "el MONTE MOON?"
 
-	para "¿Que el TEAM"
-	line "ROCKET está en el"
-	cont "MT. MOON?"
-	cont "¡Estoy hablando"
-	cont "por teléfono!"
-
-	para "¡Maldita sea!"
+	para "Buscan fósiles. ¡A"
+	line "saber para qué!"
 	done
 
 _PewterPokecenterText3::

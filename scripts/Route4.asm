@@ -1,5 +1,6 @@
 Route4_Script:
 	call EnableAutoTextBoxDrawing
+	call Route4DemoEndCheck
 	ld hl, Route4TrainerHeaders
 	ld de, Route4_ScriptPointers
 	ld a, [wRoute4CurScript]
@@ -18,6 +19,7 @@ Route4_TextPointers:
 	dw_const Route4CooltrainerF1Text, TEXT_ROUTE4_COOLTRAINER_F1
 	dw_const Route4CooltrainerF2Text, TEXT_ROUTE4_COOLTRAINER_F2
 	dw_const PickUpItemText,          TEXT_ROUTE4_TM_WHIRLWIND
+	dw_const Route4DemoGuyText,       TEXT_ROUTE4_DEMO_GUY
 	dw_const PokeCenterSignText,      TEXT_ROUTE4_POKECENTER_SIGN
 	dw_const Route4MtMoonSignText,    TEXT_ROUTE4_MT_MOON_SIGN
 	dw_const Route4SignText,          TEXT_ROUTE4_SIGN
@@ -56,4 +58,50 @@ Route4MtMoonSignText:
 
 Route4SignText:
 	text_far _Route4SignText
+	text_end
+
+Route4DemoEndCheck:
+	CheckEvent EVENT_TS_DEMO_SEEN
+	ret nz
+	ld a, [wYCoord]
+	cp 7
+	ret nz
+	ld a, [wXCoord]
+	cp 18
+	ret nz
+	SetEvent EVENT_TS_DEMO_SEEN
+	ld a, TEXT_ROUTE4_DEMO_GUY
+	ldh [hTextID], a
+	jp DisplayTextID
+
+Route4DemoGuyText:
+	text_asm
+	CheckEvent EVENT_TS_DEMO_END_2
+	jr nz, .secret
+	CheckEvent EVENT_TS_DEMO_END
+	jr nz, .again
+	SetEvent EVENT_TS_DEMO_END
+	ld hl, .Stop
+	jr .print
+.again
+	SetEvent EVENT_TS_DEMO_END_2
+	ld hl, .Again
+	jr .print
+.secret
+	ResetEvent EVENT_TS_DEMO_END_2
+	ld hl, .Secret
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.Stop:
+	text_far _TSDemoStopText
+	text_end
+
+.Again:
+	text_far _TSDemoAgainText
+	text_end
+
+.Secret:
+	text_far _TSDemoSecretText
 	text_end

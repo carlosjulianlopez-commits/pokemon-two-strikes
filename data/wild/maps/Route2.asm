@@ -1,15 +1,15 @@
 Route2WildMons:
 	def_grass_wildmons 25 ; encounter rate
-	db  3, RATTATA
-	db  3, PIDGEY
-	db  4, RATTATA
-	db  4, NIDORAN_M
-	db  4, NIDORAN_F
-	db  5, PIDGEY
-	db  6, NIDORAN_M
-	db  6, NIDORAN_F
-	db  7, PIDGEY
-	db  7, PIDGEY
+	db 17, RATTATA
+	db 18, PIDGEY
+	db 19, RATTATA
+	db 18, NIDORAN_M
+	db 18, NIDORAN_F
+	db 21, PIDGEOTTO
+	db 22, NIDORINO
+	db 22, NIDORINA
+	db 20, SUDOWOODO ; rareza
+	db 23, PIDGEOTTO
 	end_grass_wildmons
 
 	def_water_wildmons 0 ; encounter rate

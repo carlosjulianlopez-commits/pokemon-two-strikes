@@ -8,7 +8,7 @@ Route11WildMons:
 	db 17, DROWZEE
 	db 18, PIDGEOTTO
 	db 20, PIDGEOTTO
-	db 19, DROWZEE
+	db 19, SNEASEL ; rareza
 	db 17, RATICATE
 	end_grass_wildmons
 

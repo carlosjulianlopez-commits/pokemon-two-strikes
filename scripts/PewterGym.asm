@@ -76,6 +76,10 @@ PewterGymScriptReceiveTM34:
 
 	ResetEvents EVENT_1ST_ROUTE22_RIVAL_BATTLE, EVENT_ROUTE22_RIVAL_WANTS_BATTLE
 
+	ld a, TOGGLE_PEWTER_AZUL
+	ld [wToggleableObjectIndex], a
+	predef ShowObject
+
 	; deactivate gym trainers
 	SetEvent EVENT_BEAT_PEWTER_GYM_TRAINER_0
 

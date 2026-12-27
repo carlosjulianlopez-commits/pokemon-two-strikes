@@ -8,7 +8,7 @@ Route21WildMons:
 	db 15, RATTATA
 	db 15, RATICATE
 	db 17, PIDGEOTTO
-	db 19, PIDGEOTTO
+	db 16, MARILL ; rareza
 	db 15, PIDGEOTTO
 	end_grass_wildmons
 

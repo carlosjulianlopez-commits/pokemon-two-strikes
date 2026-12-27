@@ -1,44 +1,45 @@
 _Route6CooltrainerM1BattleText::
-	text "Dicen que los de"
-	line "bata ya no"
-	cont "combaten."
+	text "¡Bonita bata!"
+	line "¿Vienes de un"
+	cont "laboratorio?"
 
-	para "Demuéstrame que"
-	line "mienten."
+	para "¡A ver si sabes"
+	line "combatir!"
 	done
 
 _Route6CooltrainerM1EndBattleText::
-	text "No mentían sobre"
-	line "lo demás."
+	text "¡Vaya! Sí que"
+	line "sabes."
 	prompt
 
 _Route6CooltrainerM1AfterBattleText::
 	text "AZAFRÁN ha cerrado"
 	line "las garitas."
 
-	para "Las ciudades"
-	line "cierran cuando"
-	cont "saben algo."
+	para "¡Y yo que iba de"
+	line "compras!"
 	done
 
 _Route6CooltrainerF1BattleText::
-	text "Mi hermano subió a"
-	line "uno de los trenes."
+	text "¡Algún día seré"
+	line "mejor que mi"
+	cont "hermano!"
 
-	para "Practico para ir a"
-	line "buscarlo."
+	para "¡Ponme a prueba!"
 	done
 
 _Route6CooltrainerF1EndBattleText::
-	text "Aún no estoy"
-	line "lista."
+	text "¡Aún me queda!"
 	prompt
 
 _Route6CooltrainerF1AfterBattleText::
-	text "En el tren había"
-	line "dos listas. Nadie"
-	cont "me enseña la"
-	cont "segunda."
+	text "Mi hermano"
+	line "colecciona"
+	cont "medallas."
+
+	para "Yo quiero"
+	line "coleccionar su"
+	cont "cara de envidia."
 	done
 
 _Route6Youngster1BattleText::

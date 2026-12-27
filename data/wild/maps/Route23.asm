@@ -8,7 +8,7 @@ Route23WildMons:
 	db 40, FEAROW
 	db 41, MANKEY
 	db 45, FEAROW
-	db 41, PRIMEAPE
+	db 42, SNEASEL ; rareza
 	db 46, PRIMEAPE
 	end_grass_wildmons
 

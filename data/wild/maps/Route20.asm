@@ -11,6 +11,6 @@ Route20WildMons:
 	db 15, TENTACOOL
 	db 20, TENTACOOL
 	db 30, TENTACOOL
-	db 35, TENTACOOL
+	db 28, SLOWPOKE ; rareza
 	db 40, TENTACOOL
 	end_water_wildmons

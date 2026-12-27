@@ -16,8 +16,8 @@ _CardKeyFailText::
 	done
 
 _TrainerNameText::
-	text_ram wNameBuffer
-	text ": @"
+; sin prefijo "NOMBRE: ": no cabe junto a la frase en castellano
+	text "@"
 	text_end
 
 _NoNibbleText::

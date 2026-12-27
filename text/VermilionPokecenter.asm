@@ -1,17 +1,18 @@
 _VermilionPokecenterFishingGuruText::
-	text "Los #MON no"
-	line "querían dormir"
-	cont "esas tres noches."
+	text "¡Menudo apagón!"
 
-	para "Miraban todos a la"
-	line "misma pared."
+	para "La máquina"
+	line "curativa se paró"
+	cont "y tuve que hacer"
+	cont "cola con una vela."
 	done
 
 _VermilionPokecenterSailorText::
 	text "El TENIENTE SURGE"
-	line "puso un generador"
-	cont "en el GIMNASIO."
+	line "dice que fue un"
+	cont "sabotaje."
 
-	para "Fue lo primero que"
-	line "se apagó."
+	para "¡Claro que él ve"
+	line "sabotajes hasta"
+	cont "en la sopa!"
 	done

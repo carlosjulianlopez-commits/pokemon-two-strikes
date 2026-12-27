@@ -8,7 +8,7 @@ DiglettsCaveWildMons:
 	db 15, DIGLETT
 	db 21, DIGLETT
 	db 22, DIGLETT
-	db 29, DUGTRIO
+	db 20, ONIX ; rareza
 	db 31, DUGTRIO
 	end_grass_wildmons
 

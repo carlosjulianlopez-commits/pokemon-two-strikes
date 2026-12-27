@@ -1,54 +1,54 @@
 _ViridianForestYoungster1Text::
-	text "¡Vine aquí con"
-	line "unos amigos!"
+	text "¡Vine con unos"
+	line "amigos a cazar"
+	cont "bichos!"
 
-	para "¡Van en busca"
-	line "de peleas de"
-	cont "#MON!"
+	para "Dicen que por aquí"
+	line "anda un HERACROSS"
+	cont "enorme."
 	done
 
 _ViridianForestYoungster2BattleText::
-	text "¡Eh! ¡Tienes"
-	line "#MON! ¡Venga,"
-	cont "vamos a luchar!"
+	text "¡Ayer perdí contra"
+	line "un chico con un"
+	cont "PIKACHU!"
+
+	para "¡Hoy me desquito"
+	line "contigo!"
 	done
 
 _ViridianForestYoungster2EndBattleText::
-	text "¡No!"
-	line "¡CATERPIE no"
-	cont "pudo cortarlo!"
+	text "¡Dos días"
+	line "seguidos!"
 	prompt
 
 _ViridianForestYoungster2AfterBattleText::
-	text "¡Ssh! ¡Vas a"
-	line "espantar a"
-	cont "los bichos!..."
+	text "¡Su PIKACHU iba"
+	line "fuera de la BALL!"
+
+	para "¡Yo no sabía que"
+	line "se podía!"
 	done
 
 _ViridianForestYoungster3BattleText::
-	text "¡Eh! ¡Debes"
-	line "ser disciplinado"
-	cont "para ser un"
-	cont "entrenador de"
-	cont "#MON!"
+	text "¡Un entrenador de"
+	line "verdad lleva"
+	cont "bichos de verdad!"
 	done
 
 _ViridianForestYoungster3EndBattleText::
-	text "¡Ups!"
-	line "¡No me quedan"
-	cont "más #MON!"
+	text "¡Jo! ¡Mis bichos!"
 	prompt
 
 _ViridianForestYoungster3AfterBattleText::
-	text "¡Maldición! "
-	line "¡Voy a atrapar"
-	cont "unos más fuertes!"
+	text "¡Voy a entrenarlos"
+	line "hasta que vuelen!"
 	done
 
 _ViridianForestYoungster4BattleText::
-	text "¡Eh, espera!"
-	line "¿Por qué tienes"
-	cont "tanta prisa?"
+	text "¡Eh! ¡En este"
+	line "bosque nadie pasa"
+	cont "sin saludar!"
 	done
 
 _ViridianForestYoungster4EndBattleText::
@@ -58,40 +58,38 @@ _ViridianForestYoungster4EndBattleText::
 	prompt
 
 _ViridianForestYoungster4AfterBattleText::
-	text "¡A veces puedes"
-	line "encontrar cosas"
-	cont "en el suelo!"
-
-	para "¡Estoy buscando"
-	line "los objetos que"
-	cont "dejé caer!"
+	text "A veces hay cosas"
+	line "tiradas por el"
+	cont "suelo. ¡Mira bien!"
 	done
 
 _ViridianForestCooltrainerFBattleText::
-	text "Hola, ¿tienes un"
-	line "PIKACHU?"
+	text "Busco un PIKACHU."
+	line "¿Has visto alguno?"
 	done
 
 _ViridianForestCooltrainerFEndBattleText::
-	text "Oh, no, ¿en serio?"
+	text "Ni PIKACHU ni"
+	line "victoria."
 	prompt
 
 _ViridianForestCooltrainerFAfterBattleText::
-	text "¡He buscado mucho,"
-	line "pero aquí no"
-	cont "encuentro ningún"
-	cont "PIKACHU!"
+	text "Al chico de la"
+	line "gorra le seguía"
+	cont "uno."
+
+	para "¡Qué suerte tienen"
+	line "algunos!"
 	done
 
 _ViridianForestYoungster5BattleText::
-	text "¡Voy a ser el"
-	line "mejor! ¡No puedes"
-	cont "ganarme!"
+	text "¡Soy el rey del"
+	line "BOSQUE VERDE!"
+	cont "¡Inclínate!"
 	done
 
 _ViridianForestYoungster5EndBattleText::
-	text "Con todo lo que"
-	line "hice..."
+	text "¡Abdico!"
 	prompt
 
 _ViridianForestYoungster5AfterBattleText::
@@ -101,13 +99,15 @@ _ViridianForestYoungster5AfterBattleText::
 	done
 
 _ViridianForestYoungster6Text::
-	text "¡Me quedé sin"
-	line "# BALL con"
-	cont "las que atrapar a"
-	cont "los #MON!"
+	text "Se me acabaron las"
+	line "#BALL."
 
-	para "¡Deberías llevar"
-	line "algunas extra!"
+	para "Le mandé al"
+	line "PROF.OAK cuarenta"
+	cont "fichas y me"
+	cont "prometió más."
+
+	para "Sigo esperando."
 	done
 
 _ViridianForestTrainerTips1Text::
@@ -128,12 +128,16 @@ _ViridianForestUseAntidoteSignText::
 	done
 
 _ViridianForestTrainerTips2Text::
-	text "PISTAS ENTRENADOR"
+	text "SE BUSCAN"
+	line "AYUDANTES de 10"
+	cont "años. Se regala"
+	cont "#DEX."
 
-	para "¡Para evaluar tu"
-	line "#DEX, llama"
-	cont "al PROF. OAK"
-	cont "vía PC!"
+	para "No se pide"
+	line "permiso."
+
+	para "Razón: PROF.OAK,"
+	line "PUEBLO PALETA."
 	done
 
 _ViridianForestTrainerTips3Text::

@@ -1,17 +1,16 @@
 _ViridianForestSouthGateGirlText::
-	text "¿Piensas ir al"
-	line "BOSQUE VERDE?"
-	cont "¡Ten cuidado!"
-	cont "¡Es un auténtico"
-	cont "laberinto!"
+	text "¿Vas al BOSQUE"
+	line "VERDE? Lleva"
+	cont "ANTÍDOTOS."
+
+	para "Los bichos han"
+	line "crecido muchísimo."
 	done
 
 _ViridianForestSouthGateLittleGirlText::
-	text "Hay que ir lejos"
-	line "para hallar otros"
-	cont "#MON."
+	text "¡Hoy he contado"
+	line "ocho CATERPIE!"
 
-	para "Busca otras"
-	line "especies fuera"
-	cont "del BOSQUE VERDE."
+	para "¡Nueve con el de"
+	line "mi zapato!"
 	done

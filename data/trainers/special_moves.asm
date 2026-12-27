@@ -4,18 +4,15 @@
 ;	db 0
 
 SpecialTrainerMoves:
-	db BUG_CATCHER, 15
-	db 2, 2, TACKLE
-	db 2, 3, STRING_SHOT
-	db 0
-
 	db YOUNGSTER, 14
 	db 1, 4, FISSURE
 	db 0
 
 	db BROCK, 1
-	db 2, 3, BIND
-	db 2, 4, BIDE
+	db 1, 1, ROCK_THROW
+	db 2, 1, BUBBLEBEAM
+	db 3, 1, ROCK_THROW
+	db 3, 2, BIND
 	db 0
 
 	db MISTY, 1
@@ -194,6 +191,13 @@ SpecialTrainerMoves:
 	db 1, 2, CONFUSION
 	db 2, 1, SLASH
 	db 2, 2, BITE
+	db 0
+
+	db RIVAL1, 4
+	db 3, 1, BODY_SLAM
+	db 3, 2, BITE
+	db 3, 3, QUICK_ATTACK
+	db 3, 4, SAND_ATTACK
 	db 0
 
 	db -1 ; end

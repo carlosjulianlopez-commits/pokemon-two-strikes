@@ -16,11 +16,13 @@ PewterCity_ScriptPointers:
 	dw_const PewterCityYoungsterShowsPlayerGymScript,     SCRIPT_PEWTERCITY_YOUNGSTER_SHOWS_PLAYER_GYM
 	dw_const PewterCityHideYoungsterScript,               SCRIPT_PEWTERCITY_HIDE_YOUNGSTER
 	dw_const PewterCityResetYoungsterScript,              SCRIPT_PEWTERCITY_RESET_YOUNGSTER
+	dw_const PewterCityAfterAzulScript,                   SCRIPT_PEWTERCITY_AFTER_AZUL
 
 PewterCityDefaultScript:
 	xor a
 	ld [wMuseum1FCurScript], a
 	ResetEvent EVENT_BOUGHT_MUSEUM_TICKET
+	call PewterCityAzulCheck
 	call PewterCityCheckPlayerLeavingEastScript
 	ret
 
@@ -188,6 +190,7 @@ PewterCity_TextPointers:
 	dw_const PewterCitySuperNerd1Text,             TEXT_PEWTERCITY_SUPER_NERD1
 	dw_const PewterCitySuperNerd2Text,             TEXT_PEWTERCITY_SUPER_NERD2
 	dw_const PewterCityYoungsterText,              TEXT_PEWTERCITY_YOUNGSTER
+	dw_const PewterCityAzulText,                   TEXT_PEWTERCITY_AZUL
 	dw_const PewterCityTrainerTipsText,            TEXT_PEWTERCITY_TRAINER_TIPS
 	dw_const PewterCityPoliceNoticeSignText,       TEXT_PEWTERCITY_POLICE_NOTICE_SIGN
 	dw_const MartSignText,                         TEXT_PEWTERCITY_MART_SIGN
@@ -197,6 +200,8 @@ PewterCity_TextPointers:
 	dw_const PewterCitySignText,                   TEXT_PEWTERCITY_SIGN
 	dw_const PewterCitySuperNerd1ItsRightHereText, TEXT_PEWTERCITY_SUPER_NERD1_ITS_RIGHT_HERE
 	dw_const PewterCityYoungsterGoTakeOnBrockText, TEXT_PEWTERCITY_YOUNGSTER_GO_TAKE_ON_BROCK
+	dw_const PewterCityAzulAfterText,              TEXT_PEWTERCITY_AZUL_AFTER
+	dw_const PewterCityAzulByeText,                TEXT_PEWTERCITY_AZUL_BYE
 
 PewterCityCooltrainerFText:
 	text_far _PewterCityCooltrainerFText
@@ -325,4 +330,74 @@ PewterCityGymSignText:
 
 PewterCitySignText:
 	text_far _PewterCitySignText
+	text_end
+
+PewterCityAzulCheck:
+; tras ganar a BROCK, AZUL corta la salida al este
+	CheckEvent EVENT_BEAT_BROCK
+	ret z
+	CheckEvent EVENT_TS_BEAT_AZUL
+	ret nz
+	ld a, [wXCoord]
+	cp 34
+	ret nz
+	ld a, [wYCoord]
+	cp 16
+	ret c
+	cp 20
+	ret nc
+	ld a, TEXT_PEWTERCITY_AZUL
+	ldh [hTextID], a
+	call DisplayTextID
+	ld hl, wStatusFlags3
+	set BIT_TALKED_TO_TRAINER, [hl]
+	set BIT_PRINT_END_BATTLE_TEXT, [hl]
+	ld hl, PewterCityAzulLoseText
+	ld d, h
+	ld e, l
+	call SaveEndBattleTextPointers
+	ld a, OPP_RIVAL1
+	ld [wCurOpponent], a
+	ld a, 4
+	ld [wTrainerNo], a
+	ld a, SCRIPT_PEWTERCITY_AFTER_AZUL
+	ld [wPewterCityCurScript], a
+	xor a
+	ldh [hJoyHeld], a
+	ret
+
+PewterCityAfterAzulScript:
+	ld a, [wIsInBattle]
+	cp LOST_BATTLE
+	jr z, .reset
+	SetEvent EVENT_TS_BEAT_AZUL
+	ld a, TEXT_PEWTERCITY_AZUL_AFTER
+	ldh [hTextID], a
+	call DisplayTextID
+	ld a, TEXT_PEWTERCITY_AZUL_BYE
+	ldh [hTextID], a
+	call DisplayTextID
+	ld a, TOGGLE_PEWTER_AZUL
+	ld [wToggleableObjectIndex], a
+	predef HideObject
+.reset
+	xor a ; SCRIPT_PEWTERCITY_DEFAULT
+	ld [wJoyIgnore], a
+	ld [wPewterCityCurScript], a
+	ret
+
+PewterCityAzulText:
+	text_far _TSAzulIntroText
+	text_end
+
+PewterCityAzulAfterText:
+	text_far _TSAzulAfterText
+	text_end
+
+PewterCityAzulByeText:
+	text_far _TSAzulByeText
+	text_end
+
+PewterCityAzulLoseText:
+	text_far _TSAzulLoseText
 	text_end

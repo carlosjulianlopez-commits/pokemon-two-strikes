@@ -26,6 +26,7 @@ ENDM
 	toggle_consts_for PEWTER_CITY
 	const TOGGLE_MUSEUM_GUY                    ; 04
 	const TOGGLE_GYM_GUY                       ; 05
+	const TOGGLE_PEWTER_AZUL
 
 	toggle_consts_for CERULEAN_CITY
 	const TOGGLE_CERULEAN_RIVAL                ; 06

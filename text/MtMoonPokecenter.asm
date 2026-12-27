@@ -9,13 +9,13 @@ _MtMoonPokecenterYoungsterText::
 
 _MtMoonPokecenterGentlemanText::
 	text "El TEAM ROCKET"
-	line "ataca a los"
-	cont "ciudadanos"
-	cont "de CELESTE..."
+	line "anda en el MONTE"
+	cont "MOON."
 
-	para "¡El TEAM ROCKET"
-	line "siempre sale en"
-	cont "las noticias!"
+	para "Visten de negro"
+	line "para meterse en"
+	cont "una cueva."
+	cont "¡Genios!"
 	done
 
 _MtMoonPokecenterClipboardText::

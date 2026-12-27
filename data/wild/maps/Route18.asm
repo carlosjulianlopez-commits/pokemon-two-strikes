@@ -8,7 +8,7 @@ Route18WildMons:
 	db 26, DODUO
 	db 23, SPEAROW
 	db 24, FEAROW
-	db 25, RATICATE
+	db 25, PHANPY ; rareza
 	db 26, RATICATE
 	end_grass_wildmons
 

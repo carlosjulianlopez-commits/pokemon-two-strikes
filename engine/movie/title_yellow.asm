@@ -21,6 +21,38 @@ LoadYellowTitleScreenGFX:
 	call FarCopyData
 	ret
 
+TSTitle_LoadLogo:
+; la fuente pasa a color 1 (amarillo): se borra su segundo plano de bits
+	ld hl, vFont + 1
+	ld bc, $400
+.plane
+	xor a
+	ld [hli], a
+	inc hl
+	dec bc
+	ld a, b
+	or c
+	jr nz, .plane
+	ld hl, PokemonLogoGraphics
+	ld de, vChars2
+	ld bc, PokemonLogoGraphicsEnd - PokemonLogoGraphics
+	ld a, BANK(PokemonLogoGraphics)
+	call FarCopyData
+	ld hl, PokemonLogoCornerGraphics
+	ld de, vChars1 tile $7d
+	ld bc, PokemonLogoCornerGraphicsEnd - PokemonLogoCornerGraphics
+	ld a, BANK(PokemonLogoCornerGraphics)
+	jp FarCopyData
+
+TSTitle_PlaceLogo:
+	hlcoord 2, 2
+	ld de, TSLogoTilemap
+	lb bc, 6, 16
+	jp Bank3D_CopyBox
+
+TSLogoTilemap:
+	INCBIN "gfx/title/ts_logo.tilemap"
+
 TitleScreen_PlacePokemonLogo:
 	hlcoord 2, 1
 	ld de, TitleScreenPokemonLogoTilemap

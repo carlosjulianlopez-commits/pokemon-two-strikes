@@ -4,6 +4,7 @@ _DiglettsCaveRoute11GamblerText::
 	cont "CARMÍN."
 
 	para "Desde el apagón"
-	line "cavan en dirección"
+	line "cavan en"
+	cont "dirección"
 	cont "contraria."
 	done

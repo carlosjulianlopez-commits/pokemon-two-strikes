@@ -26,7 +26,7 @@ Cinco personajes llevan la historia y el resto gira a su alrededor.
 - **Rojo** tiene diez años y no dice ni una palabra. Su Pikachu se eriza al olerte: hueles a laboratorio.
 - **Azul** es bocazas, listo y está muy solo. Te reta cinco veces y acaba dándote la última medalla. Su Eevee, incapaz de evolucionar y mucho más fuerte de lo normal, salió de tu laboratorio.
 
-**Tu propia enemiga** es Inés Val, que dirigió el depósito de Pokémon evacuados y hoy lleva las cuentas del Team Rocket. Te ayuda al principio. Cuando Giovanni se rinde, se queda con el Rocket y quiere a Mewtwo como arma. Lleva a Sneasel, Houndoom y Umbreon.
+**Tu propia enemiga** es Megan Vale, que dirigió el depósito de Pokémon evacuados y hoy lleva las cuentas del Team Rocket. Te ayuda al principio. Cuando Giovanni se rinde, se queda con el Rocket y quiere a Mewtwo como arma. Lleva a Sneasel, Houndoom y Umbreon.
 
 **Alrededor:**
 
@@ -35,7 +35,7 @@ Cinco personajes llevan la historia y el resto gira a su alrededor.
 - **Blaine** y **Fuji** cargan con la misma culpa que tú, cada uno a su manera.
 - **Bruno** ocupa la silla de Giovanni.
 - **El presidente de Silph** vende miedo y le va muy bien.
-- **Oak** no se fía de ti, porque sabe de dónde salió el Eevee de su nieto.
+- **Oak** no se fía de ti, porque sabe de dónde salió el Eevee de su nieto. Tampoco es el sabio altruista que dicen: cuando Giovanni le pidió ayuda, se negó, y Giovanni lo tiene por un cobarde. Manda a niños de diez años a hacer el trabajo de campo. El juego nunca lo afirma: está en una carta devuelta, una placa de museo y lo que la gente recuerda.
 
 ## Localizaciones y gimnasios nuevos
 
@@ -60,7 +60,7 @@ Son un prólogo, cuatro actos y un final, en los que persigues a Mewtwo y te cru
 
 ### Acto I. La pista
 
-**Carmín · antes.** El S.S. Anne atraca y la ciudad huele a fiesta. Recuperas un Pokémon de tu antiguo equipo, conoces a Inés y ves la cola rosa bajo el camión.
+**Carmín · antes.** El S.S. Anne atraca y la ciudad huele a fiesta. Recuperas un Pokémon de tu antiguo equipo, conoces a Megan y ves la cola rosa bajo el camión.
 
 **Bosque Verde y Plateada · justo después.** Los cazabichos hablan de un niño con un Pikachu fuera de la Ball. Brock barre los escombros y ganas la medalla Roca. Azul te reta por primera vez.
 
@@ -70,7 +70,7 @@ Son un prólogo, cuatro actos y un final, en los que persigues a Mewtwo y te cru
 
 **Celeste · durante.** Rojo está ayudando a Bill, convertido en Pokémon, y tú esperas en el jardín. Azul te reta en el Puente Pepita. Medalla Cascada.
 
-**Puerto Tilo · mientras tanto.** Inés te enseña el depósito y descubres que vende Pokémon sin reclamar. Sello Siniestro.
+**Puerto Tilo · mientras tanto.** Megan te enseña el depósito y descubres que vende Pokémon sin reclamar. Sello Siniestro.
 
 **Canela · antes.** Blaine se esconde en el laboratorio y no quiere abrir el gimnasio. Ves el tanque vacío. Antes de irte dejas la llave en la mansión: la que Rojo encontrará meses después.
 
@@ -82,7 +82,7 @@ Son un prólogo, cuatro actos y un final, en los que persigues a Mewtwo y te cru
 
 **Azulona · durante.** Desde el despacho, Giovanni ve por los monitores a Rojo llevarse el Silph Scope. Pregunta quién es ese crío. Medalla Arcoíris.
 
-**Azafrán · durante.** Rojo sube por Silph y tú negocias abajo con la dirección, que no quiere que se acabe el miedo. Inés os traiciona. Azul, derrotado por Rojo, la paga contigo. Medalla Pantano. La Master Ball se va con Rojo.
+**Azafrán · durante.** Rojo sube por Silph y tú negocias abajo con la dirección, que no quiere que se acabe el miedo. Megan os traiciona. Azul, derrotado por Rojo, la paga contigo. Medalla Pantano. La Master Ball se va con Rojo.
 
 **Fucsia · justo después.** En la Zona Safari ves a Mewtwo por primera vez y arrasa tu equipo. Despiertas con Mew encima del pecho. Desde aquí te ayuda, y viaja contigo si quieres. Medalla Alma.
 
@@ -92,7 +92,7 @@ Son un prólogo, cuatro actos y un final, en los que persigues a Mewtwo y te cru
 
 **Verde · durante.** Ves desde la trastienda cómo Giovanni pierde contra Rojo y le entrega Fisura. Se despide de ti y se marcha.
 
-**Ruta a la Liga · mientras tanto.** La radio retransmite el avance de Rojo mientras acabas con Inés. Cuando anuncian al nuevo campeón, Azul vuelve a Verde como líder en funciones y os jugáis la medalla Tierra.
+**Ruta a la Liga · mientras tanto.** La radio retransmite el avance de Rojo mientras acabas con Megan. Cuando anuncian al nuevo campeón, Azul vuelve a Verde como líder en funciones y os jugáis la medalla Tierra.
 
 ### Final
 
@@ -132,7 +132,7 @@ La risa es de serie de los noventa y lo que hay debajo es de adultos.
 
 ## Lo que cambia y lo que falta decidir
 
-De *La segunda firma* se quedan los dos golpes, la estación de Guyana, Puerto Tilo, Inés, la bronca del Monte Moon, la llave de Blaine y parte de los diálogos de Azul. El hilo de las firmas, con Elia y su Growlithe sordo, pasa a ser una historia secundaria.
+De *La segunda firma* se quedan los dos golpes, la estación de Guyana, Puerto Tilo, Megan, la bronca del Monte Moon, la llave de Blaine y parte de los diálogos de Azul. El hilo de las firmas, con Elia y su Growlithe sordo, pasa a ser una historia secundaria.
 
 Para que se pueda jugar hay que resolver esto:
 

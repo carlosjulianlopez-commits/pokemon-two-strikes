@@ -1,37 +1,37 @@
 _VermilionCityBeautyText::
-	text "Tres noches a"
-	line "oscuras y el"
-	cont "ALCALDE pone"
-	cont "farolillos."
+	text "¡Tres noches sin"
+	line "luz y el ALCALDE"
+	cont "pone farolillos!"
 
-	para "Para que el"
-	line "S.S.ANNE nos vea"
-	cont "guapas."
+	para "¡Pues quedan"
+	line "monísimos!"
 	done
 
 _VermilionCityGambler1DidYouSeeText::
 	text "¿Has visto el"
-	line "S.S.ANNE?"
+	line "S.S.ANNE? ¡Es"
+	cont "enorme!"
 
-	para "Toca la sirena dos"
-	line "veces al atracar."
-
-	para "Antes tocaba una."
+	para "Dicen que tiene"
+	line "hasta piscina."
 	done
 
 _VermilionCityGambler1SSAnneDepartedText::
-	text "El barco se fue y"
-	line "la luz no volvió a"
-	cont "ser la misma."
+	text "El S.S.ANNE ya ha"
+	line "zarpado."
+
+	para "¡Yo quería ver la"
+	line "piscina!"
 	done
 
 _VermilionCitySailor1WelcomeToSSAnneText::
-	text "No embarca nadie"
-	line "hasta la fiesta."
+	text "¡No se embarca"
+	line "hasta la fiesta!"
 
 	para "El CAPITÁN está"
-	line "mareado. O eso"
-	cont "dice."
+	line "mareado, ¡y eso"
+	cont "que no hemos"
+	cont "zarpado!"
 	done
 
 _VermilionCitySailor1DoYouHaveATicketText::
@@ -68,15 +68,14 @@ _VermilionCitySailor1ShipSetSailText::
 	done
 
 _VermilionCityGambler2Text::
-	text "Voy a levantar una"
-	line "casa aquí."
+	text "Voy a construirme"
+	line "una casa aquí."
 
-	para "Antes de la guerra"
-	line "había otra."
+	para "MACHOP alisa el"
+	line "terreno."
 
-	para "MACHOP pisa y"
-	line "pisa. A veces algo"
-	cont "cruje."
+	para "¡A este paso la"
+	line "estreno de abuelo!"
 	done
 
 _VermilionCityMachopText::
@@ -87,30 +86,30 @@ _VermilionCityMachopText::
 _VermilionCityMachopStompingTheLandFlatText::
 	text_start
 
-	para "MACHOP se para."
-	line "Pega la oreja al"
-	cont "suelo. Dos veces."
+	para "MACHOP se para a"
+	line "descansar y se"
+	cont "rasca la tripa."
 	done
 
 _VermilionCitySailor2Text::
-	text "He visto luces"
-	line "bajo el agua."
+	text "¡Tres noches sin"
+	line "faro!"
 
-	para "No eran del"
-	line "S.S.ANNE."
+	para "Atracamos a golpe"
+	line "de linterna."
 
-	para "Eran dos."
+	para "¡No se lo digas al"
+	line "CAPITÁN!"
 	done
 
 _OfficerJennyText1::
 	text "AGENTE MARA: Tengo"
 	line "un SQUIRTLE"
-	cont "requisado y cero"
-	cont "preguntas"
-	cont "contestadas."
+	cont "requisado que no"
+	cont "para de mojarme"
+	cont "los informes."
 
-	para "¿Tú eres de los"
-	line "que preguntan?"
+	para "¡Qué bicho!"
 	done
 
 _OfficerJennyText2::
@@ -145,44 +144,41 @@ _OfficerJennyText5::
 
 _VermilionCitySignText::
 	text "CIUDAD CARMÍN"
-	line "El puerto de los"
-	cont "ocasos exquisitos."
 
-	para "Debajo, con tiza:"
-	line "“y de las noches"
-	cont "largas”."
+	para "El puerto de los"
+	line "ocasos exquisitos."
 	done
 
 _VermilionCityNoticeSignText::
 	text "BANDO MUNICIPAL"
 
-	para "Quien oiga golpes"
-	line "en su ventana no"
-	cont "debe contestar."
-
-	para "POLICÍA de CARMÍN"
+	para "Se ruega ahorrar"
+	line "luz hasta nuevo"
+	cont "aviso."
 	done
 
 _VermilionCityPokemonFanClubSignText::
 	text "CLUB de FANS de"
 	line "#MON"
-	cont "Se habla de ellos"
-	cont "como si siguieran"
-	cont "todos."
+
+	para "¡Todos los amigos"
+	line "de los #MON"
+	cont "son bienvenidos!"
 	done
 
 _VermilionCityGymSignText::
 	text "GIMNASIO de CIUDAD"
 	line "CARMÍN"
-	cont "LÍDER: LT.SURGE"
 
-	para "“Aquí no se apaga"
-	line "nada.”"
+	para "LÍDER: LT.SURGE"
+
+	para "“El teniente del"
+	line "rayo”"
 	done
 
 _VermilionCityHarborSignText::
 	text "PUERTO CARMÍN"
-	line "Trenes y barcos de"
-	cont "evacuación:"
+	line "Trenes y barcos"
+	cont "de evacuación:"
 	cont "CERRADO."
 	done

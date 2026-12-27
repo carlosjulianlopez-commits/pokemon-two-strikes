@@ -60,8 +60,8 @@ TrainerDataPointers:
 
 YoungsterData:
 ; Route 3
-	db 11, RATTATA, EKANS, 0
-	db 14, SPEAROW, 0
+	db $FF, 27, RATICATE, 27, ARBOK, 0
+	db $FF, 28, PHANPY, 28, FEAROW, 0
 ; Mt. Moon 1F
 	db 10, RATTATA, RATTATA, ZUBAT, 0
 ; Route 24
@@ -87,13 +87,13 @@ YoungsterData:
 
 BugCatcherData:
 ; Viridian Forest
-	db 7, CATERPIE, CATERPIE, 0
-	db 6, METAPOD, CATERPIE, METAPOD, 0
-	db 10, CATERPIE, 0
+	db $FF, 23, BUTTERFREE, 24, BEEDRILL, 0
+	db $FF, 23, METAPOD, 23, BUTTERFREE, 24, PARASECT, 0
+	db $FF, 25, BEEDRILL, 25, VENOMOTH, 0
 ; Route 3
-	db 10, CATERPIE, WEEDLE, CATERPIE, 0
-	db 9, WEEDLE, KAKUNA, CATERPIE, METAPOD, 0
-	db 11, CATERPIE, METAPOD, 0
+	db $FF, 27, BUTTERFREE, 28, BEEDRILL, 0
+	db $FF, 28, PARASECT, 28, VENONAT, 0
+	db $FF, 28, BEEDRILL, 29, BUTTERFREE, 0
 ; Mt. Moon 1F
 	db 11, WEEDLE, KAKUNA, 0
 	db 10, CATERPIE, METAPOD, CATERPIE, 0
@@ -108,13 +108,13 @@ BugCatcherData:
 	db 19, BEEDRILL, BEEDRILL, 0
 	db 20, CATERPIE, WEEDLE, VENONAT, 0
 ; Viridian Forest
-	db 8, CATERPIE, METAPOD, 0
+	db $FF, 24, PINSIR, 25, HERACROSS, 0
 
 LassData:
 ; Route 3
-	db 9, PIDGEY, PIDGEY, 0
-	db 10, RATTATA, NIDORAN_M, 0
-	db 14, JIGGLYPUFF, 0
+	db $FF, 27, PIDGEOTTO, 27, CLEFAIRY, 0
+	db $FF, 28, RATICATE, 28, NIDORINA, 0
+	db $FF, 29, WIGGLYTUFF, 0
 ; Route 4
 	db 31, PARAS, PARAS, PARASECT, 0
 ; Mt. Moon 1F
@@ -139,7 +139,7 @@ LassData:
 	db 23, BELLSPROUT, WEEPINBELL, 0
 	db 23, ODDISH, GLOOM, 0
 ; Viridian Forest
-	db 6, NIDORAN_F, NIDORAN_M, 0
+	db $FF, 24, NIDORINA, 24, CLEFAIRY, 0
 
 SailorData:
 ; SS Anne Stern
@@ -156,7 +156,7 @@ SailorData:
 
 JrTrainerMData:
 ; Pewter Gym
-	db 9, DIGLETT, SANDSHREW, 0
+	db $FF, 25, DUGTRIO, 26, SANDSLASH, 0
 ; Route 24/Route 25
 	db 14, RATTATA, EKANS, 0
 ; Route 24
@@ -504,6 +504,8 @@ Rival1Data:
 	db $FF, 9, SPEAROW, 8, EEVEE, 0
 ; Cerulean City
 	db $FF, 18, SPEAROW, 15, SANDSHREW, 15, RATTATA, 17, EEVEE, 0
+; Plateada: EEVEE de laboratorio
+	db $FF, 24, PIDGEOTTO, 22, KADABRA, 27, EEVEE, 0
 
 ProfOakData:
 ; Unused
@@ -664,7 +666,7 @@ BrunoData:
 	db $FF, 53, ONIX, 55, HITMONCHAN, 55, HITMONLEE, 56, ONIX, 58, MACHAMP, 0
 
 BrockData:
-	db $FF, 10, GEODUDE, 12, ONIX, 0
+	db $FF, 27, GRAVELER, 27, OMANYTE, 30, STEELIX, 0
 
 MistyData:
 	db $FF, 18, STARYU, 21, STARMIE, 0

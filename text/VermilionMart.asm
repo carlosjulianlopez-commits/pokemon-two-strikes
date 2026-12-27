@@ -1,20 +1,17 @@
 _VermilionMartCooltrainerMText::
-	text "Se han agotado las"
-	line "velas."
+	text "Vine a por"
+	line "SUPERPOCIONES y"
+	cont "no queda ni una."
 
-	para "Y las"
-	line "SUPERPOCIONES."
-	cont "Alguien compra"
-	cont "como si fuera a"
-	cont "haber guerra."
-	cont "Otra."
+	para "¡Qué rabia!"
 	done
 
 _VermilionMartCooltrainerFText::
-	text "Los de la R pagan"
-	line "en efectivo y no"
-	cont "piden bolsa."
+	text "¡Desde el apagón"
+	line "se venden más"
+	cont "velas que"
+	cont "#BALLS!"
 
-	para "Son muy educados."
-	line "Eso asusta."
+	para "¡El dueño está"
+	line "encantado!"
 	done

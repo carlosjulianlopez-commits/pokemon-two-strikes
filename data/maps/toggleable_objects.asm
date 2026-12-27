@@ -53,6 +53,7 @@ ToggleableObjectStates:
 	toggleable_objects_for PEWTER_CITY
 	toggle_object_state PEWTERCITY_SUPER_NERD1, ON
 	toggle_object_state PEWTERCITY_YOUNGSTER,   ON
+	toggle_object_state PEWTERCITY_AZUL,        OFF
 
 	toggleable_objects_for CERULEAN_CITY
 	toggle_object_state CERULEANCITY_RIVAL,       OFF

@@ -1,42 +1,18 @@
 _PewterGymBrockPreBattleText::
-	text "¡Soy BROCK!"
-	line "¡GIM. LÍDER de la"
-	cont "CIUDAD PLATEADA!"
+	text "¡Perdona el polvo!"
+	line "Ayer un chaval me"
+	cont "tiró media sala."
 
-	para "¡Creo en la gran"
-	line "resistencia de"
-	cont "la roca y en la"
-	cont "determinación!"
-
-	para "¡Por eso todos"
-	line "mis #MON son"
-	cont "del tipo-roca!"
-
-	para "¿Todavía quieres"
-	line "desafiarme? ¡Muy"
-	cont "bien! ¡Enséñame"
-	cont "lo que vales!"
+	para "¡Soy BROCK! Y hoy"
+	line "no pienso dejarme."
 	done
 
 _PewterGymBrockPostBattleAdviceText::
-	text "¡En el mundo hay"
-	line "entrenadores de"
-	cont "todo tipo!"
+	text "Dos derrotas en"
+	line "dos días."
 
-	para "Unos crían #MON"
-	line "para luchar."
-	cont "Otros los ven"
-	cont "como mascotas."
-
-	para "Yo me preparo para"
-	line "criar #MON."
-
-	para "Si te tomas en"
-	line "serio a tus"
-	cont "#MON, ¡ve al"
-	cont "GIMNASIO de"
-	cont "CIUDAD CELESTE y"
-	cont "ponte a prueba!"
+	para "Igual me meto a"
+	line "cocinero."
 	done
 
 _PewterGymBrockWaitTakeThisText::
@@ -111,25 +87,21 @@ _PewterGymBrockBoulderBadgeInfoText::
 	prompt
 
 _PewterGymCooltrainerMBattleText::
-	text "¡Alto ahí, niño!"
+	text "¡Alto! BROCK está"
+	line "barriendo."
 
-	para "¡Todavía estás a"
-	line "años luz de retar"
-	cont "a BROCK!"
+	para "¡Antes me tienes"
+	line "que barrer a mí!"
 	done
 
 _PewterGymCooltrainerMEndBattleText::
-	text "¡Mm!"
-
-	para "¡Años luz no son"
-	line "tiempo! ¡Miden"
-	cont "distancia!"
+	text "¡Barrido!"
 	prompt
 
 _PewterGymCooltrainerMAfterBattleText::
-	text "¡Eres bastante"
-	line "fuerte, pero no"
-	cont "tanto como BROCK!"
+	text "BROCK nunca se"
+	line "rinde. Yo, a"
+	cont "ratos."
 	done
 
 _PewterGymGuidePreAdviceText::

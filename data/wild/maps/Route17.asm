@@ -8,7 +8,7 @@ Route17WildMons:
 	db 30, PONYTA
 	db 29, FEAROW
 	db 28, DODUO
-	db 32, PONYTA
+	db 29, DELIBIRD ; rareza
 	db 29, DODRIO
 	end_grass_wildmons
 

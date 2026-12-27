@@ -1,28 +1,23 @@
 _TSIntroText::
 	text "GUYANA."
 
-	para "Veintiún meses sin"
-	line "mirarte en un"
-	cont "espejo."
+	para "Veintiún meses"
+	line "lejos de KANTO."
 
-	para "En la frontera te"
-	line "preguntaron el"
-	cont "nombre."
+	para "Toca renovar tu"
+	line "credencial de"
+	cont "ENTRENADOR."
 
-	para "Tardaste en"
-	line "recordarlo."
-
-	para "Dilo en voz alta."
+	para "¿Cómo te llamas?"
 	prompt
 
 _TSIntroEndText::
-	text "<PLAYER>."
+	text "¡<PLAYER>!"
 
-	para "Eso pone en la"
-	line "credencial vieja."
+	para "Ya está anotado."
 
-	para "La foto ya no se"
-	line "te parece."
+	para "Recoge tus cosas."
+	line "¡KANTO te espera!"
 	prompt
 
 _TSPcBootText::
@@ -38,10 +33,12 @@ _TSPcLog1Text::
 	text "DÍA 40. GUYANA."
 
 	para "El guía no quiere"
-	line "seguir río arriba."
+	line "seguir río"
+	cont "arriba."
 
-	para "Dice que allí algo"
-	line "aprende tu cara."
+	para "Dice que allí"
+	line "algo aprende tu"
+	cont "cara."
 	prompt
 
 _TSPcLog2Text::
@@ -50,7 +47,8 @@ _TSPcLog2Text::
 	para "Una pestaña rosa"
 	line "en la red."
 
-	para "El DR. FUJI llora."
+	para "El DR. FUJI"
+	line "llora."
 
 	para "GIOVANNI pregunta"
 	line "si basta con eso."
@@ -123,21 +121,23 @@ _TSPcGhostText::
 _TSRadioText::
 	text "...krr..."
 
-	para "BILL: ¿Me oyes?"
-	line "Soy BILL."
+	para "BILL: ¡Eh! ¿Me"
+	line "oyes? ¡Soy BILL!"
 
-	para "Tres noches sin"
-	line "luz en CIUDAD"
-	cont "CARMÍN."
+	para "CIUDAD CARMÍN"
+	line "lleva tres noches"
+	cont "sin luz."
 
-	para "Alguien grabó el"
-	line "cristal de su"
-	cont "ventana."
+	para "¡Mi PC no para de"
+	line "reiniciarse!"
 
-	para "Dos golpes."
+	para "Y en una ventana"
+	line "han salido dos"
+	cont "marcas, como dos"
+	cont "golpes."
 
-	para "Tú sabes contar,"
-	line "¿verdad?"
+	para "¡Ven cuanto"
+	line "antes!"
 
 	para "...krr..."
 	done
@@ -167,52 +167,52 @@ _TSShelfText::
 	done
 
 _TSLeavesText::
-	text "Hojas secas, barro"
-	line "y una #BALL"
-	cont "vacía."
+	text "Hojas secas y"
+	line "barro."
 
-	para "El cierre está"
-	line "roto por dentro."
+	para "¡Hay una #BALL"
+	line "vacía! Está rota."
 	done
 
 _TSBoatmanAskText::
-	text "BARQUERO: Te"
-	line "pagaron el pasaje"
-	cont "hasta CARMÍN."
-
-	para "No dijeron quién."
+	text "BARQUERO:"
+	line "¡Buenas! Tengo un"
+	cont "pasaje pagado a"
+	cont "tu nombre hasta"
+	cont "CARMÍN."
 
 	para "¿Zarpamos?"
 	done
 
 _TSBoatmanYesText::
-	text "Sube. Y no mires"
-	line "el agua de noche."
+	text "¡Arriba! Agárrate,"
+	line "que el río baja"
+	cont "movido."
 	prompt
 
 _TSBoatmanNoText::
-	text "El río no tiene"
-	line "prisa. Los de"
-	cont "allá, sí."
+	text "Sin prisa. Aquí"
+	line "estaré."
 	done
 
 _TSGuideText::
-	text "Te fuiste con dos"
-	line "hombres y una red."
+	text "¡Hombre, <PLAYER>!"
+	line "Te has quedado en"
+	cont "los huesos."
 
-	para "Volviste solo."
-
-	para "Aquí no"
-	line "preguntamos."
-
-	para "La selva ya lo"
-	line "hizo."
+	para "¿Has comido algo?"
+	line "En cuanto"
+	cont "llegues, come"
+	cont "caliente."
 	done
 
 _TSGuide2Text::
-	text "Las palmeras se"
-	line "acuerdan. Yo"
-	cont "prefiero no."
+	text "Aquí no llega ni"
+	line "el periódico."
+
+	para "¡Cuando vuelvas"
+	line "me cuentas quién"
+	cont "gana la LIGA!"
 	done
 
 _TSPalmCarveText::
@@ -225,101 +225,106 @@ _TSPalmCarveText::
 	prompt
 
 _TSPalmText::
-	text "Una palmera. Alta,"
-	line "paciente."
+	text "Una palmera muy"
+	line "alta."
 	done
 
 _TSRocket1Text::
-	text "¡Eh! El JEFE dijo"
-	line "que llegabas en"
+	text "¡Eh, tú! El JEFE"
+	line "quiere saber"
+	cont "quién baja de"
 	cont "este barco."
 
-	para "No dijo en qué"
-	line "estado."
+	para "¡Y a mí me toca"
+	line "preguntar a"
+	cont "golpes!"
 	done
 
 _TSRocket1LoseText::
-	text "¡Tsk! Los de bata"
-	line "no sabíais pelear."
+	text "¡Jopé! ¡Dijeron"
+	line "que los de bata"
+	cont "no sabíais"
+	cont "pelear!"
 	prompt
 
 _TSRocket2Text::
-	text "Mi turno."
+	text "¡Ahora me toca a"
+	line "mí!"
 
-	para "TEAM ROCKET no"
-	line "deja cabos sueltos"
-	cont "en el PUERTO."
+	para "¡Con el TEAM"
+	line "ROCKET no se"
+	cont "juega!"
 	done
 
 _TSRocket2LoseText::
-	text "Vale, vale... Ya"
-	line "has pasado."
+	text "Vale, vale... Tú"
+	line "ganas."
 	prompt
 
 _TSRocketsLeaveText::
-	text "RECLUTA: Dile al"
-	line "JEFE que has"
-	cont "venido."
+	text "RECLUTA: ¡Nos"
+	line "largamos!"
 
-	para "Ah, no. Que ya lo"
-	line "sabe."
+	para "Por cierto, MEGAN"
+	line "te espera en el"
+	cont "DEPÓSITO."
 
-	para "INÉS te espera en"
-	line "el DEPÓSITO."
+	para "Es la casa que hay"
+	line "debajo de la"
+	cont "TIENDA."
 	done
 
 _TSDockSailorText::
-	text "El S.S.ANNE no"
-	line "admite a nadie"
-	cont "hasta la fiesta."
+	text "¡El S.S.ANNE está"
+	line "en revisión!"
 
-	para "Sobre todo a gente"
-	line "que no sale en"
-	cont "ninguna lista."
+	para "Nadie sube hasta"
+	line "la fiesta."
+	cont "¡Órdenes del"
+	cont "CAPITÁN!"
 	done
 
 _TSTruckText::
-	text "Una camioneta"
-	line "llena de polvo."
+	text "¡Tu vieja"
+	line "camioneta!"
 
-	para "Las llaves siguen"
-	line "en tu bolsillo"
-	cont "desde antes de"
-	cont "GUYANA."
+	para "Está cubierta de"
+	line "polvo."
 
-	para "No arranca."
-	line "Todavía."
+	para "No arranca. Le"
+	line "hará falta un"
+	cont "buen mecánico."
 	prompt
 
 _TSTruckTailText::
 	text "Debajo, algo se"
 	line "mueve."
 
-	para "Una cola rosa."
+	para "¡Una cola rosa!"
 
-	para "Cuando te agachas,"
-	line "ya no está."
+	para "...Ya no está."
 	done
 
 _TSInesMeetText::
-	text "INÉS: <PLAYER>."
+	text "MEGAN: <PLAYER>."
 
 	para "Creí que la selva"
 	line "se te habría"
 	cont "quedado."
 
-	para "Aquí guardo lo que"
-	line "la gente no pudo"
-	cont "llevarse en los"
-	cont "trenes."
+	para "Aquí guardo lo"
+	line "que la gente no"
+	cont "pudo llevarse en"
+	cont "los trenes."
 
-	para "Hay dos listas. La"
-	line "de los que vuelven"
-	cont "y la otra."
+	para "Hay dos listas."
+	line "La de los que"
+	cont "vuelven y la"
+	cont "otra."
 
 	para "El tuyo estaba en"
-	line "la otra. Lo cambié"
-	cont "de sitio."
+	line "la otra. Lo"
+	cont "cambié de sitio."
 	prompt
 
 _TSInesGiveText::
@@ -330,7 +335,7 @@ _TSInesGiveText::
 	done
 
 _TSInesAfterText::
-	text "INÉS: Te ha"
+	text "MEGAN: Te ha"
 	line "reconocido antes"
 	cont "que tú a él."
 
@@ -341,9 +346,9 @@ _TSInesAfterText::
 	done
 
 _TSInesNoRoomText::
-	text "INÉS: No tienes"
-	line "sitio. Haz hueco y"
-	cont "vuelve."
+	text "MEGAN: No tienes"
+	line "sitio. Haz hueco"
+	cont "y vuelve."
 	done
 
 _TSEliaText::
@@ -383,10 +388,12 @@ _TSCrateText::
 	line "etiquetas de"
 	cont "evacuación."
 
-	para "La mitad no tiene"
-	line "nombre. La otra"
-	cont "mitad lo tiene"
-	cont "tachado."
+	para "Encima, una carta"
+	line "devuelta sin"
+	cont "abrir. Destino:"
+	cont "PUEBLO PALETA."
+
+	para "Remite: GIOVANNI."
 	done
 
 _TSDemoStopText::
@@ -395,19 +402,19 @@ _TSDemoStopText::
 	para "¡La DEMO se acaba"
 	line "aquí!"
 
-	para "Más allá todavía"
-	line "no hay mundo. Sólo"
-	cont "lo que alguien"
-	cont "pensó."
+	para "¡El MONTE MOON"
+	line "está en obras"
+	cont "hasta la próxima"
+	cont "versión!"
 	done
 
 _TSDemoAgainText::
 	text "¡La DEMO se acaba"
 	line "aquí!"
 
-	para "Puedes quedarte en"
-	line "la cueva. Yo"
-	cont "también me quedo."
+	para "¡Date una vuelta"
+	line "por las rutas,"
+	cont "que es gratis!"
 	done
 
 _TSDemoSecretText::
@@ -433,50 +440,118 @@ _TSDemoSecretText::
 
 _TSGuard1Text::
 	text "La GARITA está"
-	line "cerrada. Órdenes"
-	cont "de CIUDAD AZAFRÁN."
+	line "cerrada."
 
-	para "Nadie dice de"
-	line "quién."
+	para "Órdenes de CIUDAD"
+	line "AZAFRÁN. ¡Yo sólo"
+	cont "cumplo!"
 	done
 
 _TSGuard2Text::
-	text "El paso"
-	line "SUBTERRÁNEO está"
-	cont "inundado."
+	text "La VÍA SUBTERRÁNEA"
+	line "está inundada."
 
-	para "De agua, dicen."
+	para "¡Ni un PSYDUCK la"
+	line "cruzaría!"
 	done
 
 _TSGuard3Text::
 	text "La RUTA 12 está"
-	line "cerrada."
+	line "cortada."
 
-	para "Algo grande duerme"
-	line "en el puente y"
-	cont "nadie quiere"
-	cont "despertarlo."
+	para "¡Hay un SNORLAX"
+	line "roncando en el"
+	cont "puente!"
 	done
 
 _TSGuard4Text::
-	text "Vuelve otro día."
-	line "En otra versión,"
-	cont "quizá."
+	text "Por aquí hoy no se"
+	line "pasa. Vuelve otro"
+	cont "día."
 	done
 
 _TSTradeHouseText::
-	text "Aquí antes vivía"
-	line "una familia."
+	text "Aquí vivía una"
+	line "familia."
 
-	para "Se fueron en el"
-	line "segundo tren. Yo"
-	cont "riego las plantas."
+	para "Se mudaron al"
+	line "campo."
+
+	para "Yo les riego las"
+	line "plantas."
 	done
 
 _TSDepotSignText::
 	text "DEPÓSITO DE"
 	line "EVACUADOS"
-	cont "Se ruega no"
-	cont "preguntar por los"
-	cont "que faltan."
+
+	para "Recogida de"
+	line "#MON con"
+	cont "resguardo."
+	done
+
+_TSRoad1Text::
+	text "La carretera a"
+	line "CIUDAD VERDE está"
+	cont "en obras."
+
+	para "¡Muchas obras!"
+	line "¡Obras para rato!"
+	done
+
+_TSRoad2Text::
+	text "Y el GIMNASIO de"
+	line "VERDE, cerrado."
+
+	para "El LÍDER lleva"
+	line "tiempo sin"
+	cont "aparecer."
+	done
+
+_TSAzulIntroText::
+	text "AZUL: ¡Vaya! ¡Otro"
+	line "que sale vivo del"
+	cont "GIMNASIO!"
+
+	para "Espera... Tú"
+	line "trabajaste con mi"
+	cont "abuelo, ¿no?"
+
+	para "¡Da igual! ¡Prueba"
+	line "mi EEVEE! ¡Es"
+	cont "especial!"
+	done
+
+_TSAzulLoseText::
+	text "¡¿Qué?! ¡El viejo"
+	line "dijo que era"
+	cont "invencible!"
+	prompt
+
+_TSAzulAfterText::
+	text "AZUL: Me lo dio"
+	line "el abuelo. Dijo"
+	cont "que no preguntara"
+	cont "de dónde venía."
+
+	para "No evoluciona. Le"
+	line "he puesto tres"
+	cont "piedras. Nada."
+
+	para "Tiene una muesca"
+	line "en la oreja. Se"
+	cont "la hiciste tú."
+	prompt
+
+_TSAzulByeText::
+	text "AZUL: El abuelo"
+	line "dice que hay líos"
+	cont "en los que uno no"
+	cont "se mete."
+
+	para "Se le da genial no"
+	line "meterse."
+
+	para "¡Hasta luego,"
+	line "bata!"
 	done

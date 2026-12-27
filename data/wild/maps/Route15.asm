@@ -8,7 +8,7 @@ Route15WildMons:
 	db 28, BELLSPROUT
 	db 30, GLOOM
 	db 30, WEEPINBELL
-	db 27, VENONAT
+	db 29, HOUNDOUR ; rareza
 	db 30, VENOMOTH
 	end_grass_wildmons
 

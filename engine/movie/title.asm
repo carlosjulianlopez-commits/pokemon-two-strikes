@@ -28,124 +28,39 @@ DisplayTitleScreen:
 	xor a
 	ldh [hTileAnimations], a
 	ldh [hSCX], a
-	ld a, $40
 	ldh [hSCY], a
 	ld a, $90
 	ldh [hWY], a
 	call ClearScreen
 	call DisableLCD
 	call LoadFontTilePatterns
-	ld hl, NintendoCopyrightLogoGraphics
-	ld de, vTitleLogo tile $60
-	ld bc, 5 tiles
-	ld a, BANK(NintendoCopyrightLogoGraphics)
-	call FarCopyData
-	ld hl, NineTile
-	ld de, vTitleLogo tile $6e
-	ld bc, 1 tiles
-	ld a, BANK(NineTile)
-	call FarCopyData
-	ld hl, GameFreakLogoGraphics
-	ld de, vTitleLogo tile $65
-	ld bc, 9 tiles
-	ld a, BANK(GameFreakLogoGraphics)
-	call FarCopyData
-	callfar LoadYellowTitleScreenGFX
+	callfar TSTitle_LoadLogo
 	ld hl, vBGMap0
 	ld bc, (vBGMap1 tile $40) - vBGMap0
 	ld a, ' '
 	call FillMemory
-	callfar TitleScreen_PlacePokemonLogo
-	call FillSpriteBuffer0WithAA
-	call .WriteCopyrightTiles
-	call SaveScreenTilesToBuffer2
-	call LoadScreenTilesFromBuffer2
+	callfar TSTitle_PlaceLogo
 	call EnableLCD
-	callfar TitleScreen_PlacePikachu
-	ld a, HIGH(vBGMap0 + $300)
-	call TitleScreenCopyTileMapToVRAM
-	call SaveScreenTilesToBuffer1
-	ld a, $40
-	ldh [hWY], a
-	call LoadScreenTilesFromBuffer2
 	ld a, HIGH(vBGMap0)
 	call TitleScreenCopyTileMapToVRAM
 	ld b, SET_PAL_TITLE_SCREEN
 	call RunPaletteCommand
 	call GBPalNormal
-	ld a, %11100000
-	ldh [rOBP0], a
-	call UpdateCGBPal_OBP0
-
-; make pokemon logo bounce up and down
-	ld bc, hSCY ; background scroll Y
-	ld hl, .TitleScreenPokemonLogoYScrolls
-.bouncePokemonLogoLoop
-	ld a, [hli]
-	and a
-	jr z, .finishedBouncingPokemonLogo
-	ld d, a
-	cp -3
-	jr nz, .skipPlayingSound
-	ld a, SFX_INTRO_CRASH
-	call PlaySound
-.skipPlayingSound
-	ld a, [hli]
-	ld e, a
-	call .ScrollTitleScreenPokemonLogo
-	jr .bouncePokemonLogoLoop
-
-.TitleScreenPokemonLogoYScrolls:
-; Controls the bouncing effect of the Pokemon logo on the title screen
-	db -4,16  ; y scroll amount, number of times to scroll
-	db 3,4
-	db -3,4
-	db 2,2
-	db -2,2
-	db 1,2
-	db -1,2
-	db 0      ; terminate list with 0
-
-.ScrollTitleScreenPokemonLogo:
-; Scrolls the Pokemon logo on the title screen to create the bouncing effect
-; Scrolls d pixels e times
-	call DelayFrame
-	ld a, [bc] ; background scroll Y
-	add d
-	ld [bc], a
-	dec e
-	jr nz, .ScrollTitleScreenPokemonLogo
-	ret
-
-; place tiles for title screen copyright
-.WriteCopyrightTiles
-	hlcoord 2, 17
-	ld de, .tileScreenCopyrightTiles
-.titleScreenCopyrightTilesLoop
-	ld a, [de]
-	inc de
-	cp $ff
-	ret z
-	ld [hli], a
-	jr .titleScreenCopyrightTilesLoop
-
-.tileScreenCopyrightTiles
-	db $e0,$e1,$e2,$e3,$e1,$e2,$ee,$e5,$e6,$e7,$e8,$e9,$ea,$eb,$ec,$ed,$ff ; ©1995-1999 GAME FREAK inc.
-
-.finishedBouncingPokemonLogo
-	call LoadScreenTilesFromBuffer1
-	ld c, 36
-	call DelayFrames
-	ld a, SFX_INTRO_WHOOSH
-	call PlaySound
-
-	callfar TitleScreen_PlacePikaSpeechBubble
-	ld a, SCREEN_HEIGHT_PX
-	ldh [hWY], a
 	call Delay3
-	ldpikacry e, PikachuCry1
-	call TitleScreen_PlayPikachuPCM
-	call WaitForSoundToFinish
+	ld c, 24
+	call DelayFrames
+
+; T W O  S T R I K E S, letra a letra
+	hlcoord 7, 11
+	ld de, .Two
+	call .TypeWord
+	hlcoord 3, 13
+	ld de, .Strikes
+	call .TypeWord
+	ld c, 30
+	call DelayFrames
+	call .TwoStrikes
+
 	call StopAllMusic
 	ld a, MUSIC_TITLE_SCREEN
 	ld [wNewSoundID], a
@@ -153,12 +68,9 @@ DisplayTitleScreen:
 .loop
 	xor a
 	ld [wUnusedFlag], a
-	ld [wTitleScreenScene], a
 	ld [wTitleScreenTimer], a
 	ld [wTitleScreenResetCounter], a
 	ld [wTitleScreenResetCounter + 1], a
-	ldpikacry a, PikachuCry16
-	ld [wTitleScreenPikachuCry], a
 .titleScreenLoop
 	call IncrementResetCounter
 	jp c, .doTitlescreenReset
@@ -166,19 +78,69 @@ DisplayTitleScreen:
 	call JoypadLowSensitivity
 	ldh a, [hJoyHeld]
 	cp PAD_UP | PAD_SELECT | PAD_B
-	jr z, .go_to_main_menu
+	jp z, .go_to_main_menu
 IF DEF(_DEBUG)
 	and PAD_A | PAD_SELECT | PAD_START
 ELSE
 	and PAD_A | PAD_START
 ENDC
-	jr nz, .go_to_main_menu
-	call DoTitleScreenFunction
+	jp nz, .go_to_main_menu
+	ld hl, wTitleScreenTimer
+	inc [hl]
+	ld a, [hl]
+	cp 240
+	jr c, .titleScreenLoop
+	ld [hl], 0
+	call .TwoStrikes
 	jr .titleScreenLoop
 
+.Two:
+	db "T W O@"
+.Strikes:
+	db "S T R I K E S@"
+
+.TypeWord:
+; escribe la palabra de de en hl, una letra cada pocos fotogramas
+	ld a, [de]
+	inc de
+	cp '@'
+	ret z
+	ld [hli], a
+	cp ' '
+	jr z, .TypeWord
+	ld c, 7
+	call DelayFrames
+	jr .TypeWord
+
+.TwoStrikes:
+; dos golpes: la luz se va y la pantalla tiembla, dos veces
+	call .Strike
+	ld c, 14
+	call DelayFrames
+.Strike:
+	ld a, SFX_INTRO_CRASH
+	call PlaySound
+	xor a
+	ldh [rBGP], a
+	call UpdateCGBPal_BGP
+	ld c, 5
+	call DelayFrames
+	call GBPalNormal
+	ld a, 3
+	ldh [hSCX], a
+	ld c, 3
+	call DelayFrames
+	ld a, -3
+	ldh [hSCX], a
+	ld c, 3
+	call DelayFrames
+	xor a
+	ldh [hSCX], a
+	ret
+
 .go_to_main_menu
-	ldpikacry e, PikachuCry11
-	call TitleScreen_PlayPikachuPCM
+	ld a, SFX_PRESS_AB
+	call PlaySound
 	call GBPalWhiteOutWithDelay3
 	call ClearSprites
 	xor a

@@ -8,7 +8,7 @@ Route24WildMons:
 	db 15, PIDGEY
 	db 13, VENONAT
 	db 16, VENONAT
-	db 17, PIDGEY
+	db 14, CHIKORITA ; rareza
 	db 17, PIDGEOTTO
 	end_grass_wildmons
 

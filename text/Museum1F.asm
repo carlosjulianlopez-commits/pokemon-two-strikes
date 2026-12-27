@@ -53,8 +53,16 @@ _Museum1FScientist1TakePlentyOfTimeText::
 	done
 
 _Museum1FGamblerText::
-	text "¡Ese fósil es"
-	line "magnífico!"
+	text "Antes de la guerra"
+	line "había el doble de"
+	cont "fósiles."
+
+	para "Un sabio se los"
+	line "llevó para"
+	cont "protegerlos."
+
+	para "Los sigue"
+	line "protegiendo."
 	done
 
 _Museum1FScientist2TakeThisToAPokemonLabText::

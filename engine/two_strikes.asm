@@ -97,3 +97,56 @@ TwoStrikesScytherMoves::
 .scytherMoves
 	db SLASH, QUICK_ATTACK, WING_ATTACK, LEER
 	db 20, 30, 35, 30
+
+TwoStrikesBoostEevee::
+; El EEVEE de AZUL: aspecto normal, estadísticas y vida un 50 % más altas
+	ld a, [wIsInBattle]
+	cp 2 ; combate contra entrenador
+	ret nz
+	ld a, [wTrainerClass]
+	cp RIVAL1
+	jr z, .rival
+	cp RIVAL2
+	jr z, .rival
+	cp RIVAL3
+	ret nz
+.rival
+	ld a, [wEnemyMonSpecies2]
+	cp EEVEE
+	ret nz
+	ld hl, wEnemyMonMaxHP
+	ld b, NUM_STATS
+.stat
+	ld a, [hli]
+	ld d, a
+	ld a, [hld]
+	ld e, a ; de = valor
+	srl d
+	rr e ; de = valor / 2
+	inc hl
+	ld a, [hl]
+	add e
+	ld [hld], a
+	ld a, [hl]
+	adc d
+	ld [hli], a
+	inc hl
+	dec b
+	jr nz, .stat
+; si aún no le han hecho daño, empieza con la vida nueva entera
+	ld hl, wEnemyMon1MaxHP
+	ld a, [wWhichPokemon]
+	ld bc, wEnemyMon2 - wEnemyMon1
+	call AddNTimes
+	ld a, [wEnemyMonHP]
+	cp [hl]
+	ret nz
+	inc hl
+	ld a, [wEnemyMonHP + 1]
+	cp [hl]
+	ret nz
+	ld a, [wEnemyMonMaxHP]
+	ld [wEnemyMonHP], a
+	ld a, [wEnemyMonMaxHP + 1]
+	ld [wEnemyMonHP + 1], a
+	ret
