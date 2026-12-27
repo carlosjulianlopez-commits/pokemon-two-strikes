@@ -1083,7 +1083,7 @@ wPayDayMoney:: ds 3
 
 NEXTU
 ; evolution data for one mon
-wEvoDataBuffer:: ds NUM_EVOS_IN_BUFFER * 4 + 1 ; enough for Eevee's three 4-byte evolutions and 0 terminator
+wEvoDataBuffer:: ds NUM_EVOS_IN_BUFFER * 4 + 1 ; enough for Eevee's five 4-byte evolutions and 0 terminator
 wEvoDataBufferEnd::
 
 NEXTU
@@ -1714,7 +1714,7 @@ wMonHBackSprite:: dw
 wMonHMoves:: ds NUM_MOVES
 wMonHGrowthRate:: db
 wMonHLearnset:: flag_array NUM_TMS + NUM_HMS
-	ds 1
+wMonHPicBank:: db
 wMonHeaderEnd::
 
 ; saved at the start of a battle and then written back at the end of the battle
@@ -2072,7 +2072,8 @@ wPlayerState:: db
 wCinnabarGymQuizWrongAnswer:: db
 	ds 4
 wReachedMaxInGameTime:: db
-	ds 24
+	ds 14
+wJohtoTestIndex:: db ; siguiente Pokémon de prueba en la Ruta 1
 wPikachuMapScriptFlags:: db
 	ds 1
 wSurfingMinigameHiScore:: dw ; little-endian BCD
@@ -2084,7 +2085,7 @@ wPrinterOpcode:: db
 wPikachuEmotionModifier:: db
 wYellowVersionMemoryEnd::
 
-	ds 128 - (wYellowVersionMemoryEnd - wYellowVersionMemory)
+	ds 119 - (wYellowVersionMemoryEnd - wYellowVersionMemory)
 
 ; number of signs in the current map (up to MAX_BG_EVENTS)
 wNumSigns:: db

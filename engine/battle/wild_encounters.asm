@@ -77,6 +77,7 @@ TryDoWildEncounter:
 	ld a, [hl]
 	ld [wCurPartySpecies], a
 	ld [wEnemyMonSpecies2], a
+	callfar JohtoTestEncounter
 	ld a, [wRepelRemainingSteps]
 	and a
 	jr z, .willEncounter

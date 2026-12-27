@@ -3070,7 +3070,7 @@ PrintMenuItem:
 	lb bc, 1, 2
 	call PrintNumber
 	call GetCurrentMove
-	hlcoord 2, 10
+	hlcoord 1, 10
 	predef PrintMoveType
 .moveDisabled
 	ld a, $1

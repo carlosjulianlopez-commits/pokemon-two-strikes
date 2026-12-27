@@ -155,5 +155,32 @@
 	const DEX_DRAGONITE  ; 149
 	const DEX_MEWTWO     ; 150
 	const DEX_MEW        ; 151
+	const DEX_CHIKORITA  ; 152
+	const DEX_BAYLEEF    ; 153
+	const DEX_MEGANIUM   ; 154
+	const DEX_CYNDAQUIL  ; 155
+	const DEX_QUILAVA    ; 156
+	const DEX_TYPHLOSION ; 157
+	const DEX_TOTODILE   ; 158
+	const DEX_CROCONAW   ; 159
+	const DEX_FERALIGATR ; 160
+	const DEX_CROBAT     ; 161
+	const DEX_MARILL     ; 162
+	const DEX_AZUMARILL  ; 163
+	const DEX_SUDOWOODO  ; 164
+	const DEX_AIPOM      ; 165
+	const DEX_ESPEON     ; 166
+	const DEX_UMBREON    ; 167
+	const DEX_SLOWKING   ; 168
+	const DEX_STEELIX    ; 169
+	const DEX_SCIZOR     ; 170
+	const DEX_HERACROSS  ; 171
+	const DEX_SNEASEL    ; 172
+	const DEX_DELIBIRD   ; 173
+	const DEX_HOUNDOUR   ; 174
+	const DEX_HOUNDOOM   ; 175
+	const DEX_KINGDRA    ; 176
+	const DEX_PHANPY     ; 177
+	const DEX_DONPHAN    ; 178
 
 DEF NUM_POKEMON EQU const_value - 1

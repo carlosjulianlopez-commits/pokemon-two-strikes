@@ -415,13 +415,16 @@ GetMonHeader::
 	ld [wPokedexNum], a
 	ld de, FossilKabutopsPic
 	ld b, $66 ; size of Kabutops fossil and Ghost sprites
+	ld c, BANK(FossilKabutopsPic)
 	cp FOSSIL_KABUTOPS ; Kabutops fossil
 	jr z, .specialID
 	ld de, GhostPic
+	ld c, BANK(GhostPic)
 	cp MON_GHOST ; Ghost
 	jr z, .specialID
 	ld de, FossilAerodactylPic
 	ld b, $77 ; size of Aerodactyl fossil sprite
+	ld c, BANK(FossilAerodactylPic)
 	cp FOSSIL_AERODACTYL ; Aerodactyl fossil
 	jr z, .specialID
 	predef IndexToPokedex
@@ -441,6 +444,8 @@ GetMonHeader::
 	ld [hl], e ; write front sprite pointer
 	inc hl
 	ld [hl], d
+	ld a, c
+	ld [wMonHPicBank], a
 .done
 	ld a, [wCurSpecies]
 	ld [wMonHIndex], a

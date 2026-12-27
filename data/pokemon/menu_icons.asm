@@ -151,4 +151,31 @@ MonPartyData:
 	nybble ICON_SNAKE     ; Dragonite
 	nybble ICON_MON       ; Mewtwo
 	nybble ICON_MON       ; Mew
+	nybble ICON_GRASS     ; Chikorita
+	nybble ICON_GRASS     ; Bayleef
+	nybble ICON_GRASS     ; Meganium
+	nybble ICON_QUADRUPED ; Cyndaquil
+	nybble ICON_QUADRUPED ; Quilava
+	nybble ICON_QUADRUPED ; Typhlosion
+	nybble ICON_MON       ; Totodile
+	nybble ICON_MON       ; Croconaw
+	nybble ICON_MON       ; Feraligatr
+	nybble ICON_BIRD      ; Crobat
+	nybble ICON_WATER     ; Marill
+	nybble ICON_WATER     ; Azumarill
+	nybble ICON_MON       ; Sudowoodo
+	nybble ICON_MON       ; Aipom
+	nybble ICON_QUADRUPED ; Espeon
+	nybble ICON_QUADRUPED ; Umbreon
+	nybble ICON_MON       ; Slowking
+	nybble ICON_SNAKE     ; Steelix
+	nybble ICON_BUG       ; Scizor
+	nybble ICON_BUG       ; Heracross
+	nybble ICON_MON       ; Sneasel
+	nybble ICON_BIRD      ; Delibird
+	nybble ICON_QUADRUPED ; Houndour
+	nybble ICON_QUADRUPED ; Houndoom
+	nybble ICON_WATER     ; Kingdra
+	nybble ICON_QUADRUPED ; Phanpy
+	nybble ICON_QUADRUPED ; Donphan
 	end_nybble_array NUM_POKEMON

@@ -10,6 +10,7 @@ TypeNames:
 	dw .Bird
 	dw .Bug
 	dw .Ghost
+	dw .Steel
 
 REPT UNUSED_TYPES_END - UNUSED_TYPES
 	dw .Normal
@@ -22,6 +23,7 @@ ENDR
 	dw .Psychic
 	dw .Ice
 	dw .Dragon
+	dw .Dark
 
 	assert_table_length NUM_TYPES
 
@@ -41,3 +43,5 @@ ENDR
 .Bug:      db "BICHO@"
 .Ghost:    db "FANTASMA@"
 .Dragon:   db "DRAGÓN@"
+.Steel:    db "ACERO@"
+.Dark:     db "SINIESTRO@"
